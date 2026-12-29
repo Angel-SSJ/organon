@@ -35,7 +35,7 @@
 | Plugin                                                          | Version | Category       | Skills | Overview                                                                                                                                                                                                                                                                                                   |
 | :-------------------------------------------------------------- | :------ | :------------- | :----- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **[Kosmos](./plugins/kosmos/README.md)** (`kosmos`)             | `0.1.0` | `productivity` | 10     | Personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer integrity auditing.                                        |
-| **[Morpho](./plugins/morpho/README.md)** (`morpho`)             | `0.1.0` | `design`       | 15     | Technology-agnostic UI/UX, UX copy, W3C DTCG 2025.10 design system engineering, OKLCH harmonies, WCAG 2.2 + APCA dual-gate auditing, platform-gated HTML prototyping, motion engineering, and interface boundary stress testing.                                                                           |
+| **[Morpho](./plugins/morpho/README.md)** (`morpho`)             | `0.2.0` | `design`       | 10     | Technology-agnostic UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, OKLCH harmonies, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, WCAG 2.2 + APCA & dark-pattern auditing, and UI stress testing.                       |
 | **[Hephaestus](./plugins/hephaestus/README.md)** (`hephaestus`) | `0.1.0` | `development`  | 16     | Stack-agnostic software engineering lifecycle suite covering requirements discovery, living codebase context, architecture design, worktree isolation, parallel-ready planning, traceable test matrices, TDD, systematic debugging, code review, verification, pull requests, audits, and skill authoring. |
 
 See [docs/CATALOG.md](./docs/CATALOG.md) for the condensed install reference.
@@ -66,7 +66,7 @@ organon/
 ├── scripts/                         # Multi-format validator, version manager, and scaffolder
 └── plugins/
     ├── kosmos/                      # Productivity and knowledge management (10 skills)
-    ├── morpho/                      # Design systems, UI/UX, and motion (15 skills)
+    ├── morpho/                      # Design systems, UI/UX, and motion (10 skills)
     └── hephaestus/                  # Software engineering lifecycle (16 skills)
 ```
 
@@ -129,13 +129,13 @@ claude plugin update kosmos@organon
 Register Organon in Codex and install the plugins you need:
 
 ```bash
-codex plugin marketplace add Angel-SSJ/organon
-codex plugin install kosmos@organon
-codex plugin install morpho@organon
-codex plugin install hephaestus@organon
+codex plugin marketplace add Angel-SSJ/organon --ref main --sparse .agents/plugins --sparse plugins
+codex plugin add kosmos@organon
+codex plugin add morpho@organon
+codex plugin add hephaestus@organon
 ```
 
-All Codex manifests declare `"hooks": {}` explicitly to avoid accidental cross-harness hook discovery.
+To generate clean skills-only ZIP archives for uploading to the [OpenAI Plugin Directory](https://platform.openai.com/plugins), run `pnpm run package:codex` (outputs to `dist/codex/`).
 
 ### Google Antigravity
 
@@ -176,11 +176,15 @@ Register the Kimi v2 marketplace manifest directly inside Kimi Code:
 /plugins marketplace https://raw.githubusercontent.com/Angel-SSJ/organon/main/.kimi-plugin/marketplace.json
 ```
 
-Install any listed plugin (`kosmos`, `morpho`, or `hephaestus`) from the marketplace catalog.
+Or install any plugin directly from its GitHub subdirectory:
+
+```text
+/plugins install https://github.com/Angel-SSJ/organon/tree/main/plugins/hephaestus
+```
 
 ### OpenCode
 
-Add Organon to your `opencode.json` configuration:
+Add Organon to your `opencode.json` configuration (supports OpenCode V2 `>= 2.0.4` via `ctx.skill.transform` and OpenCode V1 via the `config` hook):
 
 - **OpenCode V2 (`plugins` array):**
 
@@ -204,9 +208,15 @@ Add Organon to your `opencode.json` configuration:
 
 `OrganonPlugin` automatically discovers every `plugins/<id>/skills` directory in the repository.
 
-### Agent Plugins 1.0 (Portable)
+### Agent Plugins 1.0 & Universal CLI (`npx skills`)
 
 Every plugin directory (`plugins/kosmos/`, `plugins/morpho/`, `plugins/hephaestus/`) contains a standards-compliant root `plugin.json` (`https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`) and `mcp.json` (`https://agent-plugins.org/schemas/1.0.0/mcp.schema.json`) that can be loaded directly by any Agent Plugins 1.0 compatible client.
+
+You can also install Organon skills across 40+ AI coding agents with zero local clone via the open [Agent Skills CLI](https://skills.sh):
+
+```bash
+npx skills add Angel-SSJ/organon
+```
 
 ---
 
@@ -217,7 +227,7 @@ Every plugin directory (`plugins/kosmos/`, `plugins/morpho/`, `plugins/hephaestu
 Combine all three suites across the lifecycle of a product initiative:
 
 1. **Scope and organize (`kosmos`):** Capture raw goals and research in Inbox, clarify deliverables into a PARA Project with GTD next actions, prioritize scope with MoSCoW, and structure supporting files in Google Drive and Notion.
-2. **Design and validate the interface (`morpho`):** Map user journeys and information architecture (`ux-design`), generate W3C DTCG 2025.10 tokens and WCAG 2.2 + APCA validated palettes (`design-system`), draft microcopy (`ux-copy`), build platform-gated HTML prototypes (`prototype`), and harden edge cases (`break-ui`).
+2. **Design and validate the interface (`morpho`):** Map user journeys and Lean UX hypotheses (`designing-experiences`), generate W3C DTCG 2025.10 tokens and WCAG 2.2 + APCA validated palettes (`building-design-systems`), draft microcopy (`writing-ux-copy`), build platform-gated HTML prototypes (`prototyping-flows`), and harden edge cases (`stress-testing-interfaces`).
 3. **Engineer and ship (`hephaestus`):** Survey existing code (`surveying-codebase`), formalize requirements and ADRs (`discovering-requirements`, `designing-architecture`), isolate work in a git worktree (`managing-worktrees`), build test matrices and plans (`planning-work`, `designing-test-matrices`), execute with TDD (`driving-tests-first`), verify evidence (`verifying-before-completion`), and deliver the PR (`delivering-pull-requests`).
 
 ### Personal Knowledge and Execution System
@@ -226,7 +236,7 @@ Use **Kosmos** on its own to bootstrap a seven-database Notion workspace (`notio
 
 ### Design System and UI Hardening
 
-Use **Morpho** on its own to establish or audit a design system (`design-system`), audit an existing web or mobile UI for contrast and accessibility without editing files (`design-engineering`), engineer purposeful reduced-motion-safe interactions (`animate`, `choreograph`), or stress-test realistic boundary conditions (`break-ui`).
+Use **Morpho** on its own to establish or audit a design system (`building-design-systems`), audit an existing web or mobile UI for usability, contrast, and dark patterns without editing files (`auditing-interfaces`), engineer purposeful reduced-motion-safe interactions (`designing-interactions`, `engineering-motion`), or stress-test realistic boundary conditions (`stress-testing-interfaces`).
 
 ### Disciplined Software Engineering Lifecycle
 

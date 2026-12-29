@@ -9,22 +9,22 @@ This document describes how `organon` packages, validates, installs, and publish
 
 ## 1. How Antigravity Discovery & Marketplace Work
 
-Unlike Claude Code or Cursor, Antigravity's `/plugin install <name>@<marketplace>` syntax only resolves the curated official marketplace (`antigravity-plugins-official`). Organon integrates with Antigravity through three native paths:
+Unlike Claude Code or Cursor, Antigravity's `/plugin install <name>@<marketplace>` syntax only resolves Google's two curated catalogs (`antigravity-plugins-official` and `antigravity-plugins-partners`). Organon integrates with Antigravity through four native paths:
 
 1. **Direct GitHub Subfolder Installation (no clone needed)**:
    - Shell CLI: `agy plugin install https://github.com/Angel-SSJ/organon/tree/main/plugins/<id>`
 2. **Workspace & Global Discovery Registry (`.agents/plugins.json` / `~/.gemini/config/plugins.json`)**:
    - Workspace discovery is already configured at `.agents/plugins.json` (`entries: [{ "path": "plugins" }]`), scanning one level deep inside the repo root.
-   - To share a local clone across _all_ workspaces, reference its absolute path in `~/.gemini/config/plugins.json` (`~` is not expanded inside `plugins.json`, and workspace `.agents/plugins.json` restricts paths to the repo root for security).
+   - To share a local clone across _all_ workspaces, reference its path in `~/.gemini/config/plugins.json` (`~/` home-relative paths are supported in user-global `plugins.json`, whereas workspace `.agents/plugins.json` restricts paths to the repo root for security).
 3. **Local CLI / App Installation**:
    - Shell CLI: `agy plugin install ./plugins/<id>`
    - Interactive CLI: `/plugin` -> **Discover** -> **Install from local directory** -> select `./plugins/<id>`
    - List installed plugins: `agy plugin list --json`
-4. **Antigravity Marketplace Publishing**: Once a plugin passes `agy plugin validate` with zero errors and includes complete metadata (`name`, `displayName`, `description`, `version`, `logo`, `suggestedPrompts`, `author`, `license`, `keywords`) plus `.antigravity-plugin/README.md`, it can be submitted via the official partner intake form documented at <https://antigravity.google/docs/build-plugins>.
+4. **Antigravity Marketplace Publishing (`antigravity-plugins-partners`)**: Once a plugin passes `agy plugin validate` with zero errors and includes complete metadata (`name`, `displayName`, `description`, `version`, `logo`, `suggestedPrompts`, `author` with `url`, `license`, `keywords`), independent developers and teams can submit each plugin via the official [Antigravity Plugin Interest Form](https://forms.gle/2EX5RFYPoJe1UgxR9) documented at <https://antigravity.google/docs/build-plugins>.
 
 ## 2. Native Plugin Layout for Antigravity
 
-Inside a multi-provider plugin directory (`plugins/<id>/`), Antigravity gives precedence to `.antigravity-plugin/plugin.json` over a root `plugin.json`:
+Inside a multi-provider plugin directory (`plugins/<id>/`), Antigravity gives precedence to `.antigravity-plugin/plugin.json` over a root `plugin.json`. For detail-page documentation, the local loader reads `<plugin-root>/README.md` first and falls back to `.antigravity-plugin/README.md` when root `README.md` is absent:
 
 ```text
 plugins/<id>/
