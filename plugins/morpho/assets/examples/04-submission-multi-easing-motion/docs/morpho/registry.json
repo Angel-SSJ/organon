@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "ruleRevision": "1.0.0",
+  "systemRevision": 1,
+  "systemState": "complete",
+  "layers": {
+    "identity-and-philosophy": {
+      "status": "current",
+      "dependsOn": [],
+      "revision": 1
+    },
+    "color-palette": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "typography": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "spacing-layout-zindex": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "shape-radius-stroke": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "elevation-and-shadows": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy",
+        "color-palette"
+      ],
+      "revision": 1
+    },
+    "motion-and-animation": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "opacity-and-interaction-state": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy",
+        "color-palette"
+      ],
+      "revision": 1
+    },
+    "sizing": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy",
+        "spacing-layout-zindex"
+      ],
+      "revision": 1
+    }
+  },
+  "artifacts": {
+    "tokens:design-tokens": {
+      "id": "tokens:design-tokens",
+      "kind": "tokens",
+      "path": "docs/morpho/submissions/design-tokens.json",
+      "sha256": "02566b148b4d031f0a62f28ce0b0942fa739383c7facf2d2f7b3049bb14b2651",
+      "environment": null,
+      "layers": [
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "design-doc:design-md": {
+      "id": "design-doc:design-md",
+      "kind": "design-doc",
+      "path": "docs/morpho/submissions/DESIGN.md",
+      "sha256": "6f92892166f5e3f3895ca765eea070713e717bd8a96d841d9875bcecafe9997e",
+      "environment": null,
+      "layers": [
+        "identity-and-philosophy",
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [
+        "tokens:design-tokens"
+      ],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "design-viewer:design-html": {
+      "id": "design-viewer:design-html",
+      "kind": "design-viewer",
+      "path": "docs/morpho/submissions/DESIGN.html",
+      "sha256": "1a82757f3ce1ed4782ff62b6761df6d664ee10c6020c006357b63e14ee4c4015",
+      "environment": null,
+      "layers": [
+        "identity-and-philosophy",
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [
+        "tokens:design-tokens",
+        "design-doc:design-md"
+      ],
+      "systemRevision": 1,
+      "verification": "current"
+    }
+  },
+  "consumers": {}
+}

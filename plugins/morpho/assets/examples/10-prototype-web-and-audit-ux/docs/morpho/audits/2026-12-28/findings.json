@@ -1,0 +1,451 @@
+{
+  "schemaVersion": "1.0.0",
+  "date": "2026-12-28",
+  "auditDir": "docs/morpho/audits/2026-12-28",
+  "mode": "full",
+  "format": "md",
+  "scope": {
+    "layers": null,
+    "layerReports": [
+      "01-identity-and-philosophy",
+      "02-color-palette",
+      "03-typography",
+      "04-spacing-layout-zindex",
+      "05-shape-radius-stroke",
+      "06-elevation-and-shadows",
+      "07-motion-and-animation",
+      "08-opacity-and-interaction-state",
+      "09-sizing",
+      "10-components"
+    ]
+  },
+  "summary": {
+    "totalFindings": 0,
+    "defects": 0,
+    "nonDefects": 0,
+    "totalChecks": 33,
+    "passedChecks": 27,
+    "failedChecks": 0,
+    "unverifiedChecks": 4,
+    "notApplicableChecks": 2
+  },
+  "discoveryCoverage": {
+    "registeredConsumers": [],
+    "registeredArtifacts": [
+      "docs/morpho/components/button.html",
+      "docs/morpho/prototypes/settings-web.html",
+      "docs/morpho/submissions/DESIGN.html",
+      "docs/morpho/submissions/DESIGN.md",
+      "docs/morpho/submissions/design-tokens.json",
+      "docs/morpho/ux/workspace-settings/acceptance.md",
+      "docs/morpho/ux/workspace-settings/brief.md",
+      "docs/morpho/ux/workspace-settings/contract.json",
+      "docs/morpho/ux/workspace-settings/flows.md"
+    ],
+    "observedPaths": [],
+    "unregisteredPaths": [],
+    "missingFromObserved": [],
+    "exhaustive": false,
+    "coverageStatus": "unobserved",
+    "note": "No observed workspace paths were supplied; coverage reflects registered records only and is not exhaustive."
+  },
+  "checks": [
+    {
+      "ruleId": "D01",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "accessibilityProfile = 'WCAG 2.2 AA + APCA'."
+        }
+      ]
+    },
+    {
+      "ruleId": "D02",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "palettePhilosophy = 'Carbon (IBM)'."
+        }
+      ]
+    },
+    {
+      "ruleId": "D03",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "colorHarmony = 'Triadic'."
+        }
+      ]
+    },
+    {
+      "ruleId": "D04",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "primaryColorStandard = 'OKLCH'."
+        }
+      ]
+    },
+    {
+      "ruleId": "D05",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D05 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D06",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D06 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D07",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D07 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D08",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D08 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D09",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D09 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D10",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D10 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D11",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D11 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D12",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No D12 violations detected."
+        }
+      ]
+    },
+    {
+      "ruleId": "D13",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/registry.json",
+          "location": "$",
+          "detail": "All mandatory layers present (or system explicitly partial)."
+        }
+      ]
+    },
+    {
+      "ruleId": "D14",
+      "method": "static",
+      "status": "not-applicable",
+      "evidence": [
+        {
+          "path": "docs/morpho/registry.json",
+          "location": "$",
+          "detail": "No optional layers omitted."
+        }
+      ]
+    },
+    {
+      "ruleId": "D15",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "Primitive color palette scale present."
+        }
+      ]
+    },
+    {
+      "ruleId": "D16",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "Dual-gate WCAG+APCA body/content contrast evaluated across light & dark modes."
+        }
+      ]
+    },
+    {
+      "ruleId": "D17",
+      "method": "static",
+      "status": "not-applicable",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "No large or display semantic typography tokens defined."
+        }
+      ]
+    },
+    {
+      "ruleId": "D18",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/design-tokens.json",
+          "location": "$",
+          "detail": "Non-text focus ring contrast evaluated across light & dark modes."
+        }
+      ]
+    },
+    {
+      "ruleId": "D19",
+      "method": "browser",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.html",
+          "location": "$",
+          "detail": "Keyboard focus order and computed :focus-visible appearance require live browser inspection."
+        }
+      ]
+    },
+    {
+      "ruleId": "D20",
+      "method": "browser",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.html",
+          "location": "$",
+          "detail": "Rendered interactive target bounding boxes (24x24px / 44x44px) require live browser layout inspection."
+        }
+      ]
+    },
+    {
+      "ruleId": "D31",
+      "method": "manual",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.html",
+          "location": "$",
+          "detail": "Non-color status cues (WCAG SC 1.4.1) and color-vision safety require manual visual review."
+        }
+      ]
+    },
+    {
+      "ruleId": "P06",
+      "method": "native",
+      "status": "unverified",
+      "evidence": [
+        {
+          "path": "docs/morpho/registry.json",
+          "location": "$",
+          "detail": "Native iOS/Android device rendering, VoiceOver/TalkBack, and OS gesture behavior remain unverified until executed natively."
+        }
+      ]
+    },
+    {
+      "ruleId": "D21",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.html",
+          "location": "$",
+          "detail": "Font rendering policy scanned statically."
+        }
+      ]
+    },
+    {
+      "ruleId": "D22",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.html",
+          "location": "$",
+          "detail": "Solid disabled control contract scanned statically."
+        }
+      ]
+    },
+    {
+      "ruleId": "D23",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.html",
+          "location": "$",
+          "detail": "Motion duration cap and reduced-motion media query checked."
+        }
+      ]
+    },
+    {
+      "ruleId": "D24",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/submissions/DESIGN.md",
+          "location": "$",
+          "detail": "Deliverable synchronization checked (0 defect(s))."
+        }
+      ]
+    },
+    {
+      "ruleId": "D25",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/components",
+          "location": "$",
+          "detail": "Component token-only styling scanned."
+        }
+      ]
+    },
+    {
+      "ruleId": "D26",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/components",
+          "location": "$",
+          "detail": "Component showcase matrix dimensions verified."
+        }
+      ]
+    },
+    {
+      "ruleId": "D27",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/components",
+          "location": "$",
+          "detail": "Semantic HTML/ARIA scanned."
+        }
+      ]
+    },
+    {
+      "ruleId": "D28",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/components",
+          "location": "$",
+          "detail": "Component registration consistency verified."
+        }
+      ]
+    },
+    {
+      "ruleId": "D29",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/registry.json",
+          "location": "$",
+          "detail": "No stale consumers detected in registry."
+        }
+      ]
+    },
+    {
+      "ruleId": "D32",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/registry.json",
+          "location": "$",
+          "detail": "All audited paths contained strictly within workspace root."
+        }
+      ]
+    },
+    {
+      "ruleId": "D30",
+      "method": "static",
+      "status": "passed",
+      "evidence": [
+        {
+          "path": "docs/morpho/audits",
+          "location": "$",
+          "detail": "Audit executed read-only on all inputs with versioned report directory."
+        }
+      ]
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,6682 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$extensions": {
+    "com.design-system.metadata": {
+      "name": "Quill Docs",
+      "namespace": "quill",
+      "version": "1.0.0",
+      "description": "High-contrast documentation system intentionally omitting shadows and motion.",
+      "accessibilityProfile": "WCAG 2.2 AAA",
+      "accessibilityLevel": "WCAG 2.2 AAA",
+      "palettePhilosophy": "Radix Colors",
+      "colorPalettePhilosophy": "Radix Colors",
+      "colorHarmony": "Monochromatic",
+      "colorHarmonyScheme": "Monochromatic",
+      "primaryColorStandard": "HEX",
+      "colorStandard": "HEX",
+      "seedColor": "#0f766e",
+      "seedOklch": [
+        0.5109,
+        0.086,
+        186.41
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "optionalLayers": {
+        "elevationAndShadows": false,
+        "motionAndAnimation": false
+      },
+      "systemRevision": 1,
+      "systemState": "complete",
+      "components": [],
+      "componentSpecs": {}
+    }
+  },
+  "primitive": {
+    "color": {
+      "$type": "color",
+      "quill-color-primary-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9684,
+            0.9935,
+            0.9897
+          ],
+          "alpha": 1,
+          "hex": "#f7fdfc"
+        },
+        "$description": "Primary Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f7fdfc",
+            "oklch": [
+              0.99,
+              0.0069,
+              186.41
+            ],
+            "srgbHex": "#f7fdfc",
+            "srgbRgb": "rgb(247, 253, 252)",
+            "srgbComponents": [
+              0.9684,
+              0.9935,
+              0.9897
+            ]
+          }
+        }
+      },
+      "quill-color-primary-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9282,
+            0.9722,
+            0.9656
+          ],
+          "alpha": 1,
+          "hex": "#edf8f6"
+        },
+        "$description": "Primary Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#edf8f6",
+            "oklch": [
+              0.97,
+              0.012,
+              186.41
+            ],
+            "srgbHex": "#edf8f6",
+            "srgbRgb": "rgb(237, 248, 246)",
+            "srgbComponents": [
+              0.9282,
+              0.9722,
+              0.9656
+            ]
+          }
+        }
+      },
+      "quill-color-primary-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8631,
+            0.9418,
+            0.9304
+          ],
+          "alpha": 1,
+          "hex": "#dcf0ed"
+        },
+        "$description": "Primary Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#dcf0ed",
+            "oklch": [
+              0.94,
+              0.0215,
+              186.41
+            ],
+            "srgbHex": "#dcf0ed",
+            "srgbRgb": "rgb(220, 240, 237)",
+            "srgbComponents": [
+              0.8631,
+              0.9418,
+              0.9304
+            ]
+          }
+        }
+      },
+      "quill-color-primary-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.785,
+            0.8985,
+            0.8826
+          ],
+          "alpha": 1,
+          "hex": "#c8e5e1"
+        },
+        "$description": "Primary Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#c8e5e1",
+            "oklch": [
+              0.9,
+              0.031,
+              186.41
+            ],
+            "srgbHex": "#c8e5e1",
+            "srgbRgb": "rgb(200, 229, 225)",
+            "srgbComponents": [
+              0.785,
+              0.8985,
+              0.8826
+            ]
+          }
+        }
+      },
+      "quill-color-primary-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6917,
+            0.8432,
+            0.8228
+          ],
+          "alpha": 1,
+          "hex": "#b0d7d2"
+        },
+        "$description": "Primary Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b0d7d2",
+            "oklch": [
+              0.85,
+              0.0413,
+              186.41
+            ],
+            "srgbHex": "#b0d7d2",
+            "srgbRgb": "rgb(176, 215, 210)",
+            "srgbComponents": [
+              0.6917,
+              0.8432,
+              0.8228
+            ]
+          }
+        }
+      },
+      "quill-color-primary-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6034,
+            0.7869,
+            0.7632
+          ],
+          "alpha": 1,
+          "hex": "#9ac9c3"
+        },
+        "$description": "Primary Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#9ac9c3",
+            "oklch": [
+              0.8,
+              0.0499,
+              186.41
+            ],
+            "srgbHex": "#9ac9c3",
+            "srgbRgb": "rgb(154, 201, 195)",
+            "srgbComponents": [
+              0.6034,
+              0.7869,
+              0.7632
+            ]
+          }
+        }
+      },
+      "quill-color-primary-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4844,
+            0.7076,
+            0.6804
+          ],
+          "alpha": 1,
+          "hex": "#7cb4ae"
+        },
+        "$description": "Primary Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#7cb4ae",
+            "oklch": [
+              0.73,
+              0.0602,
+              186.41
+            ],
+            "srgbHex": "#7cb4ae",
+            "srgbRgb": "rgb(124, 180, 174)",
+            "srgbComponents": [
+              0.4844,
+              0.7076,
+              0.6804
+            ]
+          }
+        }
+      },
+      "quill-color-primary-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3274,
+            0.607,
+            0.5765
+          ],
+          "alpha": 1,
+          "hex": "#539b93"
+        },
+        "$description": "Primary Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#539b93",
+            "oklch": [
+              0.64,
+              0.0731,
+              186.41
+            ],
+            "srgbHex": "#539b93",
+            "srgbRgb": "rgb(83, 155, 147)",
+            "srgbComponents": [
+              0.3274,
+              0.607,
+              0.5765
+            ]
+          }
+        }
+      },
+      "quill-color-primary-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1202,
+            0.4966,
+            0.4645
+          ],
+          "alpha": 1,
+          "hex": "#1f7f76"
+        },
+        "$description": "Primary Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1f7f76",
+            "oklch": [
+              0.54,
+              0.086,
+              186.41
+            ],
+            "srgbHex": "#1f7f76",
+            "srgbRgb": "rgb(31, 127, 118)",
+            "srgbComponents": [
+              0.1202,
+              0.4966,
+              0.4645
+            ]
+          }
+        }
+      },
+      "quill-color-primary-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0235,
+            0.4249,
+            0.3955
+          ],
+          "alpha": 1,
+          "hex": "#066c65"
+        },
+        "$description": "Primary Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#066c65",
+            "oklch": [
+              0.48,
+              0.0826,
+              186.41
+            ],
+            "srgbHex": "#066c65",
+            "srgbRgb": "rgb(6, 108, 101)",
+            "srgbComponents": [
+              0.0235,
+              0.4249,
+              0.3955
+            ]
+          }
+        }
+      },
+      "quill-color-primary-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0369,
+            0.3501,
+            0.3257
+          ],
+          "alpha": 1,
+          "hex": "#095953"
+        },
+        "$description": "Primary Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#095953",
+            "oklch": [
+              0.42,
+              0.0705,
+              186.41
+            ],
+            "srgbHex": "#095953",
+            "srgbRgb": "rgb(9, 89, 83)",
+            "srgbComponents": [
+              0.0369,
+              0.3501,
+              0.3257
+            ]
+          }
+        }
+      },
+      "quill-color-primary-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.1263,
+            0.1151
+          ],
+          "alpha": 1,
+          "hex": "#00201d"
+        },
+        "$description": "Primary Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#00201d",
+            "oklch": [
+              0.22,
+              0.0385,
+              186.41
+            ],
+            "srgbHex": "#00201d",
+            "srgbRgb": "rgb(0, 32, 29)",
+            "srgbComponents": [
+              0.0,
+              0.1263,
+              0.1151
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.02,
+            0.0411,
+            0.038
+          ],
+          "alpha": 1,
+          "hex": "#050a0a"
+        },
+        "$description": "Primary Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#050a0a",
+            "oklch": [
+              0.14,
+              0.0103,
+              186.41
+            ],
+            "srgbHex": "#050a0a",
+            "srgbRgb": "rgb(5, 10, 10)",
+            "srgbComponents": [
+              0.02,
+              0.0411,
+              0.038
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0295,
+            0.0692,
+            0.0644
+          ],
+          "alpha": 1,
+          "hex": "#081210"
+        },
+        "$description": "Primary Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#081210",
+            "oklch": [
+              0.17,
+              0.0155,
+              186.41
+            ],
+            "srgbHex": "#081210",
+            "srgbRgb": "rgb(8, 18, 16)",
+            "srgbComponents": [
+              0.0295,
+              0.0692,
+              0.0644
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0342,
+            0.1104,
+            0.1024
+          ],
+          "alpha": 1,
+          "hex": "#091c1a"
+        },
+        "$description": "Primary Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#091c1a",
+            "oklch": [
+              0.21,
+              0.0258,
+              186.41
+            ],
+            "srgbHex": "#091c1a",
+            "srgbRgb": "rgb(9, 28, 26)",
+            "srgbComponents": [
+              0.0342,
+              0.1104,
+              0.1024
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0335,
+            0.1537,
+            0.1423
+          ],
+          "alpha": 1,
+          "hex": "#092724"
+        },
+        "$description": "Primary Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#092724",
+            "oklch": [
+              0.25,
+              0.0361,
+              186.41
+            ],
+            "srgbHex": "#092724",
+            "srgbRgb": "rgb(9, 39, 36)",
+            "srgbComponents": [
+              0.0335,
+              0.1537,
+              0.1423
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0485,
+            0.2079,
+            0.1932
+          ],
+          "alpha": 1,
+          "hex": "#0c3531"
+        },
+        "$description": "Primary Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0c3531",
+            "oklch": [
+              0.3,
+              0.0447,
+              186.41
+            ],
+            "srgbHex": "#0c3531",
+            "srgbRgb": "rgb(12, 53, 49)",
+            "srgbComponents": [
+              0.0485,
+              0.2079,
+              0.1932
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.077,
+            0.2749,
+            0.2566
+          ],
+          "alpha": 1,
+          "hex": "#144641"
+        },
+        "$description": "Primary Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#144641",
+            "oklch": [
+              0.36,
+              0.0533,
+              186.41
+            ],
+            "srgbHex": "#144641",
+            "srgbRgb": "rgb(20, 70, 65)",
+            "srgbComponents": [
+              0.077,
+              0.2749,
+              0.2566
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1235,
+            0.368,
+            0.3449
+          ],
+          "alpha": 1,
+          "hex": "#1f5e58"
+        },
+        "$description": "Primary Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1f5e58",
+            "oklch": [
+              0.44,
+              0.0636,
+              186.41
+            ],
+            "srgbHex": "#1f5e58",
+            "srgbRgb": "rgb(31, 94, 88)",
+            "srgbComponents": [
+              0.1235,
+              0.368,
+              0.3449
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1986,
+            0.4887,
+            0.4601
+          ],
+          "alpha": 1,
+          "hex": "#337d75"
+        },
+        "$description": "Primary Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#337d75",
+            "oklch": [
+              0.54,
+              0.074,
+              186.41
+            ],
+            "srgbHex": "#337d75",
+            "srgbRgb": "rgb(51, 125, 117)",
+            "srgbComponents": [
+              0.1986,
+              0.4887,
+              0.4601
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2405,
+            0.5919,
+            0.5576
+          ],
+          "alpha": 1,
+          "hex": "#3d978e"
+        },
+        "$description": "Primary Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3d978e",
+            "oklch": [
+              0.62,
+              0.086,
+              186.41
+            ],
+            "srgbHex": "#3d978e",
+            "srgbRgb": "rgb(61, 151, 142)",
+            "srgbComponents": [
+              0.2405,
+              0.5919,
+              0.5576
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3399,
+            0.6621,
+            0.6278
+          ],
+          "alpha": 1,
+          "hex": "#57a9a0"
+        },
+        "$description": "Primary Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#57a9a0",
+            "oklch": [
+              0.68,
+              0.0817,
+              186.41
+            ],
+            "srgbHex": "#57a9a0",
+            "srgbRgb": "rgb(87, 169, 160)",
+            "srgbComponents": [
+              0.3399,
+              0.6621,
+              0.6278
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5707,
+            0.8264,
+            0.7952
+          ],
+          "alpha": 1,
+          "hex": "#92d3cb"
+        },
+        "$description": "Primary Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#92d3cb",
+            "oklch": [
+              0.82,
+              0.0671,
+              186.41
+            ],
+            "srgbHex": "#92d3cb",
+            "srgbRgb": "rgb(146, 211, 203)",
+            "srgbComponents": [
+              0.5707,
+              0.8264,
+              0.7952
+            ]
+          }
+        }
+      },
+      "quill-color-primary-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8513,
+            0.9628,
+            0.9471
+          ],
+          "alpha": 1,
+          "hex": "#d9f6f2"
+        },
+        "$description": "Primary Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#d9f6f2",
+            "oklch": [
+              0.95,
+              0.0301,
+              186.41
+            ],
+            "srgbHex": "#d9f6f2",
+            "srgbRgb": "rgb(217, 246, 242)",
+            "srgbComponents": [
+              0.8513,
+              0.9628,
+              0.9471
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9767,
+            0.9905,
+            0.9884
+          ],
+          "alpha": 1,
+          "hex": "#f9fdfc"
+        },
+        "$description": "Secondary Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f9fdfc",
+            "oklch": [
+              0.99,
+              0.0038,
+              186.41
+            ],
+            "srgbHex": "#f9fdfc",
+            "srgbRgb": "rgb(249, 253, 252)",
+            "srgbComponents": [
+              0.9767,
+              0.9905,
+              0.9884
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9429,
+            0.967,
+            0.9634
+          ],
+          "alpha": 1,
+          "hex": "#f0f7f6"
+        },
+        "$description": "Secondary Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f0f7f6",
+            "oklch": [
+              0.97,
+              0.0066,
+              186.41
+            ],
+            "srgbHex": "#f0f7f6",
+            "srgbRgb": "rgb(240, 247, 246)",
+            "srgbComponents": [
+              0.9429,
+              0.967,
+              0.9634
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8899,
+            0.9328,
+            0.9264
+          ],
+          "alpha": 1,
+          "hex": "#e3eeec"
+        },
+        "$description": "Secondary Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e3eeec",
+            "oklch": [
+              0.94,
+              0.0118,
+              186.41
+            ],
+            "srgbHex": "#e3eeec",
+            "srgbRgb": "rgb(227, 238, 236)",
+            "srgbComponents": [
+              0.8899,
+              0.9328,
+              0.9264
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8243,
+            0.8858,
+            0.8768
+          ],
+          "alpha": 1,
+          "hex": "#d2e2e0"
+        },
+        "$description": "Secondary Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#d2e2e0",
+            "oklch": [
+              0.9,
+              0.017,
+              186.41
+            ],
+            "srgbHex": "#d2e2e0",
+            "srgbRgb": "rgb(210, 226, 224)",
+            "srgbComponents": [
+              0.8243,
+              0.8858,
+              0.8768
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7455,
+            0.8269,
+            0.8153
+          ],
+          "alpha": 1,
+          "hex": "#bed3d0"
+        },
+        "$description": "Secondary Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#bed3d0",
+            "oklch": [
+              0.85,
+              0.0227,
+              186.41
+            ],
+            "srgbHex": "#bed3d0",
+            "srgbRgb": "rgb(190, 211, 208)",
+            "srgbComponents": [
+              0.7455,
+              0.8269,
+              0.8153
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6703,
+            0.7678,
+            0.7542
+          ],
+          "alpha": 1,
+          "hex": "#abc4c0"
+        },
+        "$description": "Secondary Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#abc4c0",
+            "oklch": [
+              0.8,
+              0.0274,
+              186.41
+            ],
+            "srgbHex": "#abc4c0",
+            "srgbRgb": "rgb(171, 196, 192)",
+            "srgbComponents": [
+              0.6703,
+              0.7678,
+              0.7542
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5691,
+            0.6857,
+            0.6698
+          ],
+          "alpha": 1,
+          "hex": "#91afab"
+        },
+        "$description": "Secondary Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#91afab",
+            "oklch": [
+              0.73,
+              0.0331,
+              186.41
+            ],
+            "srgbHex": "#91afab",
+            "srgbRgb": "rgb(145, 175, 171)",
+            "srgbComponents": [
+              0.5691,
+              0.6857,
+              0.6698
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4422,
+            0.5822,
+            0.5641
+          ],
+          "alpha": 1,
+          "hex": "#719490"
+        },
+        "$description": "Secondary Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#719490",
+            "oklch": [
+              0.64,
+              0.0402,
+              186.41
+            ],
+            "srgbHex": "#719490",
+            "srgbRgb": "rgb(113, 148, 144)",
+            "srgbComponents": [
+              0.4422,
+              0.5822,
+              0.5641
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3061,
+            0.4702,
+            0.4505
+          ],
+          "alpha": 1,
+          "hex": "#4e7873"
+        },
+        "$description": "Secondary Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#4e7873",
+            "oklch": [
+              0.54,
+              0.0473,
+              186.41
+            ],
+            "srgbHex": "#4e7873",
+            "srgbRgb": "rgb(78, 120, 115)",
+            "srgbComponents": [
+              0.3061,
+              0.4702,
+              0.4505
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2457,
+            0.4006,
+            0.3825
+          ],
+          "alpha": 1,
+          "hex": "#3f6662"
+        },
+        "$description": "Secondary Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3f6662",
+            "oklch": [
+              0.48,
+              0.0454,
+              186.41
+            ],
+            "srgbHex": "#3f6662",
+            "srgbRgb": "rgb(63, 102, 98)",
+            "srgbComponents": [
+              0.2457,
+              0.4006,
+              0.3825
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2025,
+            0.3299,
+            0.3149
+          ],
+          "alpha": 1,
+          "hex": "#345450"
+        },
+        "$description": "Secondary Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#345450",
+            "oklch": [
+              0.42,
+              0.0388,
+              186.41
+            ],
+            "srgbHex": "#345450",
+            "srgbRgb": "rgb(52, 84, 80)",
+            "srgbComponents": [
+              0.2025,
+              0.3299,
+              0.3149
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0428,
+            0.1197,
+            0.1115
+          ],
+          "alpha": 1,
+          "hex": "#0b1f1c"
+        },
+        "$description": "Secondary Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0b1f1c",
+            "oklch": [
+              0.22,
+              0.026,
+              186.41
+            ],
+            "srgbHex": "#0b1f1c",
+            "srgbRgb": "rgb(11, 31, 28)",
+            "srgbComponents": [
+              0.0428,
+              0.1197,
+              0.1115
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0269,
+            0.0386,
+            0.0369
+          ],
+          "alpha": 1,
+          "hex": "#070a09"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#070a09",
+            "oklch": [
+              0.14,
+              0.0057,
+              186.41
+            ],
+            "srgbHex": "#070a09",
+            "srgbRgb": "rgb(7, 10, 9)",
+            "srgbComponents": [
+              0.0269,
+              0.0386,
+              0.0369
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0443,
+            0.0653,
+            0.0625
+          ],
+          "alpha": 1,
+          "hex": "#0b1110"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0b1110",
+            "oklch": [
+              0.17,
+              0.0085,
+              186.41
+            ],
+            "srgbHex": "#0b1110",
+            "srgbRgb": "rgb(11, 17, 16)",
+            "srgbComponents": [
+              0.0443,
+              0.0653,
+              0.0625
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0662,
+            0.1038,
+            0.099
+          ],
+          "alpha": 1,
+          "hex": "#111a19"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#111a19",
+            "oklch": [
+              0.21,
+              0.0142,
+              186.41
+            ],
+            "srgbHex": "#111a19",
+            "srgbRgb": "rgb(17, 26, 25)",
+            "srgbComponents": [
+              0.0662,
+              0.1038,
+              0.099
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0883,
+            0.1443,
+            0.1374
+          ],
+          "alpha": 1,
+          "hex": "#172523"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#172523",
+            "oklch": [
+              0.25,
+              0.0199,
+              186.41
+            ],
+            "srgbHex": "#172523",
+            "srgbRgb": "rgb(23, 37, 35)",
+            "srgbComponents": [
+              0.0883,
+              0.1443,
+              0.1374
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1229,
+            0.1958,
+            0.1869
+          ],
+          "alpha": 1,
+          "hex": "#1f3230"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1f3230",
+            "oklch": [
+              0.3,
+              0.0246,
+              186.41
+            ],
+            "srgbHex": "#1f3230",
+            "srgbRgb": "rgb(31, 50, 48)",
+            "srgbComponents": [
+              0.1229,
+              0.1958,
+              0.1869
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.169,
+            0.2599,
+            0.2488
+          ],
+          "alpha": 1,
+          "hex": "#2b423f"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#2b423f",
+            "oklch": [
+              0.36,
+              0.0293,
+              186.41
+            ],
+            "srgbHex": "#2b423f",
+            "srgbRgb": "rgb(43, 66, 63)",
+            "srgbComponents": [
+              0.169,
+              0.2599,
+              0.2488
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2353,
+            0.3491,
+            0.3351
+          ],
+          "alpha": 1,
+          "hex": "#3c5955"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3c5955",
+            "oklch": [
+              0.44,
+              0.035,
+              186.41
+            ],
+            "srgbHex": "#3c5955",
+            "srgbRgb": "rgb(60, 89, 85)",
+            "srgbComponents": [
+              0.2353,
+              0.3491,
+              0.3351
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3271,
+            0.4653,
+            0.4481
+          ],
+          "alpha": 1,
+          "hex": "#537772"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#537772",
+            "oklch": [
+              0.54,
+              0.0407,
+              186.41
+            ],
+            "srgbHex": "#537772",
+            "srgbRgb": "rgb(83, 119, 114)",
+            "srgbComponents": [
+              0.3271,
+              0.4653,
+              0.4481
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3972,
+            0.5639,
+            0.5432
+          ],
+          "alpha": 1,
+          "hex": "#65908b"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#65908b",
+            "oklch": [
+              0.62,
+              0.0473,
+              186.41
+            ],
+            "srgbHex": "#65908b",
+            "srgbRgb": "rgb(101, 144, 139)",
+            "srgbComponents": [
+              0.3972,
+              0.5639,
+              0.5432
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4746,
+            0.6342,
+            0.6137
+          ],
+          "alpha": 1,
+          "hex": "#79a29c"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#79a29c",
+            "oklch": [
+              0.68,
+              0.0449,
+              186.41
+            ],
+            "srgbHex": "#79a29c",
+            "srgbRgb": "rgb(121, 162, 156)",
+            "srgbComponents": [
+              0.4746,
+              0.6342,
+              0.6137
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6676,
+            0.8013,
+            0.7831
+          ],
+          "alpha": 1,
+          "hex": "#aaccc8"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#aaccc8",
+            "oklch": [
+              0.82,
+              0.0369,
+              186.41
+            ],
+            "srgbHex": "#aaccc8",
+            "srgbRgb": "rgb(170, 204, 200)",
+            "srgbComponents": [
+              0.6676,
+              0.8013,
+              0.7831
+            ]
+          }
+        }
+      },
+      "quill-color-secondary-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8898,
+            0.9502,
+            0.9414
+          ],
+          "alpha": 1,
+          "hex": "#e3f2f0"
+        },
+        "$description": "Secondary Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e3f2f0",
+            "oklch": [
+              0.95,
+              0.0166,
+              186.41
+            ],
+            "srgbHex": "#e3f2f0",
+            "srgbRgb": "rgb(227, 242, 240)",
+            "srgbComponents": [
+              0.8898,
+              0.9502,
+              0.9414
+            ]
+          }
+        }
+      },
+      "quill-color-accent-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9712,
+            0.9925,
+            0.9893
+          ],
+          "alpha": 1,
+          "hex": "#f8fdfc"
+        },
+        "$description": "Accent Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f8fdfc",
+            "oklch": [
+              0.99,
+              0.0058,
+              186.41
+            ],
+            "srgbHex": "#f8fdfc",
+            "srgbRgb": "rgb(248, 253, 252)",
+            "srgbComponents": [
+              0.9712,
+              0.9925,
+              0.9893
+            ]
+          }
+        }
+      },
+      "quill-color-accent-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9331,
+            0.9704,
+            0.9649
+          ],
+          "alpha": 1,
+          "hex": "#eef7f6"
+        },
+        "$description": "Accent Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#eef7f6",
+            "oklch": [
+              0.97,
+              0.0102,
+              186.41
+            ],
+            "srgbHex": "#eef7f6",
+            "srgbRgb": "rgb(238, 247, 246)",
+            "srgbComponents": [
+              0.9331,
+              0.9704,
+              0.9649
+            ]
+          }
+        }
+      },
+      "quill-color-accent-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8721,
+            0.9388,
+            0.9291
+          ],
+          "alpha": 1,
+          "hex": "#deefed"
+        },
+        "$description": "Accent Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#deefed",
+            "oklch": [
+              0.94,
+              0.0183,
+              186.41
+            ],
+            "srgbHex": "#deefed",
+            "srgbRgb": "rgb(222, 239, 237)",
+            "srgbComponents": [
+              0.8721,
+              0.9388,
+              0.9291
+            ]
+          }
+        }
+      },
+      "quill-color-accent-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7984,
+            0.8943,
+            0.8807
+          ],
+          "alpha": 1,
+          "hex": "#cce4e1"
+        },
+        "$description": "Accent Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#cce4e1",
+            "oklch": [
+              0.9,
+              0.0263,
+              186.41
+            ],
+            "srgbHex": "#cce4e1",
+            "srgbRgb": "rgb(204, 228, 225)",
+            "srgbComponents": [
+              0.7984,
+              0.8943,
+              0.8807
+            ]
+          }
+        }
+      },
+      "quill-color-accent-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7102,
+            0.8379,
+            0.8203
+          ],
+          "alpha": 1,
+          "hex": "#b5d6d1"
+        },
+        "$description": "Accent Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b5d6d1",
+            "oklch": [
+              0.85,
+              0.0351,
+              186.41
+            ],
+            "srgbHex": "#b5d6d1",
+            "srgbRgb": "rgb(181, 214, 209)",
+            "srgbComponents": [
+              0.7102,
+              0.8379,
+              0.8203
+            ]
+          }
+        }
+      },
+      "quill-color-accent-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6266,
+            0.7807,
+            0.7602
+          ],
+          "alpha": 1,
+          "hex": "#a0c7c2"
+        },
+        "$description": "Accent Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#a0c7c2",
+            "oklch": [
+              0.8,
+              0.0424,
+              186.41
+            ],
+            "srgbHex": "#a0c7c2",
+            "srgbRgb": "rgb(160, 199, 194)",
+            "srgbComponents": [
+              0.6266,
+              0.7807,
+              0.7602
+            ]
+          }
+        }
+      },
+      "quill-color-accent-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5144,
+            0.7004,
+            0.6769
+          ],
+          "alpha": 1,
+          "hex": "#83b3ad"
+        },
+        "$description": "Accent Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#83b3ad",
+            "oklch": [
+              0.73,
+              0.0512,
+              186.41
+            ],
+            "srgbHex": "#83b3ad",
+            "srgbRgb": "rgb(131, 179, 173)",
+            "srgbComponents": [
+              0.5144,
+              0.7004,
+              0.6769
+            ]
+          }
+        }
+      },
+      "quill-color-accent-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3701,
+            0.599,
+            0.5724
+          ],
+          "alpha": 1,
+          "hex": "#5e9992"
+        },
+        "$description": "Accent Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#5e9992",
+            "oklch": [
+              0.64,
+              0.0621,
+              186.41
+            ],
+            "srgbHex": "#5e9992",
+            "srgbRgb": "rgb(94, 153, 146)",
+            "srgbComponents": [
+              0.3701,
+              0.599,
+              0.5724
+            ]
+          }
+        }
+      },
+      "quill-color-accent-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.203,
+            0.4881,
+            0.4598
+          ],
+          "alpha": 1,
+          "hex": "#347c75"
+        },
+        "$description": "Accent Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#347c75",
+            "oklch": [
+              0.54,
+              0.0731,
+              186.41
+            ],
+            "srgbHex": "#347c75",
+            "srgbRgb": "rgb(52, 124, 117)",
+            "srgbComponents": [
+              0.203,
+              0.4881,
+              0.4598
+            ]
+          }
+        }
+      },
+      "quill-color-accent-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1397,
+            0.4171,
+            0.3912
+          ],
+          "alpha": 1,
+          "hex": "#246a64"
+        },
+        "$description": "Accent Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#246a64",
+            "oklch": [
+              0.48,
+              0.0702,
+              186.41
+            ],
+            "srgbHex": "#246a64",
+            "srgbRgb": "rgb(36, 106, 100)",
+            "srgbComponents": [
+              0.1397,
+              0.4171,
+              0.3912
+            ]
+          }
+        }
+      },
+      "quill-color-accent-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1179,
+            0.3436,
+            0.3221
+          ],
+          "alpha": 1,
+          "hex": "#1e5852"
+        },
+        "$description": "Accent Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1e5852",
+            "oklch": [
+              0.42,
+              0.0599,
+              186.41
+            ],
+            "srgbHex": "#1e5852",
+            "srgbRgb": "rgb(30, 88, 82)",
+            "srgbComponents": [
+              0.1179,
+              0.3436,
+              0.3221
+            ]
+          }
+        }
+      },
+      "quill-color-accent-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.1263,
+            0.1151
+          ],
+          "alpha": 1,
+          "hex": "#00201d"
+        },
+        "$description": "Accent Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#00201d",
+            "oklch": [
+              0.22,
+              0.0385,
+              186.41
+            ],
+            "srgbHex": "#00201d",
+            "srgbRgb": "rgb(0, 32, 29)",
+            "srgbComponents": [
+              0.0,
+              0.1263,
+              0.1151
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0223,
+            0.0403,
+            0.0376
+          ],
+          "alpha": 1,
+          "hex": "#060a0a"
+        },
+        "$description": "Accent Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#060a0a",
+            "oklch": [
+              0.14,
+              0.0088,
+              186.41
+            ],
+            "srgbHex": "#060a0a",
+            "srgbRgb": "rgb(6, 10, 10)",
+            "srgbComponents": [
+              0.0223,
+              0.0403,
+              0.0376
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0345,
+            0.0679,
+            0.0637
+          ],
+          "alpha": 1,
+          "hex": "#091110"
+        },
+        "$description": "Accent Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#091110",
+            "oklch": [
+              0.17,
+              0.0132,
+              186.41
+            ],
+            "srgbHex": "#091110",
+            "srgbRgb": "rgb(9, 17, 16)",
+            "srgbComponents": [
+              0.0345,
+              0.0679,
+              0.0637
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0462,
+            0.1083,
+            0.1012
+          ],
+          "alpha": 1,
+          "hex": "#0c1c1a"
+        },
+        "$description": "Accent Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0c1c1a",
+            "oklch": [
+              0.21,
+              0.0219,
+              186.41
+            ],
+            "srgbHex": "#0c1c1a",
+            "srgbRgb": "rgb(12, 28, 26)",
+            "srgbComponents": [
+              0.0462,
+              0.1083,
+              0.1012
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0557,
+            0.1507,
+            0.1407
+          ],
+          "alpha": 1,
+          "hex": "#0e2624"
+        },
+        "$description": "Accent Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0e2624",
+            "oklch": [
+              0.25,
+              0.0307,
+              186.41
+            ],
+            "srgbHex": "#0e2624",
+            "srgbRgb": "rgb(14, 38, 36)",
+            "srgbComponents": [
+              0.0557,
+              0.1507,
+              0.1407
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0795,
+            0.204,
+            0.1911
+          ],
+          "alpha": 1,
+          "hex": "#143431"
+        },
+        "$description": "Accent Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#143431",
+            "oklch": [
+              0.3,
+              0.038,
+              186.41
+            ],
+            "srgbHex": "#143431",
+            "srgbRgb": "rgb(20, 52, 49)",
+            "srgbComponents": [
+              0.0795,
+              0.204,
+              0.1911
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1152,
+            0.2701,
+            0.254
+          ],
+          "alpha": 1,
+          "hex": "#1d4541"
+        },
+        "$description": "Accent Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1d4541",
+            "oklch": [
+              0.36,
+              0.0453,
+              186.41
+            ],
+            "srgbHex": "#1d4541",
+            "srgbRgb": "rgb(29, 69, 65)",
+            "srgbComponents": [
+              0.1152,
+              0.2701,
+              0.254
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1691,
+            0.3619,
+            0.3417
+          ],
+          "alpha": 1,
+          "hex": "#2b5c57"
+        },
+        "$description": "Accent Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#2b5c57",
+            "oklch": [
+              0.44,
+              0.0541,
+              186.41
+            ],
+            "srgbHex": "#2b5c57",
+            "srgbRgb": "rgb(43, 92, 87)",
+            "srgbComponents": [
+              0.1691,
+              0.3619,
+              0.3417
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2494,
+            0.4812,
+            0.4561
+          ],
+          "alpha": 1,
+          "hex": "#407b74"
+        },
+        "$description": "Accent Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#407b74",
+            "oklch": [
+              0.54,
+              0.0629,
+              186.41
+            ],
+            "srgbHex": "#407b74",
+            "srgbRgb": "rgb(64, 123, 116)",
+            "srgbComponents": [
+              0.2494,
+              0.4812,
+              0.4561
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3029,
+            0.5829,
+            0.5528
+          ],
+          "alpha": 1,
+          "hex": "#4d958d"
+        },
+        "$description": "Accent Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#4d958d",
+            "oklch": [
+              0.62,
+              0.0731,
+              186.41
+            ],
+            "srgbHex": "#4d958d",
+            "srgbRgb": "rgb(77, 149, 141)",
+            "srgbComponents": [
+              0.3029,
+              0.5829,
+              0.5528
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3906,
+            0.653,
+            0.6231
+          ],
+          "alpha": 1,
+          "hex": "#64a79f"
+        },
+        "$description": "Accent Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#64a79f",
+            "oklch": [
+              0.68,
+              0.0694,
+              186.41
+            ],
+            "srgbHex": "#64a79f",
+            "srgbRgb": "rgb(100, 167, 159)",
+            "srgbComponents": [
+              0.3906,
+              0.653,
+              0.6231
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.605,
+            0.8182,
+            0.7912
+          ],
+          "alpha": 1,
+          "hex": "#9ad1ca"
+        },
+        "$description": "Accent Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#9ad1ca",
+            "oklch": [
+              0.82,
+              0.057,
+              186.41
+            ],
+            "srgbHex": "#9ad1ca",
+            "srgbRgb": "rgb(154, 209, 202)",
+            "srgbComponents": [
+              0.605,
+              0.8182,
+              0.7912
+            ]
+          }
+        }
+      },
+      "quill-color-accent-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8643,
+            0.9586,
+            0.9452
+          ],
+          "alpha": 1,
+          "hex": "#dcf4f1"
+        },
+        "$description": "Accent Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#dcf4f1",
+            "oklch": [
+              0.95,
+              0.0256,
+              186.41
+            ],
+            "srgbHex": "#dcf4f1",
+            "srgbRgb": "rgb(220, 244, 241)",
+            "srgbComponents": [
+              0.8643,
+              0.9586,
+              0.9452
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9846,
+            0.9876,
+            0.9872
+          ],
+          "alpha": 1,
+          "hex": "#fbfcfc"
+        },
+        "$description": "Neutral Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#fbfcfc",
+            "oklch": [
+              0.99,
+              0.0008,
+              186.41
+            ],
+            "srgbHex": "#fbfcfc",
+            "srgbRgb": "rgb(251, 252, 252)",
+            "srgbComponents": [
+              0.9846,
+              0.9876,
+              0.9872
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9568,
+            0.962,
+            0.9612
+          ],
+          "alpha": 1,
+          "hex": "#f4f5f5"
+        },
+        "$description": "Neutral Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f4f5f5",
+            "oklch": [
+              0.97,
+              0.0014,
+              186.41
+            ],
+            "srgbHex": "#f4f5f5",
+            "srgbRgb": "rgb(244, 245, 245)",
+            "srgbComponents": [
+              0.9568,
+              0.962,
+              0.9612
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9147,
+            0.924,
+            0.9226
+          ],
+          "alpha": 1,
+          "hex": "#e9eceb"
+        },
+        "$description": "Neutral Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e9eceb",
+            "oklch": [
+              0.94,
+              0.0026,
+              186.41
+            ],
+            "srgbHex": "#e9eceb",
+            "srgbRgb": "rgb(233, 236, 235)",
+            "srgbComponents": [
+              0.9147,
+              0.924,
+              0.9226
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8601,
+            0.8733,
+            0.8713
+          ],
+          "alpha": 1,
+          "hex": "#dbdfde"
+        },
+        "$description": "Neutral Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#dbdfde",
+            "oklch": [
+              0.9,
+              0.0037,
+              186.41
+            ],
+            "srgbHex": "#dbdfde",
+            "srgbRgb": "rgb(219, 223, 222)",
+            "srgbComponents": [
+              0.8601,
+              0.8733,
+              0.8713
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7933,
+            0.8107,
+            0.8081
+          ],
+          "alpha": 1,
+          "hex": "#cacfce"
+        },
+        "$description": "Neutral Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#cacfce",
+            "oklch": [
+              0.85,
+              0.0049,
+              186.41
+            ],
+            "srgbHex": "#cacfce",
+            "srgbRgb": "rgb(202, 207, 206)",
+            "srgbComponents": [
+              0.7933,
+              0.8107,
+              0.8081
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.728,
+            0.7487,
+            0.7456
+          ],
+          "alpha": 1,
+          "hex": "#babfbe"
+        },
+        "$description": "Neutral Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#babfbe",
+            "oklch": [
+              0.8,
+              0.006,
+              186.41
+            ],
+            "srgbHex": "#babfbe",
+            "srgbRgb": "rgb(186, 191, 190)",
+            "srgbComponents": [
+              0.728,
+              0.7487,
+              0.7456
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6389,
+            0.6633,
+            0.6597
+          ],
+          "alpha": 1,
+          "hex": "#a3a9a8"
+        },
+        "$description": "Neutral Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#a3a9a8",
+            "oklch": [
+              0.73,
+              0.0072,
+              186.41
+            ],
+            "srgbHex": "#a3a9a8",
+            "srgbRgb": "rgb(163, 169, 168)",
+            "srgbComponents": [
+              0.6389,
+              0.6633,
+              0.6597
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5276,
+            0.5565,
+            0.5522
+          ],
+          "alpha": 1,
+          "hex": "#878e8d"
+        },
+        "$description": "Neutral Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#878e8d",
+            "oklch": [
+              0.64,
+              0.0088,
+              186.41
+            ],
+            "srgbHex": "#878e8d",
+            "srgbRgb": "rgb(135, 142, 141)",
+            "srgbComponents": [
+              0.5276,
+              0.5565,
+              0.5522
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4092,
+            0.4419,
+            0.4371
+          ],
+          "alpha": 1,
+          "hex": "#68716f"
+        },
+        "$description": "Neutral Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#68716f",
+            "oklch": [
+              0.54,
+              0.0103,
+              186.41
+            ],
+            "srgbHex": "#68716f",
+            "srgbRgb": "rgb(104, 113, 111)",
+            "srgbComponents": [
+              0.4092,
+              0.4419,
+              0.4371
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3439,
+            0.3744,
+            0.37
+          ],
+          "alpha": 1,
+          "hex": "#585f5e"
+        },
+        "$description": "Neutral Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#585f5e",
+            "oklch": [
+              0.48,
+              0.0099,
+              186.41
+            ],
+            "srgbHex": "#585f5e",
+            "srgbRgb": "rgb(88, 95, 94)",
+            "srgbComponents": [
+              0.3439,
+              0.3744,
+              0.37
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.283,
+            0.3082,
+            0.3046
+          ],
+          "alpha": 1,
+          "hex": "#484f4e"
+        },
+        "$description": "Neutral Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#484f4e",
+            "oklch": [
+              0.42,
+              0.0084,
+              186.41
+            ],
+            "srgbHex": "#484f4e",
+            "srgbRgb": "rgb(72, 79, 78)",
+            "srgbComponents": [
+              0.283,
+              0.3082,
+              0.3046
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0932,
+            0.1077,
+            0.1056
+          ],
+          "alpha": 1,
+          "hex": "#181b1b"
+        },
+        "$description": "Neutral Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#181b1b",
+            "oklch": [
+              0.22,
+              0.0057,
+              186.41
+            ],
+            "srgbHex": "#181b1b",
+            "srgbRgb": "rgb(24, 27, 27)",
+            "srgbComponents": [
+              0.0932,
+              0.1077,
+              0.1056
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0336,
+            0.0361,
+            0.0358
+          ],
+          "alpha": 1,
+          "hex": "#090909"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#090909",
+            "oklch": [
+              0.14,
+              0.0012,
+              186.41
+            ],
+            "srgbHex": "#090909",
+            "srgbRgb": "rgb(9, 9, 9)",
+            "srgbComponents": [
+              0.0336,
+              0.0361,
+              0.0358
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0569,
+            0.0613,
+            0.0607
+          ],
+          "alpha": 1,
+          "hex": "#0f100f"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0f100f",
+            "oklch": [
+              0.17,
+              0.0019,
+              186.41
+            ],
+            "srgbHex": "#0f100f",
+            "srgbRgb": "rgb(15, 16, 15)",
+            "srgbComponents": [
+              0.0569,
+              0.0613,
+              0.0607
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0893,
+            0.097,
+            0.0959
+          ],
+          "alpha": 1,
+          "hex": "#171918"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#171918",
+            "oklch": [
+              0.21,
+              0.0031,
+              186.41
+            ],
+            "srgbHex": "#171918",
+            "srgbRgb": "rgb(23, 25, 24)",
+            "srgbComponents": [
+              0.0893,
+              0.097,
+              0.0959
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1231,
+            0.1344,
+            0.1328
+          ],
+          "alpha": 1,
+          "hex": "#1f2222"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1f2222",
+            "oklch": [
+              0.25,
+              0.0043,
+              186.41
+            ],
+            "srgbHex": "#1f2222",
+            "srgbRgb": "rgb(31, 34, 34)",
+            "srgbComponents": [
+              0.1231,
+              0.1344,
+              0.1328
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1684,
+            0.1831,
+            0.1809
+          ],
+          "alpha": 1,
+          "hex": "#2b2f2e"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#2b2f2e",
+            "oklch": [
+              0.3,
+              0.0054,
+              186.41
+            ],
+            "srgbHex": "#2b2f2e",
+            "srgbRgb": "rgb(43, 47, 46)",
+            "srgbComponents": [
+              0.1684,
+              0.1831,
+              0.1809
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2257,
+            0.244,
+            0.2413
+          ],
+          "alpha": 1,
+          "hex": "#3a3e3e"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3a3e3e",
+            "oklch": [
+              0.36,
+              0.0064,
+              186.41
+            ],
+            "srgbHex": "#3a3e3e",
+            "srgbRgb": "rgb(58, 62, 62)",
+            "srgbComponents": [
+              0.2257,
+              0.244,
+              0.2413
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3061,
+            0.3291,
+            0.3257
+          ],
+          "alpha": 1,
+          "hex": "#4e5453"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#4e5453",
+            "oklch": [
+              0.44,
+              0.0076,
+              186.41
+            ],
+            "srgbHex": "#4e5453",
+            "srgbRgb": "rgb(78, 84, 83)",
+            "srgbComponents": [
+              0.3061,
+              0.3291,
+              0.3257
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4126,
+            0.4407,
+            0.4366
+          ],
+          "alpha": 1,
+          "hex": "#69706f"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#69706f",
+            "oklch": [
+              0.54,
+              0.0089,
+              186.41
+            ],
+            "srgbHex": "#69706f",
+            "srgbRgb": "rgb(105, 112, 111)",
+            "srgbComponents": [
+              0.4126,
+              0.4407,
+              0.4366
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5005,
+            0.5342,
+            0.5293
+          ],
+          "alpha": 1,
+          "hex": "#808887"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#808887",
+            "oklch": [
+              0.62,
+              0.0103,
+              186.41
+            ],
+            "srgbHex": "#808887",
+            "srgbRgb": "rgb(128, 136, 135)",
+            "srgbComponents": [
+              0.5005,
+              0.5342,
+              0.5293
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5723,
+            0.6051,
+            0.6002
+          ],
+          "alpha": 1,
+          "hex": "#929a99"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#929a99",
+            "oklch": [
+              0.68,
+              0.0098,
+              186.41
+            ],
+            "srgbHex": "#929a99",
+            "srgbRgb": "rgb(146, 154, 153)",
+            "srgbComponents": [
+              0.5723,
+              0.6051,
+              0.6002
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7476,
+            0.7757,
+            0.7715
+          ],
+          "alpha": 1,
+          "hex": "#bfc6c5"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#bfc6c5",
+            "oklch": [
+              0.82,
+              0.008,
+              186.41
+            ],
+            "srgbHex": "#bfc6c5",
+            "srgbRgb": "rgb(191, 198, 197)",
+            "srgbComponents": [
+              0.7476,
+              0.7757,
+              0.7715
+            ]
+          }
+        }
+      },
+      "quill-color-neutral-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9249,
+            0.938,
+            0.936
+          ],
+          "alpha": 1,
+          "hex": "#ecefef"
+        },
+        "$description": "Neutral Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ecefef",
+            "oklch": [
+              0.95,
+              0.0036,
+              186.41
+            ],
+            "srgbHex": "#ecefef",
+            "srgbRgb": "rgb(236, 239, 239)",
+            "srgbComponents": [
+              0.9249,
+              0.938,
+              0.936
+            ]
+          }
+        }
+      },
+      "quill-color-success-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9723,
+            0.9945,
+            0.9719
+          ],
+          "alpha": 1,
+          "hex": "#f8fef8"
+        },
+        "$description": "Success Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f8fef8",
+            "oklch": [
+              0.99,
+              0.0096,
+              145.0
+            ],
+            "srgbHex": "#f8fef8",
+            "srgbRgb": "rgb(248, 254, 248)",
+            "srgbComponents": [
+              0.9723,
+              0.9945,
+              0.9719
+            ]
+          }
+        }
+      },
+      "quill-color-success-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9352,
+            0.9739,
+            0.9346
+          ],
+          "alpha": 1,
+          "hex": "#eef8ee"
+        },
+        "$description": "Success Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#eef8ee",
+            "oklch": [
+              0.97,
+              0.0168,
+              145.0
+            ],
+            "srgbHex": "#eef8ee",
+            "srgbRgb": "rgb(238, 248, 238)",
+            "srgbComponents": [
+              0.9352,
+              0.9739,
+              0.9346
+            ]
+          }
+        }
+      },
+      "quill-color-success-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.876,
+            0.9447,
+            0.8752
+          ],
+          "alpha": 1,
+          "hex": "#dff1df"
+        },
+        "$description": "Success Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#dff1df",
+            "oklch": [
+              0.94,
+              0.03,
+              145.0
+            ],
+            "srgbHex": "#dff1df",
+            "srgbRgb": "rgb(223, 241, 223)",
+            "srgbComponents": [
+              0.876,
+              0.9447,
+              0.8752
+            ]
+          }
+        }
+      },
+      "quill-color-success-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8041,
+            0.9025,
+            0.8034
+          ],
+          "alpha": 1,
+          "hex": "#cde6cd"
+        },
+        "$description": "Success Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#cde6cd",
+            "oklch": [
+              0.9,
+              0.0432,
+              145.0
+            ],
+            "srgbHex": "#cde6cd",
+            "srgbRgb": "rgb(205, 230, 205)",
+            "srgbComponents": [
+              0.8041,
+              0.9025,
+              0.8034
+            ]
+          }
+        }
+      },
+      "quill-color-success-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7181,
+            0.8483,
+            0.7179
+          ],
+          "alpha": 1,
+          "hex": "#b7d8b7"
+        },
+        "$description": "Success Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b7d8b7",
+            "oklch": [
+              0.85,
+              0.0576,
+              145.0
+            ],
+            "srgbHex": "#b7d8b7",
+            "srgbRgb": "rgb(183, 216, 183)",
+            "srgbComponents": [
+              0.7181,
+              0.8483,
+              0.7179
+            ]
+          }
+        }
+      },
+      "quill-color-success-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6366,
+            0.7928,
+            0.6372
+          ],
+          "alpha": 1,
+          "hex": "#a2caa2"
+        },
+        "$description": "Success Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#a2caa2",
+            "oklch": [
+              0.8,
+              0.0696,
+              145.0
+            ],
+            "srgbHex": "#a2caa2",
+            "srgbRgb": "rgb(162, 202, 162)",
+            "srgbComponents": [
+              0.6366,
+              0.7928,
+              0.6372
+            ]
+          }
+        }
+      },
+      "quill-color-success-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5273,
+            0.7141,
+            0.5299
+          ],
+          "alpha": 1,
+          "hex": "#86b687"
+        },
+        "$description": "Success Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#86b687",
+            "oklch": [
+              0.73,
+              0.084,
+              145.0
+            ],
+            "srgbHex": "#86b687",
+            "srgbRgb": "rgb(134, 182, 135)",
+            "srgbComponents": [
+              0.5273,
+              0.7141,
+              0.5299
+            ]
+          }
+        }
+      },
+      "quill-color-success-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.388,
+            0.614,
+            0.3953
+          ],
+          "alpha": 1,
+          "hex": "#639d65"
+        },
+        "$description": "Success Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#639d65",
+            "oklch": [
+              0.64,
+              0.102,
+              145.0
+            ],
+            "srgbHex": "#639d65",
+            "srgbRgb": "rgb(99, 157, 101)",
+            "srgbComponents": [
+              0.388,
+              0.614,
+              0.3953
+            ]
+          }
+        }
+      },
+      "quill-color-success-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2317,
+            0.5036,
+            0.2504
+          ],
+          "alpha": 1,
+          "hex": "#3b8040"
+        },
+        "$description": "Success Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3b8040",
+            "oklch": [
+              0.54,
+              0.12,
+              145.0
+            ],
+            "srgbHex": "#3b8040",
+            "srgbRgb": "rgb(59, 128, 64)",
+            "srgbComponents": [
+              0.2317,
+              0.5036,
+              0.2504
+            ]
+          }
+        }
+      },
+      "quill-color-success-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.171,
+            0.4312,
+            0.1926
+          ],
+          "alpha": 1,
+          "hex": "#2c6e31"
+        },
+        "$description": "Success Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#2c6e31",
+            "oklch": [
+              0.48,
+              0.1152,
+              145.0
+            ],
+            "srgbHex": "#2c6e31",
+            "srgbRgb": "rgb(44, 110, 49)",
+            "srgbComponents": [
+              0.171,
+              0.4312,
+              0.1926
+            ]
+          }
+        }
+      },
+      "quill-color-success-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1423,
+            0.3554,
+            0.159
+          ],
+          "alpha": 1,
+          "hex": "#245b29"
+        },
+        "$description": "Success Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#245b29",
+            "oklch": [
+              0.42,
+              0.0984,
+              145.0
+            ],
+            "srgbHex": "#245b29",
+            "srgbRgb": "rgb(36, 91, 41)",
+            "srgbComponents": [
+              0.1423,
+              0.3554,
+              0.159
+            ]
+          }
+        }
+      },
+      "quill-color-success-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0059,
+            0.1333,
+            0.0185
+          ],
+          "alpha": 1,
+          "hex": "#022205"
+        },
+        "$description": "Success Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#022205",
+            "oklch": [
+              0.22,
+              0.066,
+              145.0
+            ],
+            "srgbHex": "#022205",
+            "srgbRgb": "rgb(2, 34, 5)",
+            "srgbComponents": [
+              0.0059,
+              0.1333,
+              0.0185
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0233,
+            0.0419,
+            0.0234
+          ],
+          "alpha": 1,
+          "hex": "#060b06"
+        },
+        "$description": "Success Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#060b06",
+            "oklch": [
+              0.14,
+              0.0144,
+              145.0
+            ],
+            "srgbHex": "#060b06",
+            "srgbRgb": "rgb(6, 11, 6)",
+            "srgbComponents": [
+              0.0233,
+              0.0419,
+              0.0234
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0367,
+            0.0703,
+            0.0373
+          ],
+          "alpha": 1,
+          "hex": "#09120a"
+        },
+        "$description": "Success Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#09120a",
+            "oklch": [
+              0.17,
+              0.0216,
+              145.0
+            ],
+            "srgbHex": "#09120a",
+            "srgbRgb": "rgb(9, 18, 10)",
+            "srgbComponents": [
+              0.0367,
+              0.0703,
+              0.0373
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0512,
+            0.1122,
+            0.0536
+          ],
+          "alpha": 1,
+          "hex": "#0d1d0e"
+        },
+        "$description": "Success Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0d1d0e",
+            "oklch": [
+              0.21,
+              0.036,
+              145.0
+            ],
+            "srgbHex": "#0d1d0e",
+            "srgbRgb": "rgb(13, 29, 14)",
+            "srgbComponents": [
+              0.0512,
+              0.1122,
+              0.0536
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0643,
+            0.1562,
+            0.0694
+          ],
+          "alpha": 1,
+          "hex": "#102812"
+        },
+        "$description": "Success Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#102812",
+            "oklch": [
+              0.25,
+              0.0504,
+              145.0
+            ],
+            "srgbHex": "#102812",
+            "srgbRgb": "rgb(16, 40, 18)",
+            "srgbComponents": [
+              0.0643,
+              0.1562,
+              0.0694
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0912,
+            0.2111,
+            0.0983
+          ],
+          "alpha": 1,
+          "hex": "#173619"
+        },
+        "$description": "Success Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#173619",
+            "oklch": [
+              0.3,
+              0.0624,
+              145.0
+            ],
+            "srgbHex": "#173619",
+            "srgbRgb": "rgb(23, 54, 25)",
+            "srgbComponents": [
+              0.0912,
+              0.2111,
+              0.0983
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1296,
+            0.279,
+            0.1383
+          ],
+          "alpha": 1,
+          "hex": "#214723"
+        },
+        "$description": "Success Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#214723",
+            "oklch": [
+              0.36,
+              0.0744,
+              145.0
+            ],
+            "srgbHex": "#214723",
+            "srgbRgb": "rgb(33, 71, 35)",
+            "srgbComponents": [
+              0.1296,
+              0.279,
+              0.1383
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1867,
+            0.3731,
+            0.197
+          ],
+          "alpha": 1,
+          "hex": "#305f32"
+        },
+        "$description": "Success Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#305f32",
+            "oklch": [
+              0.44,
+              0.0888,
+              145.0
+            ],
+            "srgbHex": "#305f32",
+            "srgbRgb": "rgb(48, 95, 50)",
+            "srgbComponents": [
+              0.1867,
+              0.3731,
+              0.197
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2696,
+            0.4951,
+            0.2806
+          ],
+          "alpha": 1,
+          "hex": "#457e48"
+        },
+        "$description": "Success Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#457e48",
+            "oklch": [
+              0.54,
+              0.1032,
+              145.0
+            ],
+            "srgbHex": "#457e48",
+            "srgbRgb": "rgb(69, 126, 72)",
+            "srgbComponents": [
+              0.2696,
+              0.4951,
+              0.2806
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3275,
+            0.5996,
+            0.3412
+          ],
+          "alpha": 1,
+          "hex": "#549957"
+        },
+        "$description": "Success Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#549957",
+            "oklch": [
+              0.62,
+              0.12,
+              145.0
+            ],
+            "srgbHex": "#549957",
+            "srgbRgb": "rgb(84, 153, 87)",
+            "srgbComponents": [
+              0.3275,
+              0.5996,
+              0.3412
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4117,
+            0.6699,
+            0.4211
+          ],
+          "alpha": 1,
+          "hex": "#69ab6b"
+        },
+        "$description": "Success Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#69ab6b",
+            "oklch": [
+              0.68,
+              0.114,
+              145.0
+            ],
+            "srgbHex": "#69ab6b",
+            "srgbRgb": "rgb(105, 171, 107)",
+            "srgbComponents": [
+              0.4117,
+              0.6699,
+              0.4211
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6197,
+            0.8339,
+            0.6227
+          ],
+          "alpha": 1,
+          "hex": "#9ed59f"
+        },
+        "$description": "Success Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#9ed59f",
+            "oklch": [
+              0.82,
+              0.0936,
+              145.0
+            ],
+            "srgbHex": "#9ed59f",
+            "srgbRgb": "rgb(158, 213, 159)",
+            "srgbComponents": [
+              0.6197,
+              0.8339,
+              0.6227
+            ]
+          }
+        }
+      },
+      "quill-color-success-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.87,
+            0.9668,
+            0.8691
+          ],
+          "alpha": 1,
+          "hex": "#def7de"
+        },
+        "$description": "Success Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#def7de",
+            "oklch": [
+              0.95,
+              0.042,
+              145.0
+            ],
+            "srgbHex": "#def7de",
+            "srgbRgb": "rgb(222, 247, 222)",
+            "srgbComponents": [
+              0.87,
+              0.9668,
+              0.8691
+            ]
+          }
+        }
+      },
+      "quill-color-warning-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.9848,
+            0.9648
+          ],
+          "alpha": 1,
+          "hex": "#fffbf6"
+        },
+        "$description": "Warning Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#fffbf6",
+            "oklch": [
+              0.99,
+              0.0079,
+              75.0
+            ],
+            "srgbHex": "#fffbf6",
+            "srgbRgb": "rgb(255, 251, 246)",
+            "srgbComponents": [
+              1.0,
+              0.9848,
+              0.9648
+            ]
+          }
+        }
+      },
+      "quill-color-warning-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9905,
+            0.9557,
+            0.9098
+          ],
+          "alpha": 1,
+          "hex": "#fdf4e8"
+        },
+        "$description": "Warning Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#fdf4e8",
+            "oklch": [
+              0.97,
+              0.0182,
+              75.0
+            ],
+            "srgbHex": "#fdf4e8",
+            "srgbRgb": "rgb(253, 244, 232)",
+            "srgbComponents": [
+              0.9905,
+              0.9557,
+              0.9098
+            ]
+          }
+        }
+      },
+      "quill-color-warning-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9741,
+            0.9123,
+            0.8306
+          ],
+          "alpha": 1,
+          "hex": "#f8e9d4"
+        },
+        "$description": "Warning Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f8e9d4",
+            "oklch": [
+              0.94,
+              0.0325,
+              75.0
+            ],
+            "srgbHex": "#f8e9d4",
+            "srgbRgb": "rgb(248, 233, 212)",
+            "srgbComponents": [
+              0.9741,
+              0.9123,
+              0.8306
+            ]
+          }
+        }
+      },
+      "quill-color-warning-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9442,
+            0.8561,
+            0.7387
+          ],
+          "alpha": 1,
+          "hex": "#f1dabc"
+        },
+        "$description": "Warning Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f1dabc",
+            "oklch": [
+              0.9,
+              0.0468,
+              75.0
+            ],
+            "srgbHex": "#f1dabc",
+            "srgbRgb": "rgb(241, 218, 188)",
+            "srgbComponents": [
+              0.9442,
+              0.8561,
+              0.7387
+            ]
+          }
+        }
+      },
+      "quill-color-warning-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9028,
+            0.7868,
+            0.6306
+          ],
+          "alpha": 1,
+          "hex": "#e6c9a1"
+        },
+        "$description": "Warning Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e6c9a1",
+            "oklch": [
+              0.85,
+              0.0624,
+              75.0
+            ],
+            "srgbHex": "#e6c9a1",
+            "srgbRgb": "rgb(230, 201, 161)",
+            "srgbComponents": [
+              0.9028,
+              0.7868,
+              0.6306
+            ]
+          }
+        }
+      },
+      "quill-color-warning-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8574,
+            0.7189,
+            0.5299
+          ],
+          "alpha": 1,
+          "hex": "#dbb787"
+        },
+        "$description": "Warning Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#dbb787",
+            "oklch": [
+              0.8,
+              0.0754,
+              75.0
+            ],
+            "srgbHex": "#dbb787",
+            "srgbRgb": "rgb(219, 183, 135)",
+            "srgbComponents": [
+              0.8574,
+              0.7189,
+              0.5299
+            ]
+          }
+        }
+      },
+      "quill-color-warning-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7899,
+            0.6259,
+            0.3952
+          ],
+          "alpha": 1,
+          "hex": "#c9a065"
+        },
+        "$description": "Warning Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#c9a065",
+            "oklch": [
+              0.73,
+              0.091,
+              75.0
+            ],
+            "srgbHex": "#c9a065",
+            "srgbRgb": "rgb(201, 160, 101)",
+            "srgbComponents": [
+              0.7899,
+              0.6259,
+              0.3952
+            ]
+          }
+        }
+      },
+      "quill-color-warning-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7023,
+            0.508,
+            0.2079
+          ],
+          "alpha": 1,
+          "hex": "#b38235"
+        },
+        "$description": "Warning Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b38235",
+            "oklch": [
+              0.64,
+              0.1105,
+              75.0
+            ],
+            "srgbHex": "#b38235",
+            "srgbRgb": "rgb(179, 130, 53)",
+            "srgbComponents": [
+              0.7023,
+              0.508,
+              0.2079
+            ]
+          }
+        }
+      },
+      "quill-color-warning-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5829,
+            0.3893,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#956300"
+        },
+        "$description": "Warning Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#956300",
+            "oklch": [
+              0.54,
+              0.1139,
+              75.0
+            ],
+            "srgbHex": "#956300",
+            "srgbRgb": "rgb(149, 99, 0)",
+            "srgbComponents": [
+              0.5829,
+              0.3893,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4956,
+            0.3284,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#7e5400"
+        },
+        "$description": "Warning Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#7e5400",
+            "oklch": [
+              0.48,
+              0.1013,
+              75.0
+            ],
+            "srgbHex": "#7e5400",
+            "srgbRgb": "rgb(126, 84, 0)",
+            "srgbComponents": [
+              0.4956,
+              0.3284,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.411,
+            0.2695,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#694500"
+        },
+        "$description": "Warning Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#694500",
+            "oklch": [
+              0.42,
+              0.0886,
+              75.0
+            ],
+            "srgbHex": "#694500",
+            "srgbRgb": "rgb(105, 69, 0)",
+            "srgbComponents": [
+              0.411,
+              0.2695,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1526,
+            0.0896,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#271700"
+        },
+        "$description": "Warning Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#271700",
+            "oklch": [
+              0.22,
+              0.0464,
+              75.0
+            ],
+            "srgbHex": "#271700",
+            "srgbRgb": "rgb(39, 23, 0)",
+            "srgbComponents": [
+              0.1526,
+              0.0896,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0505,
+            0.0323,
+            0.0139
+          ],
+          "alpha": 1,
+          "hex": "#0d0804"
+        },
+        "$description": "Warning Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0d0804",
+            "oklch": [
+              0.14,
+              0.0156,
+              75.0
+            ],
+            "srgbHex": "#0d0804",
+            "srgbRgb": "rgb(13, 8, 4)",
+            "srgbComponents": [
+              0.0505,
+              0.0323,
+              0.0139
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0838,
+            0.0544,
+            0.0176
+          ],
+          "alpha": 1,
+          "hex": "#150e04"
+        },
+        "$description": "Warning Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#150e04",
+            "oklch": [
+              0.17,
+              0.0234,
+              75.0
+            ],
+            "srgbHex": "#150e04",
+            "srgbRgb": "rgb(21, 14, 4)",
+            "srgbComponents": [
+              0.0838,
+              0.0544,
+              0.0176
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1358,
+            0.0837,
+            0.0105
+          ],
+          "alpha": 1,
+          "hex": "#231503"
+        },
+        "$description": "Warning Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#231503",
+            "oklch": [
+              0.21,
+              0.039,
+              75.0
+            ],
+            "srgbHex": "#231503",
+            "srgbRgb": "rgb(35, 21, 3)",
+            "srgbComponents": [
+              0.1358,
+              0.0837,
+              0.0105
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1886,
+            0.1147,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#301d00"
+        },
+        "$description": "Warning Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#301d00",
+            "oklch": [
+              0.25,
+              0.0527,
+              75.0
+            ],
+            "srgbHex": "#301d00",
+            "srgbRgb": "rgb(48, 29, 0)",
+            "srgbComponents": [
+              0.1886,
+              0.1147,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.251,
+            0.1581,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#402800"
+        },
+        "$description": "Warning Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#402800",
+            "oklch": [
+              0.3,
+              0.0633,
+              75.0
+            ],
+            "srgbHex": "#402800",
+            "srgbRgb": "rgb(64, 40, 0)",
+            "srgbComponents": [
+              0.251,
+              0.1581,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3293,
+            0.2126,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#543600"
+        },
+        "$description": "Warning Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#543600",
+            "oklch": [
+              0.36,
+              0.0759,
+              75.0
+            ],
+            "srgbHex": "#543600",
+            "srgbRgb": "rgb(84, 54, 0)",
+            "srgbComponents": [
+              0.3293,
+              0.2126,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4389,
+            0.2889,
+            0.0
+          ],
+          "alpha": 1,
+          "hex": "#704a00"
+        },
+        "$description": "Warning Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#704a00",
+            "oklch": [
+              0.44,
+              0.0928,
+              75.0
+            ],
+            "srgbHex": "#704a00",
+            "srgbRgb": "rgb(112, 74, 0)",
+            "srgbComponents": [
+              0.4389,
+              0.2889,
+              0.0
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5803,
+            0.3905,
+            0.0266
+          ],
+          "alpha": 1,
+          "hex": "#946407"
+        },
+        "$description": "Warning Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#946407",
+            "oklch": [
+              0.54,
+              0.1118,
+              75.0
+            ],
+            "srgbHex": "#946407",
+            "srgbRgb": "rgb(148, 100, 7)",
+            "srgbComponents": [
+              0.5803,
+              0.3905,
+              0.0266
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7022,
+            0.4735,
+            0.0131
+          ],
+          "alpha": 1,
+          "hex": "#b37903"
+        },
+        "$description": "Warning Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b37903",
+            "oklch": [
+              0.62,
+              0.13,
+              75.0
+            ],
+            "srgbHex": "#b37903",
+            "srgbRgb": "rgb(179, 121, 3)",
+            "srgbComponents": [
+              0.7022,
+              0.4735,
+              0.0131
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.77,
+            0.549,
+            0.1971
+          ],
+          "alpha": 1,
+          "hex": "#c48c32"
+        },
+        "$description": "Warning Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#c48c32",
+            "oklch": [
+              0.68,
+              0.1235,
+              75.0
+            ],
+            "srgbHex": "#c48c32",
+            "srgbRgb": "rgb(196, 140, 50)",
+            "srgbComponents": [
+              0.77,
+              0.549,
+              0.1971
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9208,
+            0.7327,
+            0.4685
+          ],
+          "alpha": 1,
+          "hex": "#ebbb77"
+        },
+        "$description": "Warning Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ebbb77",
+            "oklch": [
+              0.82,
+              0.1014,
+              75.0
+            ],
+            "srgbHex": "#ebbb77",
+            "srgbRgb": "rgb(235, 187, 119)",
+            "srgbComponents": [
+              0.9208,
+              0.7327,
+              0.4685
+            ]
+          }
+        }
+      },
+      "quill-color-warning-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.9227,
+            0.8203
+          ],
+          "alpha": 1,
+          "hex": "#ffebd1"
+        },
+        "$description": "Warning Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ffebd1",
+            "oklch": [
+              0.95,
+              0.0405,
+              75.0
+            ],
+            "srgbHex": "#ffebd1",
+            "srgbRgb": "rgb(255, 235, 209)",
+            "srgbComponents": [
+              1.0,
+              0.9227,
+              0.8203
+            ]
+          }
+        }
+      },
+      "quill-color-danger-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.9825,
+            0.9806
+          ],
+          "alpha": 1,
+          "hex": "#fffbfa"
+        },
+        "$description": "Danger Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#fffbfa",
+            "oklch": [
+              0.99,
+              0.0048,
+              25.0
+            ],
+            "srgbHex": "#fffbfa",
+            "srgbRgb": "rgb(255, 251, 250)",
+            "srgbComponents": [
+              1.0,
+              0.9825,
+              0.9806
+            ]
+          }
+        }
+      },
+      "quill-color-danger-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.9474,
+            0.9416
+          ],
+          "alpha": 1,
+          "hex": "#fff2f0"
+        },
+        "$description": "Danger Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#fff2f0",
+            "oklch": [
+              0.97,
+              0.0147,
+              25.0
+            ],
+            "srgbHex": "#fff2f0",
+            "srgbRgb": "rgb(255, 242, 240)",
+            "srgbComponents": [
+              1.0,
+              0.9474,
+              0.9416
+            ]
+          }
+        }
+      },
+      "quill-color-danger-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.894,
+            0.8827
+          ],
+          "alpha": 1,
+          "hex": "#ffe4e1"
+        },
+        "$description": "Danger Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ffe4e1",
+            "oklch": [
+              0.94,
+              0.0301,
+              25.0
+            ],
+            "srgbHex": "#ffe4e1",
+            "srgbRgb": "rgb(255, 228, 225)",
+            "srgbComponents": [
+              1.0,
+              0.894,
+              0.8827
+            ]
+          }
+        }
+      },
+      "quill-color-danger-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.8215,
+            0.8032
+          ],
+          "alpha": 1,
+          "hex": "#ffd1cd"
+        },
+        "$description": "Danger Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ffd1cd",
+            "oklch": [
+              0.9,
+              0.0519,
+              25.0
+            ],
+            "srgbHex": "#ffd1cd",
+            "srgbRgb": "rgb(255, 209, 205)",
+            "srgbComponents": [
+              1.0,
+              0.8215,
+              0.8032
+            ]
+          }
+        }
+      },
+      "quill-color-danger-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.979,
+            0.7378,
+            0.7144
+          ],
+          "alpha": 1,
+          "hex": "#fabcb6"
+        },
+        "$description": "Danger Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#fabcb6",
+            "oklch": [
+              0.85,
+              0.072,
+              25.0
+            ],
+            "srgbHex": "#fabcb6",
+            "srgbRgb": "rgb(250, 188, 182)",
+            "srgbComponents": [
+              0.979,
+              0.7378,
+              0.7144
+            ]
+          }
+        }
+      },
+      "quill-color-danger-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9445,
+            0.6595,
+            0.6334
+          ],
+          "alpha": 1,
+          "hex": "#f1a8a2"
+        },
+        "$description": "Danger Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f1a8a2",
+            "oklch": [
+              0.8,
+              0.087,
+              25.0
+            ],
+            "srgbHex": "#f1a8a2",
+            "srgbRgb": "rgb(241, 168, 162)",
+            "srgbComponents": [
+              0.9445,
+              0.6595,
+              0.6334
+            ]
+          }
+        }
+      },
+      "quill-color-danger-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8872,
+            0.5533,
+            0.526
+          ],
+          "alpha": 1,
+          "hex": "#e28d86"
+        },
+        "$description": "Danger Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e28d86",
+            "oklch": [
+              0.73,
+              0.105,
+              25.0
+            ],
+            "srgbHex": "#e28d86",
+            "srgbRgb": "rgb(226, 141, 134)",
+            "srgbComponents": [
+              0.8872,
+              0.5533,
+              0.526
+            ]
+          }
+        }
+      },
+      "quill-color-danger-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8086,
+            0.4168,
+            0.3921
+          ],
+          "alpha": 1,
+          "hex": "#ce6a64"
+        },
+        "$description": "Danger Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ce6a64",
+            "oklch": [
+              0.64,
+              0.1275,
+              25.0
+            ],
+            "srgbHex": "#ce6a64",
+            "srgbRgb": "rgb(206, 106, 100)",
+            "srgbComponents": [
+              0.8086,
+              0.4168,
+              0.3921
+            ]
+          }
+        }
+      },
+      "quill-color-danger-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7121,
+            0.2615,
+            0.2495
+          ],
+          "alpha": 1,
+          "hex": "#b64340"
+        },
+        "$description": "Danger Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b64340",
+            "oklch": [
+              0.54,
+              0.15,
+              25.0
+            ],
+            "srgbHex": "#b64340",
+            "srgbRgb": "rgb(182, 67, 64)",
+            "srgbComponents": [
+              0.7121,
+              0.2615,
+              0.2495
+            ]
+          }
+        }
+      },
+      "quill-color-danger-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6231,
+            0.1982,
+            0.1927
+          ],
+          "alpha": 1,
+          "hex": "#9f3331"
+        },
+        "$description": "Danger Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#9f3331",
+            "oklch": [
+              0.48,
+              0.144,
+              25.0
+            ],
+            "srgbHex": "#9f3331",
+            "srgbRgb": "rgb(159, 51, 49)",
+            "srgbComponents": [
+              0.6231,
+              0.1982,
+              0.1927
+            ]
+          }
+        }
+      },
+      "quill-color-danger-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5145,
+            0.1649,
+            0.1588
+          ],
+          "alpha": 1,
+          "hex": "#832a28"
+        },
+        "$description": "Danger Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#832a28",
+            "oklch": [
+              0.42,
+              0.123,
+              25.0
+            ],
+            "srgbHex": "#832a28",
+            "srgbRgb": "rgb(131, 42, 40)",
+            "srgbComponents": [
+              0.5145,
+              0.1649,
+              0.1588
+            ]
+          }
+        }
+      },
+      "quill-color-danger-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2205,
+            0.012,
+            0.0202
+          ],
+          "alpha": 1,
+          "hex": "#380305"
+        },
+        "$description": "Danger Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#380305",
+            "oklch": [
+              0.22,
+              0.0825,
+              25.0
+            ],
+            "srgbHex": "#380305",
+            "srgbRgb": "rgb(56, 3, 5)",
+            "srgbComponents": [
+              0.2205,
+              0.012,
+              0.0202
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0618,
+            0.0256,
+            0.0231
+          ],
+          "alpha": 1,
+          "hex": "#100706"
+        },
+        "$description": "Danger Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#100706",
+            "oklch": [
+              0.14,
+              0.018,
+              25.0
+            ],
+            "srgbHex": "#100706",
+            "srgbRgb": "rgb(16, 7, 6)",
+            "srgbComponents": [
+              0.0618,
+              0.0256,
+              0.0231
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1008,
+            0.0413,
+            0.0367
+          ],
+          "alpha": 1,
+          "hex": "#1a0b09"
+        },
+        "$description": "Danger Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1a0b09",
+            "oklch": [
+              0.17,
+              0.027,
+              25.0
+            ],
+            "srgbHex": "#1a0b09",
+            "srgbRgb": "rgb(26, 11, 9)",
+            "srgbComponents": [
+              0.1008,
+              0.0413,
+              0.0367
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1636,
+            0.0588,
+            0.0528
+          ],
+          "alpha": 1,
+          "hex": "#2a0f0d"
+        },
+        "$description": "Danger Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#2a0f0d",
+            "oklch": [
+              0.21,
+              0.045,
+              25.0
+            ],
+            "srgbHex": "#2a0f0d",
+            "srgbRgb": "rgb(42, 15, 13)",
+            "srgbComponents": [
+              0.1636,
+              0.0588,
+              0.0528
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2295,
+            0.0749,
+            0.0687
+          ],
+          "alpha": 1,
+          "hex": "#3b1312"
+        },
+        "$description": "Danger Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3b1312",
+            "oklch": [
+              0.25,
+              0.063,
+              25.0
+            ],
+            "srgbHex": "#3b1312",
+            "srgbRgb": "rgb(59, 19, 18)",
+            "srgbComponents": [
+              0.2295,
+              0.0749,
+              0.0687
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3057,
+            0.1048,
+            0.0975
+          ],
+          "alpha": 1,
+          "hex": "#4e1b19"
+        },
+        "$description": "Danger Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#4e1b19",
+            "oklch": [
+              0.3,
+              0.078,
+              25.0
+            ],
+            "srgbHex": "#4e1b19",
+            "srgbRgb": "rgb(78, 27, 25)",
+            "srgbComponents": [
+              0.3057,
+              0.1048,
+              0.0975
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3971,
+            0.1466,
+            0.1373
+          ],
+          "alpha": 1,
+          "hex": "#652523"
+        },
+        "$description": "Danger Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#652523",
+            "oklch": [
+              0.36,
+              0.093,
+              25.0
+            ],
+            "srgbHex": "#652523",
+            "srgbRgb": "rgb(101, 37, 35)",
+            "srgbComponents": [
+              0.3971,
+              0.1466,
+              0.1373
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.522,
+            0.2082,
+            0.1956
+          ],
+          "alpha": 1,
+          "hex": "#853532"
+        },
+        "$description": "Danger Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#853532",
+            "oklch": [
+              0.44,
+              0.111,
+              25.0
+            ],
+            "srgbHex": "#853532",
+            "srgbRgb": "rgb(133, 53, 50)",
+            "srgbComponents": [
+              0.522,
+              0.2082,
+              0.1956
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6787,
+            0.2963,
+            0.2785
+          ],
+          "alpha": 1,
+          "hex": "#ad4c47"
+        },
+        "$description": "Danger Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ad4c47",
+            "oklch": [
+              0.54,
+              0.129,
+              25.0
+            ],
+            "srgbHex": "#ad4c47",
+            "srgbRgb": "rgb(173, 76, 71)",
+            "srgbComponents": [
+              0.6787,
+              0.2963,
+              0.2785
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8201,
+            0.3596,
+            0.3388
+          ],
+          "alpha": 1,
+          "hex": "#d15c56"
+        },
+        "$description": "Danger Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#d15c56",
+            "oklch": [
+              0.62,
+              0.15,
+              25.0
+            ],
+            "srgbHex": "#d15c56",
+            "srgbRgb": "rgb(209, 92, 86)",
+            "srgbComponents": [
+              0.8201,
+              0.3596,
+              0.3388
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.889,
+            0.444,
+            0.4177
+          ],
+          "alpha": 1,
+          "hex": "#e3716b"
+        },
+        "$description": "Danger Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e3716b",
+            "oklch": [
+              0.68,
+              0.1425,
+              25.0
+            ],
+            "srgbHex": "#e3716b",
+            "srgbRgb": "rgb(227, 113, 107)",
+            "srgbComponents": [
+              0.889,
+              0.444,
+              0.4177
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.6687,
+            0.6397
+          ],
+          "alpha": 1,
+          "hex": "#ffaba3"
+        },
+        "$description": "Danger Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ffaba3",
+            "oklch": [
+              0.82,
+              0.1008,
+              25.0
+            ],
+            "srgbHex": "#ffaba3",
+            "srgbRgb": "rgb(255, 171, 163)",
+            "srgbComponents": [
+              1.0,
+              0.6687,
+              0.6397
+            ]
+          }
+        }
+      },
+      "quill-color-danger-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            0.9119,
+            0.9024
+          ],
+          "alpha": 1,
+          "hex": "#ffe9e6"
+        },
+        "$description": "Danger Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ffe9e6",
+            "oklch": [
+              0.95,
+              0.0248,
+              25.0
+            ],
+            "srgbHex": "#ffe9e6",
+            "srgbRgb": "rgb(255, 233, 230)",
+            "srgbComponents": [
+              1.0,
+              0.9119,
+              0.9024
+            ]
+          }
+        }
+      },
+      "quill-color-info-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9778,
+            0.9884,
+            1.0
+          ],
+          "alpha": 1,
+          "hex": "#f9fcff"
+        },
+        "$description": "Info Radix-inspired light functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#f9fcff",
+            "oklch": [
+              0.99,
+              0.0049,
+              250.0
+            ],
+            "srgbHex": "#f9fcff",
+            "srgbRgb": "rgb(249, 252, 255)",
+            "srgbComponents": [
+              0.9778,
+              0.9884,
+              1.0
+            ]
+          }
+        }
+      },
+      "quill-color-info-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9331,
+            0.9653,
+            1.0
+          ],
+          "alpha": 1,
+          "hex": "#eef6ff"
+        },
+        "$description": "Info Radix-inspired light functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#eef6ff",
+            "oklch": [
+              0.97,
+              0.0147,
+              250.0
+            ],
+            "srgbHex": "#eef6ff",
+            "srgbRgb": "rgb(238, 246, 255)",
+            "srgbComponents": [
+              0.9331,
+              0.9653,
+              1.0
+            ]
+          }
+        }
+      },
+      "quill-color-info-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8656,
+            0.9305,
+            1.0
+          ],
+          "alpha": 1,
+          "hex": "#ddedff"
+        },
+        "$description": "Info Radix-inspired light functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#ddedff",
+            "oklch": [
+              0.94,
+              0.0298,
+              250.0
+            ],
+            "srgbHex": "#ddedff",
+            "srgbRgb": "rgb(221, 237, 255)",
+            "srgbComponents": [
+              0.8656,
+              0.9305,
+              1.0
+            ]
+          }
+        }
+      },
+      "quill-color-info-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7888,
+            0.8821,
+            0.9816
+          ],
+          "alpha": 1,
+          "hex": "#c9e1fa"
+        },
+        "$description": "Info Radix-inspired light functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#c9e1fa",
+            "oklch": [
+              0.9,
+              0.0432,
+              250.0
+            ],
+            "srgbHex": "#c9e1fa",
+            "srgbRgb": "rgb(201, 225, 250)",
+            "srgbComponents": [
+              0.7888,
+              0.8821,
+              0.9816
+            ]
+          }
+        }
+      },
+      "quill-color-info-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6978,
+            0.8212,
+            0.9519
+          ],
+          "alpha": 1,
+          "hex": "#b2d1f3"
+        },
+        "$description": "Info Radix-inspired light functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#b2d1f3",
+            "oklch": [
+              0.85,
+              0.0576,
+              250.0
+            ],
+            "srgbHex": "#b2d1f3",
+            "srgbRgb": "rgb(178, 209, 243)",
+            "srgbComponents": [
+              0.6978,
+              0.8212,
+              0.9519
+            ]
+          }
+        }
+      },
+      "quill-color-info-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6122,
+            0.7601,
+            0.9157
+          ],
+          "alpha": 1,
+          "hex": "#9cc2ea"
+        },
+        "$description": "Info Radix-inspired light functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#9cc2ea",
+            "oklch": [
+              0.8,
+              0.0696,
+              250.0
+            ],
+            "srgbHex": "#9cc2ea",
+            "srgbRgb": "rgb(156, 194, 234)",
+            "srgbComponents": [
+              0.6122,
+              0.7601,
+              0.9157
+            ]
+          }
+        }
+      },
+      "quill-color-info-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4979,
+            0.6748,
+            0.8587
+          ],
+          "alpha": 1,
+          "hex": "#7facdb"
+        },
+        "$description": "Info Radix-inspired light functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#7facdb",
+            "oklch": [
+              0.73,
+              0.084,
+              250.0
+            ],
+            "srgbHex": "#7facdb",
+            "srgbRgb": "rgb(127, 172, 219)",
+            "srgbComponents": [
+              0.4979,
+              0.6748,
+              0.8587
+            ]
+          }
+        }
+      },
+      "quill-color-info-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3519,
+            0.5662,
+            0.7835
+          ],
+          "alpha": 1,
+          "hex": "#5a90c8"
+        },
+        "$description": "Info Radix-inspired light functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#5a90c8",
+            "oklch": [
+              0.64,
+              0.102,
+              250.0
+            ],
+            "srgbHex": "#5a90c8",
+            "srgbRgb": "rgb(90, 144, 200)",
+            "srgbComponents": [
+              0.3519,
+              0.5662,
+              0.7835
+            ]
+          }
+        }
+      },
+      "quill-color-info-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1845,
+            0.4468,
+            0.6949
+          ],
+          "alpha": 1,
+          "hex": "#2f72b1"
+        },
+        "$description": "Info Radix-inspired light functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#2f72b1",
+            "oklch": [
+              0.54,
+              0.12,
+              250.0
+            ],
+            "srgbHex": "#2f72b1",
+            "srgbRgb": "rgb(47, 114, 177)",
+            "srgbComponents": [
+              0.1845,
+              0.4468,
+              0.6949
+            ]
+          }
+        }
+      },
+      "quill-color-info-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1228,
+            0.3774,
+            0.6096
+          ],
+          "alpha": 1,
+          "hex": "#1f609b"
+        },
+        "$description": "Info Radix-inspired light functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1f609b",
+            "oklch": [
+              0.48,
+              0.1152,
+              250.0
+            ],
+            "srgbHex": "#1f609b",
+            "srgbRgb": "rgb(31, 96, 155)",
+            "srgbComponents": [
+              0.1228,
+              0.3774,
+              0.6096
+            ]
+          }
+        }
+      },
+      "quill-color-info-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1038,
+            0.3112,
+            0.5027
+          ],
+          "alpha": 1,
+          "hex": "#1a4f80"
+        },
+        "$description": "Info Radix-inspired light functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1a4f80",
+            "oklch": [
+              0.42,
+              0.0984,
+              250.0
+            ],
+            "srgbHex": "#1a4f80",
+            "srgbRgb": "rgb(26, 79, 128)",
+            "srgbComponents": [
+              0.1038,
+              0.3112,
+              0.5027
+            ]
+          }
+        }
+      },
+      "quill-color-info-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0,
+            0.107,
+            0.2115
+          ],
+          "alpha": 1,
+          "hex": "#001b36"
+        },
+        "$description": "Info Radix-inspired light functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#001b36",
+            "oklch": [
+              0.22,
+              0.0623,
+              250.0
+            ],
+            "srgbHex": "#001b36",
+            "srgbRgb": "rgb(0, 27, 54)",
+            "srgbComponents": [
+              0.0,
+              0.107,
+              0.2115
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-1": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0209,
+            0.0375,
+            0.0583
+          ],
+          "alpha": 1,
+          "hex": "#050a0f"
+        },
+        "$description": "Info Radix-inspired dark functional step 1",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#050a0f",
+            "oklch": [
+              0.14,
+              0.0144,
+              250.0
+            ],
+            "srgbHex": "#050a0f",
+            "srgbRgb": "rgb(5, 10, 15)",
+            "srgbComponents": [
+              0.0209,
+              0.0375,
+              0.0583
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-2": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0318,
+            0.0632,
+            0.0961
+          ],
+          "alpha": 1,
+          "hex": "#081019"
+        },
+        "$description": "Info Radix-inspired dark functional step 2",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#081019",
+            "oklch": [
+              0.17,
+              0.0216,
+              250.0
+            ],
+            "srgbHex": "#081019",
+            "srgbRgb": "rgb(8, 16, 25)",
+            "srgbComponents": [
+              0.0318,
+              0.0632,
+              0.0961
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-3": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0414,
+            0.0993,
+            0.1575
+          ],
+          "alpha": 1,
+          "hex": "#0b1928"
+        },
+        "$description": "Info Radix-inspired dark functional step 3",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0b1928",
+            "oklch": [
+              0.21,
+              0.036,
+              250.0
+            ],
+            "srgbHex": "#0b1928",
+            "srgbRgb": "rgb(11, 25, 40)",
+            "srgbComponents": [
+              0.0414,
+              0.0993,
+              0.1575
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-4": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.049,
+            0.1369,
+            0.2224
+          ],
+          "alpha": 1,
+          "hex": "#0c2339"
+        },
+        "$description": "Info Radix-inspired dark functional step 4",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#0c2339",
+            "oklch": [
+              0.25,
+              0.0504,
+              250.0
+            ],
+            "srgbHex": "#0c2339",
+            "srgbRgb": "rgb(12, 35, 57)",
+            "srgbComponents": [
+              0.049,
+              0.1369,
+              0.2224
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-5": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.071,
+            0.1859,
+            0.2969
+          ],
+          "alpha": 1,
+          "hex": "#122f4c"
+        },
+        "$description": "Info Radix-inspired dark functional step 5",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#122f4c",
+            "oklch": [
+              0.3,
+              0.0624,
+              250.0
+            ],
+            "srgbHex": "#122f4c",
+            "srgbRgb": "rgb(18, 47, 76)",
+            "srgbComponents": [
+              0.071,
+              0.1859,
+              0.2969
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-6": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1045,
+            0.2476,
+            0.3861
+          ],
+          "alpha": 1,
+          "hex": "#1b3f62"
+        },
+        "$description": "Info Radix-inspired dark functional step 6",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#1b3f62",
+            "oklch": [
+              0.36,
+              0.0744,
+              250.0
+            ],
+            "srgbHex": "#1b3f62",
+            "srgbRgb": "rgb(27, 63, 98)",
+            "srgbComponents": [
+              0.1045,
+              0.2476,
+              0.3861
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-7": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1557,
+            0.3339,
+            0.5075
+          ],
+          "alpha": 1,
+          "hex": "#285581"
+        },
+        "$description": "Info Radix-inspired dark functional step 7",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#285581",
+            "oklch": [
+              0.44,
+              0.0888,
+              250.0
+            ],
+            "srgbHex": "#285581",
+            "srgbRgb": "rgb(40, 85, 129)",
+            "srgbComponents": [
+              0.1557,
+              0.3339,
+              0.5075
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2326,
+            0.4475,
+            0.6595
+          ],
+          "alpha": 1,
+          "hex": "#3b72a8"
+        },
+        "$description": "Info Radix-inspired dark functional step 8",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#3b72a8",
+            "oklch": [
+              0.54,
+              0.1032,
+              250.0
+            ],
+            "srgbHex": "#3b72a8",
+            "srgbRgb": "rgb(59, 114, 168)",
+            "srgbComponents": [
+              0.2326,
+              0.4475,
+              0.6595
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-9": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2827,
+            0.5422,
+            0.7974
+          ],
+          "alpha": 1,
+          "hex": "#488acb"
+        },
+        "$description": "Info Radix-inspired dark functional step 9",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#488acb",
+            "oklch": [
+              0.62,
+              0.12,
+              250.0
+            ],
+            "srgbHex": "#488acb",
+            "srgbRgb": "rgb(72, 138, 203)",
+            "srgbComponents": [
+              0.2827,
+              0.5422,
+              0.7974
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3702,
+            0.6153,
+            0.8622
+          ],
+          "alpha": 1,
+          "hex": "#5e9ddc"
+        },
+        "$description": "Info Radix-inspired dark functional step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#5e9ddc",
+            "oklch": [
+              0.68,
+              0.114,
+              250.0
+            ],
+            "srgbHex": "#5e9ddc",
+            "srgbRgb": "rgb(94, 157, 220)",
+            "srgbComponents": [
+              0.3702,
+              0.6153,
+              0.8622
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-11": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5861,
+            0.7888,
+            0.9998
+          ],
+          "alpha": 1,
+          "hex": "#95c9ff"
+        },
+        "$description": "Info Radix-inspired dark functional step 11",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#95c9ff",
+            "oklch": [
+              0.82,
+              0.0936,
+              250.0
+            ],
+            "srgbHex": "#95c9ff",
+            "srgbRgb": "rgb(149, 201, 255)",
+            "srgbComponents": [
+              0.5861,
+              0.7888,
+              0.9998
+            ]
+          }
+        }
+      },
+      "quill-color-info-dark-12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8882,
+            0.9421,
+            1.0
+          ],
+          "alpha": 1,
+          "hex": "#e2f0ff"
+        },
+        "$description": "Info Radix-inspired dark functional step 12",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "HEX",
+            "css": "#e2f0ff",
+            "oklch": [
+              0.95,
+              0.0248,
+              250.0
+            ],
+            "srgbHex": "#e2f0ff",
+            "srgbRgb": "rgb(226, 240, 255)",
+            "srgbComponents": [
+              0.8882,
+              0.9421,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "typography": {
+      "quill-typography-family-sans": {
+        "$type": "fontFamily",
+        "$value": [
+          "Inter",
+          "system-ui",
+          "sans-serif"
+        ],
+        "$description": "Primary sans-serif typeface"
+      },
+      "quill-typography-size-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$description": "Small font size"
+      },
+      "quill-typography-size-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "Base body font size"
+      },
+      "quill-typography-size-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "Large font size"
+      },
+      "quill-typography-weight-regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "Regular weight"
+      },
+      "quill-typography-weight-semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$description": "Semibold weight"
+      },
+      "quill-typography-lineheight-base": {
+        "$type": "number",
+        "$value": 1.5,
+        "$description": "Base line-height ratio"
+      }
+    },
+    "spacing": {
+      "quill-spacing-1": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$description": "4px spacing step"
+      },
+      "quill-spacing-2": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$description": "8px spacing step"
+      },
+      "quill-spacing-3": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$description": "12px spacing step"
+      },
+      "quill-spacing-4": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "16px spacing step"
+      },
+      "quill-spacing-5": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px spacing step"
+      },
+      "quill-spacing-6": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "32px spacing step"
+      },
+      "quill-spacing-8": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "48px spacing step"
+      },
+      "quill-spacing-zindex-base": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Base z-index"
+      },
+      "quill-spacing-zindex-modal": {
+        "$type": "number",
+        "$value": 1000,
+        "$description": "Modal z-index"
+      }
+    },
+    "shape": {
+      "quill-shape-radius-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$description": "Small radius"
+      },
+      "quill-shape-radius-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$description": "Medium radius"
+      },
+      "quill-shape-radius-full": {
+        "$type": "dimension",
+        "$value": {
+          "value": 9999,
+          "unit": "px"
+        },
+        "$description": "Pill radius"
+      },
+      "quill-shape-stroke-thin": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "px"
+        },
+        "$description": "Thin stroke width"
+      },
+      "quill-shape-stroke-focus": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$description": "Focus ring width"
+      }
+    },
+    "opacity": {
+      "quill-opacity-backdrop-50": {
+        "$type": "number",
+        "$value": 0.5,
+        "$description": "Modal backdrop opacity"
+      },
+      "quill-opacity-solid-100": {
+        "$type": "number",
+        "$value": 1.0,
+        "$description": "Full opacity for solid disabled controls"
+      }
+    },
+    "sizing": {
+      "quill-sizing-target-min": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$description": "WCAG 2.2 minimum interactive target size"
+      },
+      "quill-sizing-control-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$description": "Small control height"
+      },
+      "quill-sizing-control-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        },
+        "$description": "Medium control height"
+      },
+      "quill-sizing-control-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "Large control height"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "$type": "color",
+      "quill-color-bg-canvas-default": {
+        "$value": "{primitive.color.quill-color-neutral-1}",
+        "$description": "Default page canvas background",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-1}",
+            "dark": "{primitive.color.quill-color-neutral-dark-1}"
+          }
+        }
+      },
+      "quill-color-bg-surface-default": {
+        "$value": "{primitive.color.quill-color-neutral-2}",
+        "$description": "Default elevated surface",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-2}",
+            "dark": "{primitive.color.quill-color-neutral-dark-2}"
+          }
+        }
+      },
+      "quill-color-bg-surface-elevated": {
+        "$value": "{primitive.color.quill-color-neutral-3}",
+        "$description": "Elevated interactive surface step",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-3}",
+            "dark": "{primitive.color.quill-color-neutral-dark-3}"
+          }
+        }
+      },
+      "quill-color-text-primary-default": {
+        "$value": "{primitive.color.quill-color-neutral-12}",
+        "$description": "Primary high-contrast text",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-12}",
+            "dark": "{primitive.color.quill-color-neutral-dark-12}"
+          }
+        }
+      },
+      "quill-color-text-muted-default": {
+        "$value": "{primitive.color.quill-color-neutral-12}",
+        "$description": "Secondary/muted readable text",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-12}",
+            "dark": "{primitive.color.quill-color-neutral-dark-12}"
+          }
+        }
+      },
+      "quill-color-text-on-action-default": {
+        "$value": "{primitive.color.quill-color-neutral-1}",
+        "$description": "Foreground text on solid action fills",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-1}",
+            "dark": "{primitive.color.quill-color-neutral-dark-1}"
+          }
+        }
+      },
+      "quill-color-action-primary-default": {
+        "$value": "{primitive.color.quill-color-primary-11}",
+        "$description": "Primary interactive fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-primary-11}",
+            "dark": "{primitive.color.quill-color-primary-dark-11}"
+          }
+        }
+      },
+      "quill-color-action-primary-hover": {
+        "$value": "{primitive.color.quill-color-primary-12}",
+        "$description": "Primary interactive hover fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-primary-12}",
+            "dark": "{primitive.color.quill-color-primary-dark-12}"
+          }
+        }
+      },
+      "quill-color-action-primary-active": {
+        "$value": "{primitive.color.quill-color-primary-10}",
+        "$description": "Primary interactive active fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-primary-10}",
+            "dark": "{primitive.color.quill-color-primary-dark-10}"
+          }
+        }
+      },
+      "quill-color-action-success-default": {
+        "$value": "{primitive.color.quill-color-success-11}",
+        "$description": "Success interactive fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-success-11}",
+            "dark": "{primitive.color.quill-color-success-dark-11}"
+          }
+        }
+      },
+      "quill-color-action-success-hover": {
+        "$value": "{primitive.color.quill-color-success-12}",
+        "$description": "Success interactive hover fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-success-12}",
+            "dark": "{primitive.color.quill-color-success-dark-12}"
+          }
+        }
+      },
+      "quill-color-action-success-active": {
+        "$value": "{primitive.color.quill-color-success-10}",
+        "$description": "Success interactive active fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-success-10}",
+            "dark": "{primitive.color.quill-color-success-dark-10}"
+          }
+        }
+      },
+      "quill-color-action-danger-default": {
+        "$value": "{primitive.color.quill-color-danger-11}",
+        "$description": "Destructive action fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-danger-11}",
+            "dark": "{primitive.color.quill-color-danger-dark-11}"
+          }
+        }
+      },
+      "quill-color-action-danger-hover": {
+        "$value": "{primitive.color.quill-color-danger-12}",
+        "$description": "Destructive interactive hover fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-danger-12}",
+            "dark": "{primitive.color.quill-color-danger-dark-12}"
+          }
+        }
+      },
+      "quill-color-action-danger-active": {
+        "$value": "{primitive.color.quill-color-danger-10}",
+        "$description": "Destructive interactive active fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-danger-10}",
+            "dark": "{primitive.color.quill-color-danger-dark-10}"
+          }
+        }
+      },
+      "quill-color-feedback-success-default": {
+        "$value": "{primitive.color.quill-color-success-11}",
+        "$description": "Success semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-success-11}",
+            "dark": "{primitive.color.quill-color-success-dark-11}"
+          }
+        }
+      },
+      "quill-color-feedback-warning-default": {
+        "$value": "{primitive.color.quill-color-warning-11}",
+        "$description": "Warning semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-warning-11}",
+            "dark": "{primitive.color.quill-color-warning-dark-11}"
+          }
+        }
+      },
+      "quill-color-feedback-danger-default": {
+        "$value": "{primitive.color.quill-color-danger-11}",
+        "$description": "Error/danger semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-danger-11}",
+            "dark": "{primitive.color.quill-color-danger-dark-11}"
+          }
+        }
+      },
+      "quill-color-feedback-info-default": {
+        "$value": "{primitive.color.quill-color-info-11}",
+        "$description": "Informational semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-info-11}",
+            "dark": "{primitive.color.quill-color-info-dark-11}"
+          }
+        }
+      },
+      "quill-color-border-subtle-default": {
+        "$value": "{primitive.color.quill-color-neutral-6}",
+        "$description": "Subtle container border",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-6}",
+            "dark": "{primitive.color.quill-color-neutral-dark-6}"
+          }
+        }
+      },
+      "quill-color-border-focus-default": {
+        "$value": "{primitive.color.quill-color-primary-8}",
+        "$description": "Keyboard focus ring color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-primary-8}",
+            "dark": "{primitive.color.quill-color-primary-dark-9}"
+          }
+        }
+      },
+      "quill-color-disabled-bg-default": {
+        "$value": "{primitive.color.quill-color-neutral-3}",
+        "$description": "Solid disabled background (opacity 1)",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-3}",
+            "dark": "{primitive.color.quill-color-neutral-dark-3}"
+          }
+        }
+      },
+      "quill-color-disabled-fg-default": {
+        "$value": "{primitive.color.quill-color-neutral-11}",
+        "$description": "Solid disabled foreground (opacity 1)",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.quill-color-neutral-11}",
+            "dark": "{primitive.color.quill-color-neutral-dark-11}"
+          }
+        }
+      }
+    },
+    "typography": {
+      "quill-typography-body-md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{primitive.typography.quill-typography-family-sans}",
+          "fontSize": "{primitive.typography.quill-typography-size-md}",
+          "fontWeight": "{primitive.typography.quill-typography-weight-regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": "{primitive.typography.quill-typography-lineheight-base}"
+        },
+        "$description": "Default body typography role"
+      }
+    },
+    "spacing": {
+      "quill-spacing-layout-gutter": {
+        "$type": "dimension",
+        "$value": "{primitive.spacing.quill-spacing-4}",
+        "$description": "Standard layout gutter"
+      }
+    },
+    "shape": {
+      "quill-shape-control-radius-default": {
+        "$type": "dimension",
+        "$value": "{primitive.shape.quill-shape-radius-md}",
+        "$description": "Default control corner radius"
+      }
+    },
+    "opacity": {
+      "quill-opacity-overlay-default": {
+        "$type": "number",
+        "$value": "{primitive.opacity.quill-opacity-backdrop-50}",
+        "$description": "Default overlay backdrop opacity"
+      }
+    },
+    "sizing": {
+      "quill-sizing-control-height-sm": {
+        "$type": "dimension",
+        "$value": "{primitive.sizing.quill-sizing-control-sm}",
+        "$description": "Small interactive control height"
+      },
+      "quill-sizing-control-height-md": {
+        "$type": "dimension",
+        "$value": "{primitive.sizing.quill-sizing-control-md}",
+        "$description": "Medium interactive control height"
+      },
+      "quill-sizing-control-height-lg": {
+        "$type": "dimension",
+        "$value": "{primitive.sizing.quill-sizing-control-lg}",
+        "$description": "Large interactive control height"
+      }
+    }
+  },
+  "component": {}
+}

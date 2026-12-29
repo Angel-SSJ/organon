@@ -1,0 +1,4139 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$extensions": {
+    "com.design-system.metadata": {
+      "name": "Relay Billing",
+      "namespace": "relay",
+      "version": "1.0.0",
+      "description": "Billing workspace design system showcasing accessible text field specs.",
+      "accessibilityProfile": "WCAG 2.2 AA + APCA",
+      "accessibilityLevel": "WCAG 2.2 AA + APCA",
+      "palettePhilosophy": "Tonal Palette",
+      "colorPalettePhilosophy": "Tonal Palette",
+      "colorHarmony": "Triadic",
+      "colorHarmonyScheme": "Triadic",
+      "primaryColorStandard": "OKLCH",
+      "colorStandard": "OKLCH",
+      "seedColor": "#0369a1",
+      "seedOklch": [
+        0.5,
+        0.1193,
+        242.75
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "optionalLayers": {
+        "elevationAndShadows": true,
+        "motionAndAnimation": true
+      },
+      "systemRevision": 1,
+      "systemState": "complete",
+      "components": [
+        "text-field"
+      ],
+      "componentSpecs": {
+        "text-field": {
+          "sizes": [
+            "lg",
+            "md"
+          ],
+          "variants": [
+            "default"
+          ],
+          "states": [
+            "default",
+            "focus-visible",
+            "filled",
+            "error",
+            "disabled"
+          ],
+          "themes": [
+            "light",
+            "dark"
+          ],
+          "environment": null,
+          "ownedTokens": [
+            "relay-color-text-field-bg-default-default",
+            "relay-color-text-field-bg-default-disabled",
+            "relay-color-text-field-bg-default-error",
+            "relay-color-text-field-bg-default-filled",
+            "relay-color-text-field-border-focus-visible",
+            "relay-color-text-field-fg-default-default",
+            "relay-color-text-field-fg-default-disabled",
+            "relay-color-text-field-fg-default-error",
+            "relay-color-text-field-fg-default-filled",
+            "relay-shape-text-field-radius-default",
+            "relay-sizing-text-field-height-lg",
+            "relay-sizing-text-field-height-md",
+            "relay-spacing-text-field-padding-default",
+            "relay-typography-text-field-label-default"
+          ]
+        }
+      }
+    }
+  },
+  "primitive": {
+    "color": {
+      "$type": "color",
+      "relay-color-primary-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Primary tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 242.75)",
+            "oklch": [
+              0.0,
+              0.0,
+              242.75
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-primary-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0241,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#000409"
+        },
+        "$description": "Primary tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0241 242.75)",
+            "oklch": [
+              0.1,
+              0.0241,
+              242.75
+            ],
+            "srgbHex": "#000409",
+            "srgbRgb": "rgb(0, 4, 9)",
+            "srgbComponents": [
+              0.0,
+              0.0146,
+              0.0371
+            ]
+          }
+        }
+      },
+      "relay-color-primary-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0481,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#00182a"
+        },
+        "$description": "Primary tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0481 242.75)",
+            "oklch": [
+              0.2,
+              0.0481,
+              242.75
+            ],
+            "srgbHex": "#00182a",
+            "srgbRgb": "rgb(0, 24, 42)",
+            "srgbComponents": [
+              0.0,
+              0.0935,
+              0.164
+            ]
+          }
+        }
+      },
+      "relay-color-primary-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.0722,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#00314f"
+        },
+        "$description": "Primary tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.0722 242.75)",
+            "oklch": [
+              0.3,
+              0.0722,
+              242.75
+            ],
+            "srgbHex": "#00314f",
+            "srgbRgb": "rgb(0, 49, 79)",
+            "srgbComponents": [
+              0.0,
+              0.1915,
+              0.3086
+            ]
+          }
+        }
+      },
+      "relay-color-primary-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.0963,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#004c77"
+        },
+        "$description": "Primary tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.0963 242.75)",
+            "oklch": [
+              0.4,
+              0.0963,
+              242.75
+            ],
+            "srgbHex": "#004c77",
+            "srgbRgb": "rgb(0, 76, 119)",
+            "srgbComponents": [
+              0.0,
+              0.2982,
+              0.4659
+            ]
+          }
+        }
+      },
+      "relay-color-primary-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.1193,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#0369a1"
+        },
+        "$description": "Primary tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1193 242.75)",
+            "oklch": [
+              0.5,
+              0.1193,
+              242.75
+            ],
+            "srgbHex": "#0369a1",
+            "srgbRgb": "rgb(3, 105, 161)",
+            "srgbComponents": [
+              0.0117,
+              0.4118,
+              0.6314
+            ]
+          }
+        }
+      },
+      "relay-color-primary-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1149,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#3787bf"
+        },
+        "$description": "Primary tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1149 242.75)",
+            "oklch": [
+              0.6,
+              0.1149,
+              242.75
+            ],
+            "srgbHex": "#3787bf",
+            "srgbRgb": "rgb(55, 135, 191)",
+            "srgbComponents": [
+              0.2173,
+              0.5298,
+              0.7487
+            ]
+          }
+        }
+      },
+      "relay-color-primary-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.1018,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#62a6d9"
+        },
+        "$description": "Primary tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1018 242.75)",
+            "oklch": [
+              0.7,
+              0.1018,
+              242.75
+            ],
+            "srgbHex": "#62a6d9",
+            "srgbRgb": "rgb(98, 166, 217)",
+            "srgbComponents": [
+              0.386,
+              0.6499,
+              0.8496
+            ]
+          }
+        }
+      },
+      "relay-color-primary-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0801,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#90c4ee"
+        },
+        "$description": "Primary tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0801 242.75)",
+            "oklch": [
+              0.8,
+              0.0801,
+              242.75
+            ],
+            "srgbHex": "#90c4ee",
+            "srgbRgb": "rgb(144, 196, 238)",
+            "srgbComponents": [
+              0.5658,
+              0.7702,
+              0.9317
+            ]
+          }
+        }
+      },
+      "relay-color-primary-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0494,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#c3e3fd"
+        },
+        "$description": "Primary tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0494 242.75)",
+            "oklch": [
+              0.9,
+              0.0494,
+              242.75
+            ],
+            "srgbHex": "#c3e3fd",
+            "srgbRgb": "rgb(195, 227, 253)",
+            "srgbComponents": [
+              0.763,
+              0.889,
+              0.9914
+            ]
+          }
+        }
+      },
+      "relay-color-primary-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.026,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#e0f1ff"
+        },
+        "$description": "Primary tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0260 242.75)",
+            "oklch": [
+              0.95,
+              0.026,
+              242.75
+            ],
+            "srgbHex": "#e0f1ff",
+            "srgbRgb": "rgb(224, 241, 255)",
+            "srgbComponents": [
+              0.8791,
+              0.9454,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-primary-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0051,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#f9fcff"
+        },
+        "$description": "Primary tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0051 242.75)",
+            "oklch": [
+              0.99,
+              0.0051,
+              242.75
+            ],
+            "srgbHex": "#f9fcff",
+            "srgbRgb": "rgb(249, 252, 255)",
+            "srgbComponents": [
+              0.976,
+              0.9891,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-primary-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Primary tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 242.75)",
+            "oklch": [
+              1.0,
+              0.0,
+              242.75
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Secondary tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 2.75)",
+            "oklch": [
+              0.0,
+              0.0,
+              2.75
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0404,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#0c0003"
+        },
+        "$description": "Secondary tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0404 2.75)",
+            "oklch": [
+              0.1,
+              0.0404,
+              2.75
+            ],
+            "srgbHex": "#0c0003",
+            "srgbRgb": "rgb(12, 0, 3)",
+            "srgbComponents": [
+              0.0477,
+              0.0,
+              0.0102
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0801,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#300013"
+        },
+        "$description": "Secondary tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0801 2.75)",
+            "oklch": [
+              0.2,
+              0.0801,
+              2.75
+            ],
+            "srgbHex": "#300013",
+            "srgbRgb": "rgb(48, 0, 19)",
+            "srgbComponents": [
+              0.1885,
+              0.0008,
+              0.0731
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.1018,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#540f29"
+        },
+        "$description": "Secondary tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.1018 2.75)",
+            "oklch": [
+              0.3,
+              0.1018,
+              2.75
+            ],
+            "srgbHex": "#540f29",
+            "srgbRgb": "rgb(84, 15, 41)",
+            "srgbComponents": [
+              0.3276,
+              0.0576,
+              0.161
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.1149,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#772642"
+        },
+        "$description": "Secondary tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.1149 2.75)",
+            "oklch": [
+              0.4,
+              0.1149,
+              2.75
+            ],
+            "srgbHex": "#772642",
+            "srgbRgb": "rgb(119, 38, 66)",
+            "srgbComponents": [
+              0.4658,
+              0.1505,
+              0.2585
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.1193,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#99425d"
+        },
+        "$description": "Secondary tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1193 2.75)",
+            "oklch": [
+              0.5,
+              0.1193,
+              2.75
+            ],
+            "srgbHex": "#99425d",
+            "srgbRgb": "rgb(153, 66, 93)",
+            "srgbComponents": [
+              0.5981,
+              0.2578,
+              0.3643
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1149,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#b8617a"
+        },
+        "$description": "Secondary tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1149 2.75)",
+            "oklch": [
+              0.6,
+              0.1149,
+              2.75
+            ],
+            "srgbHex": "#b8617a",
+            "srgbRgb": "rgb(184, 97, 122)",
+            "srgbComponents": [
+              0.7202,
+              0.3792,
+              0.4776
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.1018,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#d38398"
+        },
+        "$description": "Secondary tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1018 2.75)",
+            "oklch": [
+              0.7,
+              0.1018,
+              2.75
+            ],
+            "srgbHex": "#d38398",
+            "srgbRgb": "rgb(211, 131, 152)",
+            "srgbComponents": [
+              0.8286,
+              0.5139,
+              0.5979
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0801,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#eaa9b9"
+        },
+        "$description": "Secondary tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0801 2.75)",
+            "oklch": [
+              0.8,
+              0.0801,
+              2.75
+            ],
+            "srgbHex": "#eaa9b9",
+            "srgbRgb": "rgb(234, 169, 185)",
+            "srgbComponents": [
+              0.9194,
+              0.6609,
+              0.7249
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0494,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#fcd1db"
+        },
+        "$description": "Secondary tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0494 2.75)",
+            "oklch": [
+              0.9,
+              0.0494,
+              2.75
+            ],
+            "srgbHex": "#fcd1db",
+            "srgbRgb": "rgb(252, 209, 219)",
+            "srgbComponents": [
+              0.9872,
+              0.8199,
+              0.8581
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0264,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#ffe8ed"
+        },
+        "$description": "Secondary tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0264 2.75)",
+            "oklch": [
+              0.95,
+              0.0264,
+              2.75
+            ],
+            "srgbHex": "#ffe8ed",
+            "srgbRgb": "rgb(255, 232, 237)",
+            "srgbComponents": [
+              1.0,
+              0.9082,
+              0.9282
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0051,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#fffafb"
+        },
+        "$description": "Secondary tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0051 2.75)",
+            "oklch": [
+              0.99,
+              0.0051,
+              2.75
+            ],
+            "srgbHex": "#fffafb",
+            "srgbRgb": "rgb(255, 250, 251)",
+            "srgbComponents": [
+              1.0,
+              0.9818,
+              0.9856
+            ]
+          }
+        }
+      },
+      "relay-color-secondary-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            2.75
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Secondary tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 2.75)",
+            "oklch": [
+              1.0,
+              0.0,
+              2.75
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-accent-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Accent tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 122.75)",
+            "oklch": [
+              0.0,
+              0.0,
+              122.75
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-accent-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0245,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#020400"
+        },
+        "$description": "Accent tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0245 122.75)",
+            "oklch": [
+              0.1,
+              0.0245,
+              122.75
+            ],
+            "srgbHex": "#020400",
+            "srgbRgb": "rgb(2, 4, 0)",
+            "srgbComponents": [
+              0.0098,
+              0.016,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-accent-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0489,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#121900"
+        },
+        "$description": "Accent tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0489 122.75)",
+            "oklch": [
+              0.2,
+              0.0489,
+              122.75
+            ],
+            "srgbHex": "#121900",
+            "srgbRgb": "rgb(18, 25, 0)",
+            "srgbComponents": [
+              0.0708,
+              0.0992,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-accent-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.0734,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#273300"
+        },
+        "$description": "Accent tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.0734 122.75)",
+            "oklch": [
+              0.3,
+              0.0734,
+              122.75
+            ],
+            "srgbHex": "#273300",
+            "srgbRgb": "rgb(39, 51, 0)",
+            "srgbComponents": [
+              0.1538,
+              0.2009,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-accent-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.0979,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#3e4f00"
+        },
+        "$description": "Accent tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.0979 122.75)",
+            "oklch": [
+              0.4,
+              0.0979,
+              122.75
+            ],
+            "srgbHex": "#3e4f00",
+            "srgbRgb": "rgb(62, 79, 0)",
+            "srgbComponents": [
+              0.2442,
+              0.3116,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-accent-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.1193,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#576d07"
+        },
+        "$description": "Accent tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1193 122.75)",
+            "oklch": [
+              0.5,
+              0.1193,
+              122.75
+            ],
+            "srgbHex": "#576d07",
+            "srgbRgb": "rgb(87, 109, 7)",
+            "srgbComponents": [
+              0.3415,
+              0.4289,
+              0.0292
+            ]
+          }
+        }
+      },
+      "relay-color-accent-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1149,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#748b36"
+        },
+        "$description": "Accent tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1149 122.75)",
+            "oklch": [
+              0.6,
+              0.1149,
+              122.75
+            ],
+            "srgbHex": "#748b36",
+            "srgbRgb": "rgb(116, 139, 54)",
+            "srgbComponents": [
+              0.4539,
+              0.545,
+              0.211
+            ]
+          }
+        }
+      },
+      "relay-color-accent-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.1018,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#93a95f"
+        },
+        "$description": "Accent tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1018 122.75)",
+            "oklch": [
+              0.7,
+              0.1018,
+              122.75
+            ],
+            "srgbHex": "#93a95f",
+            "srgbRgb": "rgb(147, 169, 95)",
+            "srgbComponents": [
+              0.5754,
+              0.6621,
+              0.3743
+            ]
+          }
+        }
+      },
+      "relay-color-accent-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0801,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#b4c78d"
+        },
+        "$description": "Accent tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0801 122.75)",
+            "oklch": [
+              0.8,
+              0.0801,
+              122.75
+            ],
+            "srgbHex": "#b4c78d",
+            "srgbRgb": "rgb(180, 199, 141)",
+            "srgbComponents": [
+              0.706,
+              0.779,
+              0.5531
+            ]
+          }
+        }
+      },
+      "relay-color-accent-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0494,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#d8e4c0"
+        },
+        "$description": "Accent tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0494 122.75)",
+            "oklch": [
+              0.9,
+              0.0494,
+              122.75
+            ],
+            "srgbHex": "#d8e4c0",
+            "srgbRgb": "rgb(216, 228, 192)",
+            "srgbComponents": [
+              0.8458,
+              0.8938,
+              0.7533
+            ]
+          }
+        }
+      },
+      "relay-color-accent-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0297,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#ebf2dc"
+        },
+        "$description": "Accent tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0297 122.75)",
+            "oklch": [
+              0.95,
+              0.0297,
+              122.75
+            ],
+            "srgbHex": "#ebf2dc",
+            "srgbRgb": "rgb(235, 242, 220)",
+            "srgbComponents": [
+              0.9198,
+              0.9495,
+              0.8647
+            ]
+          }
+        }
+      },
+      "relay-color-accent-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0089,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#fafdf6"
+        },
+        "$description": "Accent tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0089 122.75)",
+            "oklch": [
+              0.99,
+              0.0089,
+              122.75
+            ],
+            "srgbHex": "#fafdf6",
+            "srgbRgb": "rgb(250, 253, 246)",
+            "srgbComponents": [
+              0.9823,
+              0.9915,
+              0.966
+            ]
+          }
+        }
+      },
+      "relay-color-accent-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            122.75
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Accent tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 122.75)",
+            "oklch": [
+              1.0,
+              0.0,
+              122.75
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Neutral tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 242.75)",
+            "oklch": [
+              0.0,
+              0.0,
+              242.75
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0059,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#020305"
+        },
+        "$description": "Neutral tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0059 242.75)",
+            "oklch": [
+              0.1,
+              0.0059,
+              242.75
+            ],
+            "srgbHex": "#020305",
+            "srgbRgb": "rgb(2, 3, 5)",
+            "srgbComponents": [
+              0.0094,
+              0.0136,
+              0.0178
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0096,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#12171a"
+        },
+        "$description": "Neutral tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0096 242.75)",
+            "oklch": [
+              0.2,
+              0.0096,
+              242.75
+            ],
+            "srgbHex": "#12171a",
+            "srgbRgb": "rgb(18, 23, 26)",
+            "srgbComponents": [
+              0.072,
+              0.0887,
+              0.1023
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.0122,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#292f34"
+        },
+        "$description": "Neutral tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.0122 242.75)",
+            "oklch": [
+              0.3,
+              0.0122,
+              242.75
+            ],
+            "srgbHex": "#292f34",
+            "srgbRgb": "rgb(41, 47, 52)",
+            "srgbComponents": [
+              0.1595,
+              0.183,
+              0.2021
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.0138,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#41494f"
+        },
+        "$description": "Neutral tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.0138 242.75)",
+            "oklch": [
+              0.4,
+              0.0138,
+              242.75
+            ],
+            "srgbHex": "#41494f",
+            "srgbRgb": "rgb(65, 73, 79)",
+            "srgbComponents": [
+              0.2568,
+              0.2852,
+              0.3085
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.0143,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#5c646b"
+        },
+        "$description": "Neutral tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.0143 242.75)",
+            "oklch": [
+              0.5,
+              0.0143,
+              242.75
+            ],
+            "srgbHex": "#5c646b",
+            "srgbRgb": "rgb(92, 100, 107)",
+            "srgbComponents": [
+              0.3626,
+              0.3937,
+              0.4192
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.0138,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#798188"
+        },
+        "$description": "Neutral tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.0138 242.75)",
+            "oklch": [
+              0.6,
+              0.0138,
+              242.75
+            ],
+            "srgbHex": "#798188",
+            "srgbRgb": "rgb(121, 129, 136)",
+            "srgbComponents": [
+              0.4761,
+              0.5073,
+              0.5331
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.0122,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#989fa6"
+        },
+        "$description": "Neutral tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.0122 242.75)",
+            "oklch": [
+              0.7,
+              0.0122,
+              242.75
+            ],
+            "srgbHex": "#989fa6",
+            "srgbRgb": "rgb(152, 159, 166)",
+            "srgbComponents": [
+              0.5967,
+              0.6253,
+              0.6491
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0096,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#b9bfc3"
+        },
+        "$description": "Neutral tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0096 242.75)",
+            "oklch": [
+              0.8,
+              0.0096,
+              242.75
+            ],
+            "srgbHex": "#b9bfc3",
+            "srgbRgb": "rgb(185, 191, 195)",
+            "srgbComponents": [
+              0.7239,
+              0.7472,
+              0.7665
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0059,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#dbdee2"
+        },
+        "$description": "Neutral tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0059 242.75)",
+            "oklch": [
+              0.9,
+              0.0059,
+              242.75
+            ],
+            "srgbHex": "#dbdee2",
+            "srgbRgb": "rgb(219, 222, 226)",
+            "srgbComponents": [
+              0.8576,
+              0.8724,
+              0.8847
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0036,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#eceff1"
+        },
+        "$description": "Neutral tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0036 242.75)",
+            "oklch": [
+              0.95,
+              0.0036,
+              242.75
+            ],
+            "srgbHex": "#eceff1",
+            "srgbRgb": "rgb(236, 239, 241)",
+            "srgbComponents": [
+              0.9271,
+              0.9361,
+              0.9435
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0011,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#fbfcfc"
+        },
+        "$description": "Neutral tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0011 242.75)",
+            "oklch": [
+              0.99,
+              0.0011,
+              242.75
+            ],
+            "srgbHex": "#fbfcfc",
+            "srgbRgb": "rgb(251, 252, 252)",
+            "srgbComponents": [
+              0.9846,
+              0.9873,
+              0.9896
+            ]
+          }
+        }
+      },
+      "relay-color-neutral-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            242.75
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Neutral tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 242.75)",
+            "oklch": [
+              1.0,
+              0.0,
+              242.75
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-success-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Success tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 145.00)",
+            "oklch": [
+              0.0,
+              0.0,
+              145.0
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-success-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0315,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#000500"
+        },
+        "$description": "Success tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0315 145.00)",
+            "oklch": [
+              0.1,
+              0.0315,
+              145.0
+            ],
+            "srgbHex": "#000500",
+            "srgbRgb": "rgb(0, 5, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0197,
+              0.0013
+            ]
+          }
+        }
+      },
+      "relay-color-success-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0629,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#001d03"
+        },
+        "$description": "Success tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0629 145.00)",
+            "oklch": [
+              0.2,
+              0.0629,
+              145.0
+            ],
+            "srgbHex": "#001d03",
+            "srgbRgb": "rgb(0, 29, 3)",
+            "srgbComponents": [
+              0.0,
+              0.1132,
+              0.0105
+            ]
+          }
+        }
+      },
+      "relay-color-success-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.0944,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#003909"
+        },
+        "$description": "Success tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.0944 145.00)",
+            "oklch": [
+              0.3,
+              0.0944,
+              145.0
+            ],
+            "srgbHex": "#003909",
+            "srgbRgb": "rgb(0, 57, 9)",
+            "srgbComponents": [
+              0.0,
+              0.2241,
+              0.0355
+            ]
+          }
+        }
+      },
+      "relay-color-success-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.1156,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#0f571a"
+        },
+        "$description": "Success tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.1156 145.00)",
+            "oklch": [
+              0.4,
+              0.1156,
+              145.0
+            ],
+            "srgbHex": "#0f571a",
+            "srgbRgb": "rgb(15, 87, 26)",
+            "srgbComponents": [
+              0.0597,
+              0.3407,
+              0.1015
+            ]
+          }
+        }
+      },
+      "relay-color-success-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.12,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#2f7434"
+        },
+        "$description": "Success tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1200 145.00)",
+            "oklch": [
+              0.5,
+              0.12,
+              145.0
+            ],
+            "srgbHex": "#2f7434",
+            "srgbRgb": "rgb(47, 116, 52)",
+            "srgbComponents": [
+              0.1828,
+              0.4566,
+              0.2055
+            ]
+          }
+        }
+      },
+      "relay-color-success-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1156,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#509253"
+        },
+        "$description": "Success tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1156 145.00)",
+            "oklch": [
+              0.6,
+              0.1156,
+              145.0
+            ],
+            "srgbHex": "#509253",
+            "srgbRgb": "rgb(80, 146, 83)",
+            "srgbComponents": [
+              0.3134,
+              0.573,
+              0.3263
+            ]
+          }
+        }
+      },
+      "relay-color-success-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.1024,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#75af76"
+        },
+        "$description": "Success tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1024 145.00)",
+            "oklch": [
+              0.7,
+              0.1024,
+              145.0
+            ],
+            "srgbHex": "#75af76",
+            "srgbRgb": "rgb(117, 175, 118)",
+            "srgbComponents": [
+              0.4582,
+              0.6879,
+              0.4643
+            ]
+          }
+        }
+      },
+      "relay-color-success-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0806,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#9ecc9e"
+        },
+        "$description": "Success tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0806 145.00)",
+            "oklch": [
+              0.8,
+              0.0806,
+              145.0
+            ],
+            "srgbHex": "#9ecc9e",
+            "srgbRgb": "rgb(158, 204, 158)",
+            "srgbComponents": [
+              0.618,
+              0.8,
+              0.6197
+            ]
+          }
+        }
+      },
+      "relay-color-success-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0497,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#cae7ca"
+        },
+        "$description": "Success tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0497 145.00)",
+            "oklch": [
+              0.9,
+              0.0497,
+              145.0
+            ],
+            "srgbHex": "#cae7ca",
+            "srgbRgb": "rgb(202, 231, 202)",
+            "srgbComponents": [
+              0.7937,
+              0.9072,
+              0.7931
+            ]
+          }
+        }
+      },
+      "relay-color-success-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0298,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#e3f4e3"
+        },
+        "$description": "Success tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0298 145.00)",
+            "oklch": [
+              0.95,
+              0.0298,
+              145.0
+            ],
+            "srgbHex": "#e3f4e3",
+            "srgbRgb": "rgb(227, 244, 227)",
+            "srgbComponents": [
+              0.8891,
+              0.9577,
+              0.8883
+            ]
+          }
+        }
+      },
+      "relay-color-success-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.009,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#f8fdf8"
+        },
+        "$description": "Success tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0090 145.00)",
+            "oklch": [
+              0.99,
+              0.009,
+              145.0
+            ],
+            "srgbHex": "#f8fdf8",
+            "srgbRgb": "rgb(248, 253, 248)",
+            "srgbComponents": [
+              0.9733,
+              0.994,
+              0.973
+            ]
+          }
+        }
+      },
+      "relay-color-success-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            145.0
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Success tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 145.00)",
+            "oklch": [
+              1.0,
+              0.0,
+              145.0
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Warning tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 75.00)",
+            "oklch": [
+              0.0,
+              0.0,
+              75.0
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0211,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#060300"
+        },
+        "$description": "Warning tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0211 75.00)",
+            "oklch": [
+              0.1,
+              0.0211,
+              75.0
+            ],
+            "srgbHex": "#060300",
+            "srgbRgb": "rgb(6, 3, 0)",
+            "srgbComponents": [
+              0.0245,
+              0.0103,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0422,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#211300"
+        },
+        "$description": "Warning tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0422 75.00)",
+            "oklch": [
+              0.2,
+              0.0422,
+              75.0
+            ],
+            "srgbHex": "#211300",
+            "srgbRgb": "rgb(33, 19, 0)",
+            "srgbComponents": [
+              0.1293,
+              0.0734,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.0633,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#402800"
+        },
+        "$description": "Warning tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.0633 75.00)",
+            "oklch": [
+              0.3,
+              0.0633,
+              75.0
+            ],
+            "srgbHex": "#402800",
+            "srgbRgb": "rgb(64, 40, 0)",
+            "srgbComponents": [
+              0.251,
+              0.1581,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.0844,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#624000"
+        },
+        "$description": "Warning tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.0844 75.00)",
+            "oklch": [
+              0.4,
+              0.0844,
+              75.0
+            ],
+            "srgbHex": "#624000",
+            "srgbRgb": "rgb(98, 64, 0)",
+            "srgbComponents": [
+              0.3834,
+              0.2503,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.1055,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#865900"
+        },
+        "$description": "Warning tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1055 75.00)",
+            "oklch": [
+              0.5,
+              0.1055,
+              75.0
+            ],
+            "srgbHex": "#865900",
+            "srgbRgb": "rgb(134, 89, 0)",
+            "srgbComponents": [
+              0.5244,
+              0.3485,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-warning-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1252,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#ab7305"
+        },
+        "$description": "Warning tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1252 75.00)",
+            "oklch": [
+              0.6,
+              0.1252,
+              75.0
+            ],
+            "srgbHex": "#ab7305",
+            "srgbRgb": "rgb(171, 115, 5)",
+            "srgbComponents": [
+              0.671,
+              0.4526,
+              0.0213
+            ]
+          }
+        }
+      },
+      "relay-color-warning-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.1109,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#c79448"
+        },
+        "$description": "Warning tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1109 75.00)",
+            "oklch": [
+              0.7,
+              0.1109,
+              75.0
+            ],
+            "srgbHex": "#c79448",
+            "srgbRgb": "rgb(199, 148, 72)",
+            "srgbComponents": [
+              0.7788,
+              0.5799,
+              0.284
+            ]
+          }
+        }
+      },
+      "relay-color-warning-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0873,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#dfb67d"
+        },
+        "$description": "Warning tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0873 75.00)",
+            "oklch": [
+              0.8,
+              0.0873,
+              75.0
+            ],
+            "srgbHex": "#dfb67d",
+            "srgbRgb": "rgb(223, 182, 125)",
+            "srgbComponents": [
+              0.8745,
+              0.714,
+              0.492
+            ]
+          }
+        }
+      },
+      "relay-color-warning-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0539,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#f4dab7"
+        },
+        "$description": "Warning tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0539 75.00)",
+            "oklch": [
+              0.9,
+              0.0539,
+              75.0
+            ],
+            "srgbHex": "#f4dab7",
+            "srgbRgb": "rgb(244, 218, 183)",
+            "srgbComponents": [
+              0.9551,
+              0.8536,
+              0.7179
+            ]
+          }
+        }
+      },
+      "relay-color-warning-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0323,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#fcecd7"
+        },
+        "$description": "Warning tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0323 75.00)",
+            "oklch": [
+              0.95,
+              0.0323,
+              75.0
+            ],
+            "srgbHex": "#fcecd7",
+            "srgbRgb": "rgb(252, 236, 215)",
+            "srgbComponents": [
+              0.987,
+              0.9254,
+              0.8439
+            ]
+          }
+        }
+      },
+      "relay-color-warning-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0079,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#fffbf6"
+        },
+        "$description": "Warning tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0079 75.00)",
+            "oklch": [
+              0.99,
+              0.0079,
+              75.0
+            ],
+            "srgbHex": "#fffbf6",
+            "srgbRgb": "rgb(255, 251, 246)",
+            "srgbComponents": [
+              1.0,
+              0.9848,
+              0.9648
+            ]
+          }
+        }
+      },
+      "relay-color-warning-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            75.0
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Warning tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 75.00)",
+            "oklch": [
+              1.0,
+              0.0,
+              75.0
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-danger-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Danger tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 25.00)",
+            "oklch": [
+              0.0,
+              0.0,
+              25.0
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-danger-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0406,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#0d0000"
+        },
+        "$description": "Danger tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0406 25.00)",
+            "oklch": [
+              0.1,
+              0.0406,
+              25.0
+            ],
+            "srgbHex": "#0d0000",
+            "srgbRgb": "rgb(13, 0, 0)",
+            "srgbComponents": [
+              0.0507,
+              0.0,
+              0.0013
+            ]
+          }
+        }
+      },
+      "relay-color-danger-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0811,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#320003"
+        },
+        "$description": "Danger tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0811 25.00)",
+            "oklch": [
+              0.2,
+              0.0811,
+              25.0
+            ],
+            "srgbHex": "#320003",
+            "srgbRgb": "rgb(50, 0, 3)",
+            "srgbComponents": [
+              0.1964,
+              0.0,
+              0.0101
+            ]
+          }
+        }
+      },
+      "relay-color-danger-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.1216,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#5c0009"
+        },
+        "$description": "Danger tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.1216 25.00)",
+            "oklch": [
+              0.3,
+              0.1216,
+              25.0
+            ],
+            "srgbHex": "#5c0009",
+            "srgbRgb": "rgb(92, 0, 9)",
+            "srgbComponents": [
+              0.3624,
+              0.0,
+              0.0342
+            ]
+          }
+        }
+      },
+      "relay-color-danger-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.1445,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#84161b"
+        },
+        "$description": "Danger tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.1445 25.00)",
+            "oklch": [
+              0.4,
+              0.1445,
+              25.0
+            ],
+            "srgbHex": "#84161b",
+            "srgbRgb": "rgb(132, 22, 27)",
+            "srgbComponents": [
+              0.5191,
+              0.0868,
+              0.1054
+            ]
+          }
+        }
+      },
+      "relay-color-danger-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.15,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#a83634"
+        },
+        "$description": "Danger tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1500 25.00)",
+            "oklch": [
+              0.5,
+              0.15,
+              25.0
+            ],
+            "srgbHex": "#a83634",
+            "srgbRgb": "rgb(168, 54, 52)",
+            "srgbComponents": [
+              0.6586,
+              0.2114,
+              0.2057
+            ]
+          }
+        }
+      },
+      "relay-color-danger-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1445,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#c85853"
+        },
+        "$description": "Danger tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1445 25.00)",
+            "oklch": [
+              0.6,
+              0.1445,
+              25.0
+            ],
+            "srgbHex": "#c85853",
+            "srgbRgb": "rgb(200, 88, 83)",
+            "srgbComponents": [
+              0.7838,
+              0.344,
+              0.324
+            ]
+          }
+        }
+      },
+      "relay-color-danger-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.128,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#e37d75"
+        },
+        "$description": "Danger tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1280 25.00)",
+            "oklch": [
+              0.7,
+              0.128,
+              25.0
+            ],
+            "srgbHex": "#e37d75",
+            "srgbRgb": "rgb(227, 125, 117)",
+            "srgbComponents": [
+              0.8901,
+              0.4883,
+              0.4605
+            ]
+          }
+        }
+      },
+      "relay-color-danger-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.1007,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#f8a49d"
+        },
+        "$description": "Danger tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.1007 25.00)",
+            "oklch": [
+              0.8,
+              0.1007,
+              25.0
+            ],
+            "srgbHex": "#f8a49d",
+            "srgbRgb": "rgb(248, 164, 157)",
+            "srgbComponents": [
+              0.9726,
+              0.6441,
+              0.6155
+            ]
+          }
+        }
+      },
+      "relay-color-danger-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0519,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#ffd1cd"
+        },
+        "$description": "Danger tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0519 25.00)",
+            "oklch": [
+              0.9,
+              0.0519,
+              25.0
+            ],
+            "srgbHex": "#ffd1cd",
+            "srgbRgb": "rgb(255, 209, 205)",
+            "srgbComponents": [
+              1.0,
+              0.8215,
+              0.8032
+            ]
+          }
+        }
+      },
+      "relay-color-danger-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0248,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#ffe9e6"
+        },
+        "$description": "Danger tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0248 25.00)",
+            "oklch": [
+              0.95,
+              0.0248,
+              25.0
+            ],
+            "srgbHex": "#ffe9e6",
+            "srgbRgb": "rgb(255, 233, 230)",
+            "srgbComponents": [
+              1.0,
+              0.9119,
+              0.9024
+            ]
+          }
+        }
+      },
+      "relay-color-danger-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0048,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#fffbfa"
+        },
+        "$description": "Danger tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0048 25.00)",
+            "oklch": [
+              0.99,
+              0.0048,
+              25.0
+            ],
+            "srgbHex": "#fffbfa",
+            "srgbRgb": "rgb(255, 251, 250)",
+            "srgbComponents": [
+              1.0,
+              0.9825,
+              0.9806
+            ]
+          }
+        }
+      },
+      "relay-color-danger-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            25.0
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Danger tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 25.00)",
+            "oklch": [
+              1.0,
+              0.0,
+              25.0
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-info-0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.0,
+            0.0,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$description": "Info tonal-inspired palette step 0",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.0000 0.0000 250.00)",
+            "oklch": [
+              0.0,
+              0.0,
+              250.0
+            ],
+            "srgbHex": "#000000",
+            "srgbRgb": "rgb(0, 0, 0)",
+            "srgbComponents": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "relay-color-info-10": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.1,
+            0.0283,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#00030b"
+        },
+        "$description": "Info tonal-inspired palette step 10",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.1000 0.0283 250.00)",
+            "oklch": [
+              0.1,
+              0.0283,
+              250.0
+            ],
+            "srgbHex": "#00030b",
+            "srgbRgb": "rgb(0, 3, 11)",
+            "srgbComponents": [
+              0.0,
+              0.0135,
+              0.0445
+            ]
+          }
+        }
+      },
+      "relay-color-info-20": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.2,
+            0.0566,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#00172e"
+        },
+        "$description": "Info tonal-inspired palette step 20",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.2000 0.0566 250.00)",
+            "oklch": [
+              0.2,
+              0.0566,
+              250.0
+            ],
+            "srgbHex": "#00172e",
+            "srgbRgb": "rgb(0, 23, 46)",
+            "srgbComponents": [
+              0.0,
+              0.0888,
+              0.1816
+            ]
+          }
+        }
+      },
+      "relay-color-info-30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.3,
+            0.0849,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#002f56"
+        },
+        "$description": "Info tonal-inspired palette step 30",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.3000 0.0849 250.00)",
+            "oklch": [
+              0.3,
+              0.0849,
+              250.0
+            ],
+            "srgbHex": "#002f56",
+            "srgbRgb": "rgb(0, 47, 86)",
+            "srgbComponents": [
+              0.0,
+              0.1838,
+              0.3377
+            ]
+          }
+        }
+      },
+      "relay-color-info-40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.4,
+            0.1132,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#004981"
+        },
+        "$description": "Info tonal-inspired palette step 40",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.4000 0.1132 250.00)",
+            "oklch": [
+              0.4,
+              0.1132,
+              250.0
+            ],
+            "srgbHex": "#004981",
+            "srgbRgb": "rgb(0, 73, 129)",
+            "srgbComponents": [
+              0.0,
+              0.2871,
+              0.5077
+            ]
+          }
+        }
+      },
+      "relay-color-info-50": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.5,
+            0.12,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#2266a4"
+        },
+        "$description": "Info tonal-inspired palette step 50",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.5000 0.1200 250.00)",
+            "oklch": [
+              0.5,
+              0.12,
+              250.0
+            ],
+            "srgbHex": "#2266a4",
+            "srgbRgb": "rgb(34, 102, 164)",
+            "srgbComponents": [
+              0.1321,
+              0.4,
+              0.6444
+            ]
+          }
+        }
+      },
+      "relay-color-info-60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.6,
+            0.1156,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#4584c2"
+        },
+        "$description": "Info tonal-inspired palette step 60",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.6000 0.1156 250.00)",
+            "oklch": [
+              0.6,
+              0.1156,
+              250.0
+            ],
+            "srgbHex": "#4584c2",
+            "srgbRgb": "rgb(69, 132, 194)",
+            "srgbComponents": [
+              0.2707,
+              0.5182,
+              0.762
+            ]
+          }
+        }
+      },
+      "relay-color-info-70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.7,
+            0.1024,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#6ca3dc"
+        },
+        "$description": "Info tonal-inspired palette step 70",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.7000 0.1024 250.00)",
+            "oklch": [
+              0.7,
+              0.1024,
+              250.0
+            ],
+            "srgbHex": "#6ca3dc",
+            "srgbRgb": "rgb(108, 163, 220)",
+            "srgbComponents": [
+              0.4217,
+              0.6394,
+              0.862
+            ]
+          }
+        }
+      },
+      "relay-color-info-80": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.8,
+            0.0806,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#96c2f0"
+        },
+        "$description": "Info tonal-inspired palette step 80",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.8000 0.0806 250.00)",
+            "oklch": [
+              0.8,
+              0.0806,
+              250.0
+            ],
+            "srgbHex": "#96c2f0",
+            "srgbRgb": "rgb(150, 194, 240)",
+            "srgbComponents": [
+              0.5895,
+              0.7618,
+              0.942
+            ]
+          }
+        }
+      },
+      "relay-color-info-90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.9,
+            0.0497,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#c6e1ff"
+        },
+        "$description": "Info tonal-inspired palette step 90",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9000 0.0497 250.00)",
+            "oklch": [
+              0.9,
+              0.0497,
+              250.0
+            ],
+            "srgbHex": "#c6e1ff",
+            "srgbRgb": "rgb(198, 225, 255)",
+            "srgbComponents": [
+              0.776,
+              0.8836,
+              0.9981
+            ]
+          }
+        }
+      },
+      "relay-color-info-95": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.95,
+            0.0248,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#e2f0ff"
+        },
+        "$description": "Info tonal-inspired palette step 95",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9500 0.0248 250.00)",
+            "oklch": [
+              0.95,
+              0.0248,
+              250.0
+            ],
+            "srgbHex": "#e2f0ff",
+            "srgbRgb": "rgb(226, 240, 255)",
+            "srgbComponents": [
+              0.8882,
+              0.9421,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-info-99": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            0.99,
+            0.0049,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#f9fcff"
+        },
+        "$description": "Info tonal-inspired palette step 99",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(0.9900 0.0049 250.00)",
+            "oklch": [
+              0.99,
+              0.0049,
+              250.0
+            ],
+            "srgbHex": "#f9fcff",
+            "srgbRgb": "rgb(249, 252, 255)",
+            "srgbComponents": [
+              0.9778,
+              0.9884,
+              1.0
+            ]
+          }
+        }
+      },
+      "relay-color-info-100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "oklch",
+          "components": [
+            1.0,
+            0.0,
+            250.0
+          ],
+          "alpha": 1,
+          "hex": "#ffffff"
+        },
+        "$description": "Info tonal-inspired palette step 100",
+        "$extensions": {
+          "com.design-system.color": {
+            "primaryStandard": "OKLCH",
+            "css": "oklch(1.0000 0.0000 250.00)",
+            "oklch": [
+              1.0,
+              0.0,
+              250.0
+            ],
+            "srgbHex": "#ffffff",
+            "srgbRgb": "rgb(255, 255, 255)",
+            "srgbComponents": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "typography": {
+      "relay-typography-family-sans": {
+        "$type": "fontFamily",
+        "$value": [
+          "Inter",
+          "system-ui",
+          "sans-serif"
+        ],
+        "$description": "Primary sans-serif typeface"
+      },
+      "relay-typography-size-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        },
+        "$description": "Small font size"
+      },
+      "relay-typography-size-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "Base body font size"
+      },
+      "relay-typography-size-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        },
+        "$description": "Large font size"
+      },
+      "relay-typography-weight-regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "Regular weight"
+      },
+      "relay-typography-weight-semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$description": "Semibold weight"
+      },
+      "relay-typography-lineheight-base": {
+        "$type": "number",
+        "$value": 1.5,
+        "$description": "Base line-height ratio"
+      }
+    },
+    "spacing": {
+      "relay-spacing-1": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$description": "4px spacing step"
+      },
+      "relay-spacing-2": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$description": "8px spacing step"
+      },
+      "relay-spacing-3": {
+        "$type": "dimension",
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        },
+        "$description": "12px spacing step"
+      },
+      "relay-spacing-4": {
+        "$type": "dimension",
+        "$value": {
+          "value": 16,
+          "unit": "px"
+        },
+        "$description": "16px spacing step"
+      },
+      "relay-spacing-5": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "24px spacing step"
+      },
+      "relay-spacing-6": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "32px spacing step"
+      },
+      "relay-spacing-8": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "48px spacing step"
+      },
+      "relay-spacing-zindex-base": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Base z-index"
+      },
+      "relay-spacing-zindex-modal": {
+        "$type": "number",
+        "$value": 1000,
+        "$description": "Modal z-index"
+      }
+    },
+    "shape": {
+      "relay-shape-radius-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 4,
+          "unit": "px"
+        },
+        "$description": "Small radius"
+      },
+      "relay-shape-radius-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 8,
+          "unit": "px"
+        },
+        "$description": "Medium radius"
+      },
+      "relay-shape-radius-full": {
+        "$type": "dimension",
+        "$value": {
+          "value": 9999,
+          "unit": "px"
+        },
+        "$description": "Pill radius"
+      },
+      "relay-shape-stroke-thin": {
+        "$type": "dimension",
+        "$value": {
+          "value": 1,
+          "unit": "px"
+        },
+        "$description": "Thin stroke width"
+      },
+      "relay-shape-stroke-focus": {
+        "$type": "dimension",
+        "$value": {
+          "value": 2,
+          "unit": "px"
+        },
+        "$description": "Focus ring width"
+      }
+    },
+    "elevation": {
+      "relay-elevation-shadow-sm": {
+        "$type": "shadow",
+        "$value": {
+          "color": {
+            "colorSpace": "srgb",
+            "components": [
+              0,
+              0,
+              0
+            ],
+            "alpha": 0.12,
+            "hex": "#000000"
+          },
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 2,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 6,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "inset": false
+        },
+        "$description": "Subtle elevation shadow"
+      }
+    },
+    "motion": {
+      "relay-motion-duration-fast": {
+        "$type": "duration",
+        "$value": {
+          "value": 150,
+          "unit": "ms"
+        },
+        "$description": "Fast micro-interaction duration"
+      },
+      "relay-motion-easing-standard": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.2,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "$description": "Standard easing curve"
+      }
+    },
+    "opacity": {
+      "relay-opacity-backdrop-50": {
+        "$type": "number",
+        "$value": 0.5,
+        "$description": "Modal backdrop opacity"
+      },
+      "relay-opacity-solid-100": {
+        "$type": "number",
+        "$value": 1.0,
+        "$description": "Full opacity for solid disabled controls"
+      }
+    },
+    "sizing": {
+      "relay-sizing-target-min": {
+        "$type": "dimension",
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        },
+        "$description": "WCAG 2.2 minimum interactive target size"
+      },
+      "relay-sizing-control-sm": {
+        "$type": "dimension",
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        },
+        "$description": "Small control height"
+      },
+      "relay-sizing-control-md": {
+        "$type": "dimension",
+        "$value": {
+          "value": 40,
+          "unit": "px"
+        },
+        "$description": "Medium control height"
+      },
+      "relay-sizing-control-lg": {
+        "$type": "dimension",
+        "$value": {
+          "value": 48,
+          "unit": "px"
+        },
+        "$description": "Large control height"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "$type": "color",
+      "relay-color-bg-canvas-default": {
+        "$value": "{primitive.color.relay-color-neutral-99}",
+        "$description": "Default page canvas background",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-99}",
+            "dark": "{primitive.color.relay-color-neutral-10}"
+          }
+        }
+      },
+      "relay-color-bg-surface-default": {
+        "$value": "{primitive.color.relay-color-neutral-95}",
+        "$description": "Default elevated surface",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-95}",
+            "dark": "{primitive.color.relay-color-neutral-20}"
+          }
+        }
+      },
+      "relay-color-bg-surface-elevated": {
+        "$value": "{primitive.color.relay-color-neutral-90}",
+        "$description": "Elevated interactive surface step",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-90}",
+            "dark": "{primitive.color.relay-color-neutral-30}"
+          }
+        }
+      },
+      "relay-color-text-primary-default": {
+        "$value": "{primitive.color.relay-color-neutral-10}",
+        "$description": "Primary high-contrast text",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-10}",
+            "dark": "{primitive.color.relay-color-neutral-99}"
+          }
+        }
+      },
+      "relay-color-text-muted-default": {
+        "$value": "{primitive.color.relay-color-neutral-20}",
+        "$description": "Secondary/muted readable text",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-20}",
+            "dark": "{primitive.color.relay-color-neutral-95}"
+          }
+        }
+      },
+      "relay-color-text-on-action-default": {
+        "$value": "{primitive.color.relay-color-neutral-100}",
+        "$description": "Foreground text on solid action fills",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-100}",
+            "dark": "{primitive.color.relay-color-neutral-10}"
+          }
+        }
+      },
+      "relay-color-action-primary-default": {
+        "$value": "{primitive.color.relay-color-primary-40}",
+        "$description": "Primary interactive fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-primary-40}",
+            "dark": "{primitive.color.relay-color-primary-90}"
+          }
+        }
+      },
+      "relay-color-action-primary-hover": {
+        "$value": "{primitive.color.relay-color-primary-30}",
+        "$description": "Primary interactive hover fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-primary-30}",
+            "dark": "{primitive.color.relay-color-primary-95}"
+          }
+        }
+      },
+      "relay-color-action-primary-active": {
+        "$value": "{primitive.color.relay-color-primary-20}",
+        "$description": "Primary interactive active fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-primary-20}",
+            "dark": "{primitive.color.relay-color-primary-80}"
+          }
+        }
+      },
+      "relay-color-action-success-default": {
+        "$value": "{primitive.color.relay-color-success-40}",
+        "$description": "Success interactive fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-success-40}",
+            "dark": "{primitive.color.relay-color-success-90}"
+          }
+        }
+      },
+      "relay-color-action-success-hover": {
+        "$value": "{primitive.color.relay-color-success-30}",
+        "$description": "Success interactive hover fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-success-30}",
+            "dark": "{primitive.color.relay-color-success-95}"
+          }
+        }
+      },
+      "relay-color-action-success-active": {
+        "$value": "{primitive.color.relay-color-success-20}",
+        "$description": "Success interactive active fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-success-20}",
+            "dark": "{primitive.color.relay-color-success-80}"
+          }
+        }
+      },
+      "relay-color-action-danger-default": {
+        "$value": "{primitive.color.relay-color-danger-40}",
+        "$description": "Destructive action fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-danger-40}",
+            "dark": "{primitive.color.relay-color-danger-90}"
+          }
+        }
+      },
+      "relay-color-action-danger-hover": {
+        "$value": "{primitive.color.relay-color-danger-30}",
+        "$description": "Destructive interactive hover fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-danger-30}",
+            "dark": "{primitive.color.relay-color-danger-95}"
+          }
+        }
+      },
+      "relay-color-action-danger-active": {
+        "$value": "{primitive.color.relay-color-danger-20}",
+        "$description": "Destructive interactive active fill",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-danger-20}",
+            "dark": "{primitive.color.relay-color-danger-80}"
+          }
+        }
+      },
+      "relay-color-feedback-success-default": {
+        "$value": "{primitive.color.relay-color-success-40}",
+        "$description": "Success semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-success-40}",
+            "dark": "{primitive.color.relay-color-success-90}"
+          }
+        }
+      },
+      "relay-color-feedback-warning-default": {
+        "$value": "{primitive.color.relay-color-warning-40}",
+        "$description": "Warning semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-warning-40}",
+            "dark": "{primitive.color.relay-color-warning-90}"
+          }
+        }
+      },
+      "relay-color-feedback-danger-default": {
+        "$value": "{primitive.color.relay-color-danger-40}",
+        "$description": "Error/danger semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-danger-40}",
+            "dark": "{primitive.color.relay-color-danger-90}"
+          }
+        }
+      },
+      "relay-color-feedback-info-default": {
+        "$value": "{primitive.color.relay-color-info-40}",
+        "$description": "Informational semantic feedback color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-info-40}",
+            "dark": "{primitive.color.relay-color-info-90}"
+          }
+        }
+      },
+      "relay-color-border-subtle-default": {
+        "$value": "{primitive.color.relay-color-neutral-70}",
+        "$description": "Subtle container border",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-70}",
+            "dark": "{primitive.color.relay-color-neutral-40}"
+          }
+        }
+      },
+      "relay-color-border-focus-default": {
+        "$value": "{primitive.color.relay-color-primary-30}",
+        "$description": "Keyboard focus ring color",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-primary-30}",
+            "dark": "{primitive.color.relay-color-primary-80}"
+          }
+        }
+      },
+      "relay-color-disabled-bg-default": {
+        "$value": "{primitive.color.relay-color-neutral-90}",
+        "$description": "Solid disabled background (opacity 1)",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-90}",
+            "dark": "{primitive.color.relay-color-neutral-20}"
+          }
+        }
+      },
+      "relay-color-disabled-fg-default": {
+        "$value": "{primitive.color.relay-color-neutral-40}",
+        "$description": "Solid disabled foreground (opacity 1)",
+        "$extensions": {
+          "com.design-system.modes": {
+            "light": "{primitive.color.relay-color-neutral-40}",
+            "dark": "{primitive.color.relay-color-neutral-70}"
+          }
+        }
+      }
+    },
+    "typography": {
+      "relay-typography-body-md": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{primitive.typography.relay-typography-family-sans}",
+          "fontSize": "{primitive.typography.relay-typography-size-md}",
+          "fontWeight": "{primitive.typography.relay-typography-weight-regular}",
+          "letterSpacing": {
+            "value": 0,
+            "unit": "px"
+          },
+          "lineHeight": "{primitive.typography.relay-typography-lineheight-base}"
+        },
+        "$description": "Default body typography role"
+      }
+    },
+    "spacing": {
+      "relay-spacing-layout-gutter": {
+        "$type": "dimension",
+        "$value": "{primitive.spacing.relay-spacing-4}",
+        "$description": "Standard layout gutter"
+      }
+    },
+    "shape": {
+      "relay-shape-control-radius-default": {
+        "$type": "dimension",
+        "$value": "{primitive.shape.relay-shape-radius-md}",
+        "$description": "Default control corner radius"
+      }
+    },
+    "elevation": {
+      "relay-elevation-surface-raised": {
+        "$type": "shadow",
+        "$value": "{primitive.elevation.relay-elevation-shadow-sm}",
+        "$description": "Raised surface elevation"
+      }
+    },
+    "motion": {
+      "relay-motion-transition-interactive": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.relay-motion-duration-fast}",
+          "delay": {
+            "value": 0,
+            "unit": "ms"
+          },
+          "timingFunction": "{primitive.motion.relay-motion-easing-standard}"
+        },
+        "$description": "Standard interactive transition"
+      }
+    },
+    "opacity": {
+      "relay-opacity-overlay-default": {
+        "$type": "number",
+        "$value": "{primitive.opacity.relay-opacity-backdrop-50}",
+        "$description": "Default overlay backdrop opacity"
+      }
+    },
+    "sizing": {
+      "relay-sizing-control-height-sm": {
+        "$type": "dimension",
+        "$value": "{primitive.sizing.relay-sizing-control-sm}",
+        "$description": "Small interactive control height"
+      },
+      "relay-sizing-control-height-md": {
+        "$type": "dimension",
+        "$value": "{primitive.sizing.relay-sizing-control-md}",
+        "$description": "Medium interactive control height"
+      },
+      "relay-sizing-control-height-lg": {
+        "$type": "dimension",
+        "$value": "{primitive.sizing.relay-sizing-control-lg}",
+        "$description": "Large interactive control height"
+      }
+    }
+  },
+  "component": {
+    "text-field": {
+      "relay-color-text-field-border-focus-visible": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-border-focus-default}",
+        "$description": "Keyboard focus-visible ring color for text-field",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-bg-default-default": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-bg-surface-default}",
+        "$description": "text-field default background for default state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-fg-default-default": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-text-primary-default}",
+        "$description": "text-field default foreground for default state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-bg-default-filled": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-bg-surface-default}",
+        "$description": "text-field default background for filled state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-fg-default-filled": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-text-primary-default}",
+        "$description": "text-field default foreground for filled state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-bg-default-error": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-bg-surface-default}",
+        "$description": "text-field default background for error state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-fg-default-error": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-text-primary-default}",
+        "$description": "text-field default foreground for error state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-bg-default-disabled": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-disabled-bg-default}",
+        "$description": "text-field default background for disabled state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-color-text-field-fg-default-disabled": {
+        "$type": "color",
+        "$value": "{semantic.color.relay-color-disabled-fg-default}",
+        "$description": "text-field default foreground for disabled state",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-sizing-text-field-height-lg": {
+        "$type": "dimension",
+        "$value": "{semantic.sizing.relay-sizing-control-height-lg}",
+        "$description": "text-field lg control height",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-sizing-text-field-height-md": {
+        "$type": "dimension",
+        "$value": "{semantic.sizing.relay-sizing-control-height-md}",
+        "$description": "text-field md control height",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-shape-text-field-radius-default": {
+        "$type": "dimension",
+        "$value": "{semantic.shape.relay-shape-control-radius-default}",
+        "$description": "text-field corner radius",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-spacing-text-field-padding-default": {
+        "$type": "dimension",
+        "$value": "{semantic.spacing.relay-spacing-layout-gutter}",
+        "$description": "text-field default internal padding",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      },
+      "relay-typography-text-field-label-default": {
+        "$type": "typography",
+        "$value": "{semantic.typography.relay-typography-body-md}",
+        "$description": "text-field default label typography",
+        "$extensions": {
+          "com.design-system.owner": {
+            "component": "text-field",
+            "managed": true
+          }
+        }
+      }
+    }
+  }
+}

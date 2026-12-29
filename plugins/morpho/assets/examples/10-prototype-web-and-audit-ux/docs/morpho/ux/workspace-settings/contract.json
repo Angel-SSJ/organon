@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "workId": "workspace-settings",
+  "revision": 1,
+  "mode": "create",
+  "scope": "Workspace settings billing email update on web",
+  "sourceRecords": [
+    {
+      "id": "source:settings-web",
+      "kind": "prototype",
+      "location": "docs/morpho/prototypes/settings-web.html"
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-01",
+      "text": "Validation runs on form submit and announces inline feedback via aria-live.",
+      "classification": "observed",
+      "evidenceIds": [
+        "source:settings-web"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-update-email"
+    }
+  ],
+  "flows": [
+    {
+      "id": "flow-update-email"
+    }
+  ],
+  "acceptanceCriteria": [
+    {
+      "id": "AC-01",
+      "taskId": "task-update-email",
+      "condition": "Admin submits empty or valid billing email",
+      "expectedBehavior": "Displays inline validation or confirmation banner and logs transition",
+      "verificationMethod": "static",
+      "evidenceIds": [
+        "source:settings-web"
+      ],
+      "status": "passed"
+    }
+  ],
+  "dependencyIds": [
+    "prototype:settings-web"
+  ]
+}

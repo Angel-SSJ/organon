@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0.0",
+  "ruleRevision": "1.0.0",
+  "systemRevision": 1,
+  "systemState": "complete",
+  "layers": {
+    "identity-and-philosophy": {
+      "status": "current",
+      "dependsOn": [],
+      "revision": 1
+    },
+    "color-palette": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "typography": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "spacing-layout-zindex": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "shape-radius-stroke": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "elevation-and-shadows": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy",
+        "color-palette"
+      ],
+      "revision": 1
+    },
+    "motion-and-animation": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy"
+      ],
+      "revision": 1
+    },
+    "opacity-and-interaction-state": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy",
+        "color-palette"
+      ],
+      "revision": 1
+    },
+    "sizing": {
+      "status": "current",
+      "dependsOn": [
+        "identity-and-philosophy",
+        "spacing-layout-zindex"
+      ],
+      "revision": 1
+    }
+  },
+  "artifacts": {
+    "tokens:design-tokens": {
+      "id": "tokens:design-tokens",
+      "kind": "tokens",
+      "path": "docs/morpho/submissions/design-tokens.json",
+      "sha256": "9ded80651e1af636a8b9205b96903741b223e60a948b1c3467484859c7b5a871",
+      "environment": null,
+      "layers": [
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "design-doc:design-md": {
+      "id": "design-doc:design-md",
+      "kind": "design-doc",
+      "path": "docs/morpho/submissions/DESIGN.md",
+      "sha256": "5c77ea938fe35545cbd4da66976cb9b3090214f3b928c24aebe9b535411358d2",
+      "environment": null,
+      "layers": [
+        "identity-and-philosophy",
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [
+        "tokens:design-tokens"
+      ],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "design-viewer:design-html": {
+      "id": "design-viewer:design-html",
+      "kind": "design-viewer",
+      "path": "docs/morpho/submissions/DESIGN.html",
+      "sha256": "2105dcdeb69648a3aa41730a57a2d30bce37d8aa36f1c4653901f8262acc5179",
+      "environment": null,
+      "layers": [
+        "identity-and-philosophy",
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [
+        "tokens:design-tokens",
+        "design-doc:design-md"
+      ],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "component:button": {
+      "id": "component:button",
+      "kind": "component",
+      "path": "docs/morpho/components/button.html",
+      "sha256": "2862212f2e8da4a7e696394f13f34244a6878ffce7eca27ccacffaf8694959c9",
+      "environment": null,
+      "layers": [
+        "identity-and-philosophy",
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [
+        "tokens:design-tokens"
+      ],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "prototype:settings-web": {
+      "id": "prototype:settings-web",
+      "kind": "prototype",
+      "path": "docs/morpho/prototypes/settings-web.html",
+      "sha256": "ca8bf2740329036c7398a6d4c22270bbdcb803a880c856f2d449729251cbcf25",
+      "environment": "web",
+      "layers": [
+        "identity-and-philosophy",
+        "color-palette",
+        "typography",
+        "spacing-layout-zindex",
+        "shape-radius-stroke",
+        "elevation-and-shadows",
+        "motion-and-animation",
+        "opacity-and-interaction-state",
+        "sizing"
+      ],
+      "dependencies": [
+        "tokens:design-tokens",
+        "component:button"
+      ],
+      "systemRevision": 1,
+      "verification": "current"
+    },
+    "ux-contract:workspace-settings": {
+      "id": "ux-contract:workspace-settings",
+      "kind": "ux-contract",
+      "path": "docs/morpho/ux/workspace-settings/contract.json",
+      "sha256": "6c5cdf7e91c6b3368f42f3fdfb12319214e3b74be4d939fad9c8616d9fd8b4ff",
+      "environment": null,
+      "layers": [],
+      "dependencies": [],
+      "systemRevision": null,
+      "verification": "unverified"
+    },
+    "ux-brief:workspace-settings": {
+      "id": "ux-brief:workspace-settings",
+      "kind": "ux-brief",
+      "path": "docs/morpho/ux/workspace-settings/brief.md",
+      "sha256": "461e732e9507d203d30fa591fcce5e0d8d2c42f045b24b2b9a2896fc131fd66e",
+      "environment": null,
+      "layers": [],
+      "dependencies": [
+        "prototype:settings-web"
+      ],
+      "systemRevision": null,
+      "verification": "unverified"
+    },
+    "ux-flow:workspace-settings": {
+      "id": "ux-flow:workspace-settings",
+      "kind": "ux-flow",
+      "path": "docs/morpho/ux/workspace-settings/flows.md",
+      "sha256": "51d3c25049f5437bd5c11900a3ca8b7f127b70a7b8b85ac4e77982c5c77820a9",
+      "environment": null,
+      "layers": [],
+      "dependencies": [
+        "prototype:settings-web"
+      ],
+      "systemRevision": null,
+      "verification": "unverified"
+    },
+    "ux-acceptance:workspace-settings": {
+      "id": "ux-acceptance:workspace-settings",
+      "kind": "ux-acceptance",
+      "path": "docs/morpho/ux/workspace-settings/acceptance.md",
+      "sha256": "0752f12372eeb3377fe3d0a846069f43abaf00275527ef08e8c534371f43f1d1",
+      "environment": null,
+      "layers": [],
+      "dependencies": [
+        "prototype:settings-web"
+      ],
+      "systemRevision": null,
+      "verification": "unverified"
+    }
+  },
+  "consumers": {}
+}
