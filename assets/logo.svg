@@ -1,0 +1,122 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 240 240"
+  width="240"
+  height="240"
+  data-mode="static"
+  role="img"
+  aria-labelledby="t-organon-logo d-organon-logo"
+>
+  <title id="t-organon-logo">Organon logo</title>
+  <desc id="d-organon-logo">
+    Static organic-figure squircle emblem featuring the Organon Celestial Astrolabe: a crisp
+    wireframe azimuth ring with cardinal ticks, an eccentric muted violet ecliptic orbit, a clean
+    diagonal alidade sighting bar, and an orbital index node.
+  </desc>
+  <style>
+  :root {
+    --fig-ink: #141413;
+    --fig-ink-secondary: #141413;
+    --fig-ink-subtle: #8e7bbf;
+    --fig-mass-primary: #141413;
+    --fig-mass-secondary: #e0e0e0;
+    --fig-cutout: #141413;
+    --fig-accent: #8e7bbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fig-ink: #e0e0e0;
+      --fig-ink-secondary: #e0e0e0;
+      --fig-ink-subtle: #8e7bbf;
+      --fig-mass-primary: #141413;
+      --fig-mass-secondary: #e0e0e0;
+      --fig-cutout: #141413;
+      --fig-accent: #8e7bbf;
+    }
+  }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- L1/L2: Self-contained dark squircle tile -->
+    <g class="layer-tile">
+      <path
+        fill="var(--fig-mass-primary)"
+        stroke="var(--fig-ink)"
+        stroke-width="2.8"
+        d="M84 36 C108 35 132 35 156 36 C189 37 203 51 204 84 C205 108 205 132 204 156 C203 189 189 203 156 204 C132 205 108 205 84 204 C51 203 37 189 36 156 C35 132 35 108 36 84 C37 51 51 37 84 36 Z"
+      />
+    </g>
+    <!-- L4: Outer calibrated astrolabe azimuth ring -->
+    <g class="layer-azimuth">
+      <circle
+        cx="120"
+        cy="120"
+        r="52"
+        fill="var(--fig-cutout)"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="4.6"
+      />
+      <line
+        x1="120"
+        y1="60"
+        x2="120"
+        y2="74"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="4.6"
+      />
+      <line
+        x1="120"
+        y1="166"
+        x2="120"
+        y2="180"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="4.6"
+      />
+      <line
+        x1="60"
+        y1="120"
+        x2="74"
+        y2="120"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="4.6"
+      />
+      <line
+        x1="166"
+        y1="120"
+        x2="180"
+        y2="120"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="4.6"
+      />
+    </g>
+    <!-- L6: Eccentric muted violet ecliptic orbit ring -->
+    <g class="layer-ecliptic">
+      <circle cx="110" cy="112" r="32" fill="none" stroke="var(--fig-accent)" stroke-width="5.2" />
+    </g>
+    <!-- L3: Clean diagonal alidade sighting rule with subtle knockout -->
+    <g class="layer-alidade">
+      <line x1="82" y1="158" x2="158" y2="82" stroke="var(--fig-cutout)" stroke-width="13" />
+      <line
+        x1="84"
+        y1="156"
+        x2="156"
+        y2="84"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="6.4"
+      />
+    </g>
+    <!-- L5: Central pivot hub & orbital focal star -->
+    <g class="layer-hub">
+      <circle
+        cx="120"
+        cy="120"
+        r="15"
+        fill="var(--fig-cutout)"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="4.6"
+      />
+      <circle cx="120" cy="120" r="6.5" fill="var(--fig-accent)" />
+      <circle cx="88" cy="88" r="9.5" fill="var(--fig-cutout)" />
+      <circle cx="88" cy="88" r="6" fill="var(--fig-accent)" />
+    </g>
+  </g>
+</svg>
