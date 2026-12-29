@@ -1,0 +1,38 @@
+{
+  "name": "kosmos",
+  "version": "0.1.0",
+  "description": "Self-contained ten-skill personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, global file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer system integrity auditing.",
+  "keywords": [
+    "productivity",
+    "kosmos",
+    "gtd",
+    "para",
+    "code",
+    "inbox",
+    "moscow",
+    "prioritization",
+    "task-writing",
+    "file-naming",
+    "notion",
+    "notion-initialization",
+    "system-integrity-audit",
+    "google-drive",
+    "knowledge-management"
+  ],
+  "author": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/kosmos",
+  "repository": "https://github.com/Angel-SSJ/organon",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kosmos",
+    "shortDescription": "Personal productivity suite",
+    "longDescription": "Self-contained ten-skill personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, global file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer system integrity auditing.",
+    "developerName": "Angel Ramirez",
+    "websiteURL": "https://github.com/Angel-SSJ/organon/tree/main/plugins/kosmos"
+  }
+}
