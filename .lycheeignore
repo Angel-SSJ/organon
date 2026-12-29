@@ -2,7 +2,19 @@
 ^https?://localhost
 ^https?://127\.0\.0\.1
 ^https?://example\.com
+^https://github\.com/owner/
+^https://github\.internal\.corp/
+^https://gitlab\.com/group/
+^https://github\.com/Angel-SSJ/organon/tree/main/plugins/(?:<id>|%3Cid%3E)
 
-# JSON Schema meta-URIs that do not serve static GET endpoints
-^http://json-schema\.org/
+# JSON Schema meta-URIs and synthetic schema IDs that do not serve static GET endpoints
+^https?://json-schema\.org/
 ^https://anthropic\.com/claude-code/marketplace\.schema\.json$
+^https://agent-plugins\.org/schemas/
+^https://antigravity\.google/schemas/
+^https://morpho\.local/
+^https://www\.designtokens\.org/schemas/
+
+# Authenticated Notion workspace pages and remote MCP endpoints
+^https://app\.notion\.com/
+^https://mcp\.notion\.com/
