@@ -6,6 +6,7 @@
     "name": "Angel Ramirez",
     "email": "angelramirez.c247@gmail.com"
   },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "main": "./.opencode/plugins/marketplace.js",
