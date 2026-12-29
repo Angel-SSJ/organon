@@ -1,0 +1,48 @@
+{
+  "name": "hephaestus",
+  "version": "0.1.0",
+  "description": "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.",
+  "author": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/hephaestus",
+  "repository": "https://github.com/Angel-SSJ/organon",
+  "license": "MIT",
+  "keywords": [
+    "sdlc",
+    "requirements",
+    "architecture",
+    "adr",
+    "design-patterns",
+    "worktrees",
+    "planning",
+    "test-matrix",
+    "tdd",
+    "debugging",
+    "code-review",
+    "pull-requests",
+    "audit",
+    "multi-agent"
+  ],
+  "skills": "./skills/",
+  "hooks": {},
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Hephaestus",
+    "shortDescription": "Sixteen-skill SDLC suite",
+    "longDescription": "Stack-agnostic sixteen-skill SDLC suite covering requirements discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, test matrices, disciplined execution, TDD, systematic debugging, code review, verification, pull requests, audits, and skill authoring.",
+    "developerName": "Angel Ramirez",
+    "category": "development",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/Angel-SSJ/organon/tree/main/plugins/hephaestus",
+    "defaultPrompt": [
+      "Start a new feature with Hephaestus",
+      "Map this repository's architecture and conventions",
+      "Audit this codebase"
+    ],
+    "brandColor": "#8E7BBF",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

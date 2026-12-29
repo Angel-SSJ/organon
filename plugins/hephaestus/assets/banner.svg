@@ -1,0 +1,237 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 320"
+  width="1200"
+  height="320"
+  data-mode="static"
+  role="img"
+  aria-labelledby="t-hbg-05 d-hbg-05"
+>
+  <title id="t-hbg-05">Hephaestus Banner — BG 05: Ordered Forge Process Arcs</title>
+  <desc id="d-hbg-05">
+    Hephaestus banner featuring four sculptural curved process segments advancing in ordered
+    sequence from wireframe draft to violet tempered delivery along a precision spine.
+  </desc>
+  <style>
+  :root {
+    --fig-ink: #2e2e2b;
+    --fig-ink-subtle: #3a3935;
+    --fig-mass-primary: #141413;
+    --fig-mass-secondary: #e0e0e0;
+    --fig-mass-depth: #1d1d1b;
+    --fig-mass-panel: #181816;
+    --fig-cutout: #141413;
+    --fig-text-muted: #a8a6a0;
+    --fig-accent: #8e7bbf;
+    --fig-accent-tint: rgba(142, 123, 191, 0.16);
+    --fig-accent-wash: rgba(142, 123, 191, 0.11);
+  }
+  .eyebrow {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2.4px;
+    fill: var(--fig-accent);
+  }
+  .title {
+    font-family:
+      ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 58px;
+    font-weight: 700;
+    letter-spacing: -1.2px;
+    fill: var(--fig-mass-secondary);
+  }
+  .subtitle {
+    font-family:
+      ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 400;
+    fill: var(--fig-text-muted);
+  }
+  .meta {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 13px;
+    font-weight: 500;
+    fill: var(--fig-text-muted);
+  }
+  .meta-bright {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 13px;
+    font-weight: 600;
+    fill: var(--fig-mass-secondary);
+  }
+  </style>
+  <defs>
+    <clipPath id="hbg05-clip">
+      <path
+        d="M56 16 C400 14 800 14 1144 16 C1172 17 1184 30 1184 58 C1185 126 1185 194 1184 262 C1184 290 1172 303 1144 304 C800 306 400 306 56 304 C28 303 16 290 16 262 C15 194 15 126 16 58 C16 30 28 17 56 16 Z"
+      />
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path
+      fill="var(--fig-mass-primary)"
+      stroke="var(--fig-ink)"
+      stroke-width="2"
+      d="M56 16 C400 14 800 14 1144 16 C1172 17 1184 30 1184 58 C1185 126 1185 194 1184 262 C1184 290 1172 303 1144 304 C800 306 400 306 56 304 C28 303 16 290 16 262 C15 194 15 126 16 58 C16 30 28 17 56 16 Z"
+    />
+    <!-- BG 05: Ordered Forge Process Arcs -->
+    <g clip-path="url(#hbg05-clip)">
+      <!-- Subtle horizontal process datum rails -->
+      <line x1="924" y1="74" x2="1184" y2="74" stroke="var(--fig-ink)" stroke-width="1.1" />
+      <line x1="924" y1="132" x2="1184" y2="132" stroke="var(--fig-ink)" stroke-width="1.1" />
+      <line x1="924" y1="190" x2="1184" y2="190" stroke="var(--fig-ink)" stroke-width="1.1" />
+      <line x1="924" y1="248" x2="1184" y2="248" stroke="var(--fig-ink)" stroke-width="1.1" />
+      <!-- Vertical ordering spine -->
+      <line
+        x1="966"
+        y1="42"
+        x2="966"
+        y2="278"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="1.5"
+        stroke-dasharray="4 7"
+      />
+
+      <!-- Stage 1: Wireframe draft capsule (Discovery) -->
+      <path
+        fill="var(--fig-mass-primary)"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="2"
+        stroke-dasharray="6 5"
+        d="M990 54 L1088 54 C1100 54 1108 62 1108 74 C1108 86 1100 94 1088 94 L990 94 C984 94 980 90 980 84 L980 64 C980 58 984 54 990 54 Z"
+      />
+      <!-- Stage 2: Molded matte capsule (Architecture + Plan) -->
+      <path
+        fill="var(--fig-mass-panel)"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="1.6"
+        d="M1006 112 L1116 112 C1128 112 1136 120 1136 132 C1136 144 1128 152 1116 152 L1006 152 C1000 152 996 148 996 142 L996 122 C996 116 1000 112 1006 112 Z"
+      />
+      <!-- Stage 3: Forged structure capsule (Execution + TDD) -->
+      <path
+        fill="var(--fig-mass-depth)"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="1.8"
+        d="M1022 170 L1144 170 C1156 170 1164 178 1164 190 C1164 202 1156 210 1144 210 L1022 210 C1016 210 1012 206 1012 200 L1012 180 C1012 174 1016 170 1022 170 Z"
+      />
+      <!-- Stage 4: Tempered violet delivery capsule (Review + Verify + PR) -->
+      <path
+        fill="var(--fig-accent-wash)"
+        stroke="var(--fig-accent)"
+        stroke-opacity="0.58"
+        stroke-width="2"
+        d="M1038 228 L1164 228 C1176 228 1184 236 1184 248 C1184 260 1176 268 1164 268 L1038 268 C1032 268 1028 264 1028 258 L1028 238 C1028 232 1032 228 1038 228 Z"
+      />
+
+      <!-- Ordered process checkpoints on spine -->
+      <circle
+        cx="966"
+        cy="74"
+        r="6"
+        fill="var(--fig-mass-primary)"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="1.8"
+      />
+      <circle
+        cx="966"
+        cy="132"
+        r="6"
+        fill="var(--fig-mass-panel)"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="1.8"
+      />
+      <circle
+        cx="966"
+        cy="190"
+        r="6"
+        fill="var(--fig-mass-depth)"
+        stroke="var(--fig-ink-subtle)"
+        stroke-width="1.8"
+      />
+      <circle
+        cx="966"
+        cy="248"
+        r="8"
+        fill="var(--fig-accent-wash)"
+        stroke="var(--fig-accent)"
+        stroke-opacity="0.7"
+        stroke-width="2"
+      />
+      <circle cx="966" cy="248" r="3" fill="var(--fig-accent)" />
+      <!-- Inner crucible dot on Stage 4 -->
+      <circle cx="1156" cy="248" r="5" fill="var(--fig-accent)" fill-opacity="0.8" />
+
+      <!-- Emblem backing squircle -->
+      <path
+        fill="var(--fig-mass-depth)"
+        stroke="var(--fig-ink)"
+        stroke-width="2"
+        d="M128 62 C158 61 194 61 224 62 C262 63 277 78 278 116 C279 144 279 176 278 204 C277 242 262 257 224 258 C194 259 158 259 128 258 C90 257 75 242 74 204 C73 176 73 144 74 116 C75 78 90 63 128 62 Z"
+      />
+    </g>
+    <g transform="translate(176, 160) scale(1.36) translate(-120, -120)">
+      <path
+        fill="var(--fig-cutout)"
+        stroke="var(--fig-mass-secondary)"
+        stroke-width="5"
+        d="M74 114 C72 114 70 112 70 109 C71 88 88 71 109 70 C112 70 114 72 114 74 L114 88 C114 91 112 92 109 93 C100 94 94 100 93 109 C92 112 91 114 88 114 Z"
+      />
+      <path
+        fill="var(--fig-mass-secondary)"
+        d="M126 74 C126 72 128 70 131 70 C152 71 169 88 170 109 C170 112 168 114 166 114 L152 114 C149 114 148 112 147 109 C146 100 140 94 131 93 C128 92 126 91 126 88 Z"
+      />
+      <path
+        fill="var(--fig-mass-secondary)"
+        d="M166 126 C168 126 170 128 170 131 C169 152 152 169 131 170 C128 170 126 168 126 166 L126 152 C126 149 128 148 131 147 C140 146 146 140 147 131 C148 128 149 126 152 126 Z"
+      />
+      <path
+        fill="var(--fig-accent)"
+        d="M114 166 C114 168 112 170 109 170 C88 169 71 152 70 131 C70 128 72 126 74 126 L88 126 C91 126 92 128 93 131 C94 140 100 146 109 147 C112 148 114 149 114 152 Z"
+      />
+      <circle cx="120" cy="120" r="8" fill="var(--fig-mass-secondary)" />
+    </g>
+    <g>
+      <text x="342" y="96" class="eyebrow">ORGANON PLUGIN · DEVELOPMENT</text>
+      <text x="340" y="162" class="title">Hephaestus</text>
+      <text x="342" y="200" class="subtitle">
+        Stack-agnostic SDLC engineering suite with worktrees, test matrices, TDD, and gated
+        delivery.
+      </text>
+      <line x1="342" y1="226" x2="880" y2="226" stroke="var(--fig-ink)" stroke-width="1.6" />
+      <rect
+        x="342"
+        y="244"
+        width="138"
+        height="28"
+        rx="8"
+        fill="var(--fig-accent-tint)"
+        stroke="var(--fig-accent)"
+        stroke-width="1.2"
+      />
+      <text x="411" y="262" text-anchor="middle" class="meta-bright">16 SDLC Skills</text>
+      <rect
+        x="492"
+        y="244"
+        width="196"
+        height="28"
+        rx="8"
+        fill="var(--fig-mass-depth)"
+        stroke="var(--fig-ink)"
+        stroke-width="1.4"
+      />
+      <text x="590" y="262" text-anchor="middle" class="meta">Patch · Feature · Spike</text>
+      <rect
+        x="700"
+        y="244"
+        width="212"
+        height="28"
+        rx="8"
+        fill="var(--fig-mass-depth)"
+        stroke="var(--fig-ink)"
+        stroke-width="1.4"
+      />
+      <text x="806" y="262" text-anchor="middle" class="meta">Worktrees · Gates · TDD</text>
+    </g>
+  </g>
+</svg>
