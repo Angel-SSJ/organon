@@ -1,0 +1,31 @@
+{
+  "name": "morpho",
+  "displayName": "Morpho",
+  "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+  "version": "0.1.0",
+  "publisher": "Angel Ramirez",
+  "author": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
+  "repository": "https://github.com/Angel-SSJ/organon",
+  "logo": "assets/logo.svg",
+  "category": "design",
+  "keywords": [
+    "design",
+    "design-system",
+    "morpho",
+    "ux-design",
+    "ux-copy",
+    "design-tokens",
+    "dtcg",
+    "oklch",
+    "wcag",
+    "apca",
+    "accessibility"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

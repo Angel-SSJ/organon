@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "morpho",
+  "displayName": "Morpho",
+  "version": "0.1.0",
+  "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+  "author": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "repository": "https://github.com/Angel-SSJ/organon",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "design",
+    "design-system",
+    "morpho",
+    "ux-design",
+    "ux-copy",
+    "design-tokens",
+    "dtcg",
+    "oklch",
+    "wcag",
+    "apca",
+    "accessibility",
+    "prototyping",
+    "motion"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

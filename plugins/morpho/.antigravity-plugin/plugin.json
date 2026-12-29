@@ -1,0 +1,35 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "morpho",
+  "displayName": "Morpho",
+  "version": "0.1.0",
+  "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a complete W3C DTCG 2025.10 design system with WCAG 2.2 AA + APCA validation",
+    "Run a read-only accessibility audit on the current interface without modifying source files",
+    "Map the user journey, information architecture, and usability study plan for a new onboarding flow"
+  ],
+  "author": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
+  "repository": "https://github.com/Angel-SSJ/organon",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "design-system",
+    "morpho",
+    "ux-design",
+    "ux-copy",
+    "design-tokens",
+    "dtcg",
+    "oklch",
+    "wcag",
+    "apca",
+    "accessibility",
+    "components",
+    "prototyping"
+  ]
+}
