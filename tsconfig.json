@@ -26,5 +26,12 @@
     "index.js",
     "commitlint.config.js"
   ],
-  "exclude": ["node_modules", "dist", "coverage"]
+  "exclude": [
+    "node_modules",
+    "dist",
+    "coverage",
+    "plugins/*/skills/*/templates",
+    "plugins/*/assets/examples",
+    "plugins/*/tests/scenarios/**/fixtures"
+  ]
 }

@@ -15,6 +15,18 @@
         "authentication": "ON_USE"
       },
       "category": "productivity"
+    },
+    {
+      "name": "morpho",
+      "source": {
+        "source": "local",
+        "path": "./plugins/morpho"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "design"
     }
   ]
 }

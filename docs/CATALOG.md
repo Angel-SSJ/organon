@@ -16,6 +16,7 @@ Discover and install Organon plugins across all 6 native AI providers and Agent 
 
 ## Available Plugins
 
-| ID           | Display Name | Category | Providers | Description |
-| :----------- | :----------- | :------- | :-------- | :---------- |
-| _(none yet)_ |              |          |           |             |
+| ID           | Display Name | Category | Providers                 | Description                                                                                                                                                    |
+| :----------- | :----------- | :------- | :------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _(none yet)_ |              |          |                           |                                                                                                                                                                |
+| `morpho`     | Morpho       | `design` | All 6 + Agent Plugins 1.0 | Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands. |

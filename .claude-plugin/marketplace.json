@@ -23,6 +23,19 @@
       },
       "strict": true,
       "source": "./plugins/kosmos"
+    },
+    {
+      "name": "morpho",
+      "displayName": "Morpho",
+      "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+      "version": "0.1.0",
+      "category": "design",
+      "author": {
+        "name": "Angel Ramirez",
+        "email": "angelramirez.c247@gmail.com"
+      },
+      "strict": true,
+      "source": "./plugins/morpho"
     }
   ]
 }

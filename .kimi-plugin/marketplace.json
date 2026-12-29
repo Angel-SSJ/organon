@@ -7,6 +7,13 @@
       "source": "./plugins/kosmos",
       "clients": ["cli", "desktop"],
       "platforms": ["macos", "windows", "linux"]
+    },
+    {
+      "id": "morpho",
+      "displayName": "Morpho",
+      "source": "./plugins/morpho",
+      "clients": ["cli", "desktop"],
+      "platforms": ["macos", "windows", "linux"]
     }
   ]
 }
