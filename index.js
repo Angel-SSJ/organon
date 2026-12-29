@@ -1,5 +1,1 @@
-export {
-  default,
-  discoverPluginSkillDirs,
-  OrganonPlugin,
-} from './.opencode/plugins/marketplace.js';
+export { default } from './.opencode/plugins/marketplace.js';
