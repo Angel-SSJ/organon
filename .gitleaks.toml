@@ -1,0 +1,10 @@
+title = "Organon Gitleaks Configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Allow SHA-256 hex digests in plugin resource-manifest.json integrity files"
+condition = "AND"
+paths = ['''^plugins/[^/]+/resource-manifest\.json$''']
+regexes = ['''^[0-9a-f]{64}$''']
