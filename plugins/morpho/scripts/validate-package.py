@@ -18,6 +18,7 @@ EXPECTED_DISPLAY_NAME = "Morpho"
 EXPECTED_VERSION = "0.2.0"
 EXPECTED_SHORT_DESCRIPTION = "Design systems and UI/UX"
 EXPECTED_CATEGORY = "design"
+EXPECTED_CODEX_CATEGORY = "Creativity"
 KERNEL_SKILL = "using-morpho"
 KERNEL_SHARED_SUBDIRS = {"references", "assets", "templates", "scripts"}
 PORTABLE_PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
@@ -46,6 +47,10 @@ PROVIDER_MANIFESTS = [
 ]
 
 FORBIDDEN_PORTABLE_ROOT_KEYS = {
+    "displayName",
+    "logo",
+    "skills",
+    "mcpServers",
     "interface",
     "publisher",
     "hooks",
@@ -54,7 +59,6 @@ FORBIDDEN_PORTABLE_ROOT_KEYS = {
     "category",
     "developerName",
     "shortDescription",
-    "homepage",
 }
 
 FORBIDDEN_TOP_DIRS = {
@@ -184,8 +188,6 @@ def validate_package(root: Path) -> dict[str, Any]:
         if rel == "plugin.json":
             if data.get("$schema") != PORTABLE_PLUGIN_SCHEMA:
                 errors.append(f"plugin.json: $schema {data.get('$schema')!r} != {PORTABLE_PLUGIN_SCHEMA!r}")
-            if data.get("displayName") != EXPECTED_DISPLAY_NAME:
-                errors.append(f"plugin.json: displayName {data.get('displayName')!r} != {EXPECTED_DISPLAY_NAME!r}")
             bad_keys = sorted(FORBIDDEN_PORTABLE_ROOT_KEYS.intersection(data.keys()))
             if bad_keys:
                 errors.append(f"plugin.json: forbidden portable root field(s): {bad_keys}")
@@ -206,8 +208,8 @@ def validate_package(root: Path) -> dict[str, Any]:
                     errors.append(f"{rel}: interface.displayName != {EXPECTED_DISPLAY_NAME!r}")
                 if iface.get("shortDescription") != EXPECTED_SHORT_DESCRIPTION:
                     errors.append(f"{rel}: interface.shortDescription != {EXPECTED_SHORT_DESCRIPTION!r}")
-                if iface.get("category") != EXPECTED_CATEGORY:
-                    errors.append(f"{rel}: interface.category != {EXPECTED_CATEGORY!r}")
+                if iface.get("category") != EXPECTED_CODEX_CATEGORY:
+                    errors.append(f"{rel}: interface.category != {EXPECTED_CODEX_CATEGORY!r}")
         elif rel == ".kimi-plugin/plugin.json":
             iface = data.get("interface")
             if not isinstance(iface, dict):

@@ -6,10 +6,14 @@
   "icon": "./assets/logo.svg",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
   "repository": "https://github.com/Angel-SSJ/organon",
+  "documentationUrl": "https://github.com/Angel-SSJ/organon/blob/main/plugins/morpho/README.md",
+  "supportUrl": "https://github.com/Angel-SSJ/organon/issues",
+  "privacyPolicyUrl": "https://github.com/Angel-SSJ/organon/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "design",
@@ -26,8 +30,9 @@
     "wcag",
     "apca",
     "accessibility",
-    "usability-heuristics"
+    "usability-heuristics",
+    "prototyping",
+    "motion"
   ],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills/"
 }

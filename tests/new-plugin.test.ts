@@ -52,7 +52,11 @@ describe('new-plugin scaffolder', () => {
         portableManifest.$schema,
         'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json',
       );
-      assert.equal('homepage' in portableManifest, false);
+      assert.equal('displayName' in portableManifest, false);
+      assert.equal('logo' in portableManifest, false);
+      assert.equal('skills' in portableManifest, false);
+      assert.equal('mcpServers' in portableManifest, false);
+      assert.equal(typeof portableManifest.homepage, 'string');
 
       const agyManifest = JSON.parse(
         fs.readFileSync(

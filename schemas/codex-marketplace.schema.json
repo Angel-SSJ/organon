@@ -24,21 +24,44 @@
             "type": "object",
             "required": ["source"],
             "properties": {
-              "source": { "enum": ["local", "url"] },
+              "source": { "enum": ["local", "url", "git-subdir", "npm"] },
               "path": { "type": "string" },
-              "url": { "type": "string", "format": "uri" }
+              "url": { "type": "string", "format": "uri" },
+              "ref": { "type": "string" },
+              "sha": { "type": "string" },
+              "package": { "type": "string" },
+              "version": { "type": "string" },
+              "registry": { "type": "string", "format": "uri" }
             },
             "additionalProperties": false
           },
           "policy": {
             "type": "object",
             "properties": {
-              "installation": { "enum": ["AVAILABLE", "INSTALLED_BY_DEFAULT"] },
+              "installation": {
+                "enum": ["AVAILABLE", "INSTALLED_BY_DEFAULT", "NOT_AVAILABLE"]
+              },
               "authentication": { "enum": ["ON_INSTALL", "ON_USE"] }
             },
             "additionalProperties": true
           },
-          "category": { "type": "string" }
+          "category": {
+            "enum": [
+              "Productivity",
+              "Creativity",
+              "Developer Tools",
+              "Business & Operations",
+              "Data & Analytics",
+              "Communication",
+              "Education & Research",
+              "Security",
+              "Finance",
+              "Healthcare",
+              "Travel",
+              "Entertainment",
+              "Other"
+            ]
+          }
         },
         "additionalProperties": true
       }

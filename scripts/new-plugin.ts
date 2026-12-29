@@ -12,12 +12,36 @@ export interface NewPluginOptions {
 
 const OWNER_NAME = 'Angel Ramirez';
 const OWNER_EMAIL = 'angelramirez.c247@gmail.com';
+const OWNER_URL = 'https://github.com/Angel-SSJ';
 const REPO_URL = 'https://github.com/Angel-SSJ/organon';
+const RAW_BASE_URL = 'https://raw.githubusercontent.com/Angel-SSJ/organon/main';
 const ANTIGRAVITY_SCHEMA_URL = 'https://antigravity.google/schemas/v1/plugin.json';
 const PORTABLE_PLUGIN_SCHEMA_URL = 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json';
 const PORTABLE_MCP_SCHEMA_URL = 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json';
 const KEBAB_CASE_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const RESERVED_BRAND_PREFIX_RE = /^(antigravity|gemini|claude|cursor)\b/i;
+
+const CODEX_CATEGORY_MAP: Record<string, string> = {
+  productivity: 'Productivity',
+  design: 'Creativity',
+  development: 'Developer Tools',
+  devops: 'Developer Tools',
+  security: 'Security',
+  data: 'Data & Analytics',
+  research: 'Education & Research',
+};
+
+function toCodexCategory(category: string): string {
+  return CODEX_CATEGORY_MAP[category] ?? 'Other';
+}
+
+function toCodexShortDescription(description: string): string {
+  const trimmed = description.trim();
+  if (trimmed.length <= 30) {
+    return trimmed;
+  }
+  return `${trimmed.slice(0, 27).trimEnd()}...`;
+}
 
 function writeJson(filePath: string, data: unknown): void {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
@@ -88,16 +112,13 @@ export function scaffoldPlugin(options: NewPluginOptions): {
   writeJson(portableManifestPath, {
     $schema: PORTABLE_PLUGIN_SCHEMA_URL,
     name: id,
-    displayName: name,
     version,
     description,
-    author: { name: OWNER_NAME, email: OWNER_EMAIL },
+    author: { name: OWNER_NAME, email: OWNER_EMAIL, url: OWNER_URL },
+    homepage: `${REPO_URL}/tree/main/plugins/${id}`,
     repository: REPO_URL,
     license: 'MIT',
-    logo: 'assets/logo.svg',
     keywords: [category, id],
-    skills: './skills/',
-    mcpServers: './mcp.json',
   });
   track(portableManifestPath);
 
@@ -120,10 +141,18 @@ export function scaffoldPlugin(options: NewPluginOptions): {
   const claudeManifestPath = path.join(pluginDir, '.claude-plugin', 'plugin.json');
   writeJson(claudeManifestPath, {
     name: id,
+    displayName: name,
     version,
     description,
-    author: { name: OWNER_NAME, email: OWNER_EMAIL },
+    icon: './assets/logo.svg',
+    author: { name: OWNER_NAME, email: OWNER_EMAIL, url: OWNER_URL },
+    homepage: `${REPO_URL}/tree/main/plugins/${id}`,
     repository: REPO_URL,
+    documentationUrl: `${REPO_URL}/blob/main/plugins/${id}/README.md`,
+    supportUrl: `${REPO_URL}/issues`,
+    privacyPolicyUrl: `${REPO_URL}/blob/main/PRIVACY.md`,
+    license: 'MIT',
+    keywords: [category, id],
     skills: './skills/',
   });
   track(claudeManifestPath);
@@ -135,8 +164,9 @@ export function scaffoldPlugin(options: NewPluginOptions): {
     displayName: name,
     description,
     version,
-    publisher: OWNER_NAME,
-    author: { name: OWNER_NAME, email: OWNER_EMAIL },
+    author: { name: OWNER_NAME, email: OWNER_EMAIL, url: OWNER_URL },
+    license: 'MIT',
+    homepage: `${REPO_URL}/tree/main/plugins/${id}`,
     repository: REPO_URL,
     logo: 'assets/logo.svg',
     category,
@@ -145,23 +175,35 @@ export function scaffoldPlugin(options: NewPluginOptions): {
   });
   track(cursorManifestPath);
 
-  // 3. OpenAI Codex native manifest (explicit hooks: {} prevents Claude hook collisions)
+  // 3. OpenAI Codex native manifest (omit hooks so plugin remains eligible for public directory)
+  const codexCategory = toCodexCategory(category);
+  const codexShortDesc = toCodexShortDescription(description);
   const codexManifestPath = path.join(pluginDir, '.codex-plugin', 'plugin.json');
   writeJson(codexManifestPath, {
     name: id,
     version,
     description,
-    author: { name: OWNER_NAME, email: OWNER_EMAIL },
+    author: { name: OWNER_NAME, email: OWNER_EMAIL, url: OWNER_URL },
+    homepage: `${REPO_URL}/tree/main/plugins/${id}`,
     repository: REPO_URL,
+    license: 'MIT',
     keywords: [category, id],
     skills: './skills/',
-    hooks: {},
     interface: {
       displayName: name,
-      shortDescription: description,
+      shortDescription: codexShortDesc,
+      longDescription: description,
       developerName: OWNER_NAME,
-      category,
-      logo: 'assets/logo.svg',
+      category: codexCategory,
+      capabilities: ['Read', 'Write'],
+      websiteURL: `${REPO_URL}/tree/main/plugins/${id}`,
+      supportURL: `${REPO_URL}/issues`,
+      privacyPolicyURL: `${REPO_URL}/blob/main/PRIVACY.md`,
+      brandColor: '#8E7BBF',
+      brandColorDark: '#A592D6',
+      composerIcon: './assets/composer-icon.svg',
+      logo: './assets/logo.svg',
+      screenshots: [],
     },
   });
   track(codexManifestPath);
@@ -178,9 +220,9 @@ export function scaffoldPlugin(options: NewPluginOptions): {
     suggestedPrompts: [
       `Use ${name} to review this workspace`,
       `Show available workflows in ${name}`,
-      `Run the ${id} checklist on my current changes`,
+      `Run the ${id} checklist on my changes`,
     ],
-    author: { name: OWNER_NAME, email: OWNER_EMAIL },
+    author: { name: OWNER_NAME, email: OWNER_EMAIL, url: OWNER_URL },
     homepage: `${REPO_URL}/tree/main/plugins/${id}`,
     repository: REPO_URL,
     license: 'MIT',
@@ -217,22 +259,33 @@ agy plugin install ./plugins/${id}
     name: id,
     version,
     description,
+    icon: './assets/logo.svg',
     keywords: [category, id],
     author: { name: OWNER_NAME, email: OWNER_EMAIL },
+    homepage: `${REPO_URL}/tree/main/plugins/${id}`,
+    repository: REPO_URL,
+    license: 'MIT',
     skills: './skills/',
     interface: {
       displayName: name,
-      shortDescription: description,
+      shortDescription: codexShortDesc,
+      longDescription: description,
       developerName: OWNER_NAME,
+      websiteURL: `${REPO_URL}/tree/main/plugins/${id}`,
+      iconUrl: './assets/logo.svg',
     },
   });
   track(kimiManifestPath);
 
-  // 6. Starter logo SVG asset
+  // 6. Starter logo & composer-icon SVG assets (no <style> blocks; >= 48x48 square)
   const logoPath = path.join(pluginDir, 'assets', 'logo.svg');
   fs.mkdirSync(path.dirname(logoPath), { recursive: true });
   fs.writeFileSync(logoPath, createStarterLogoSvg(name), 'utf8');
   track(logoPath);
+
+  const composerIconPath = path.join(pluginDir, 'assets', 'composer-icon.svg');
+  fs.writeFileSync(composerIconPath, createStarterLogoSvg(name), 'utf8');
+  track(composerIconPath);
 
   // 7. Harness-agnostic SKILL.md (Agent Skills open standard)
   const skillPath = path.join(pluginDir, 'skills', id, 'SKILL.md');
@@ -315,7 +368,6 @@ ${description}
     name: id,
     source: `plugins/${id}`,
     description,
-    minClientVersions: {},
   });
   writeJson(cursorMarketPath, cursorMarket);
 
@@ -325,7 +377,7 @@ ${description}
     name: id,
     source: { source: 'local', path: `./plugins/${id}` },
     policy: { installation: 'AVAILABLE', authentication: 'ON_USE' },
-    category,
+    category: codexCategory,
   });
   writeJson(codexMarketPath, codexMarket);
 
@@ -334,8 +386,16 @@ ${description}
   kimiMarket.plugins.push({
     id,
     displayName: name,
-    source: `./plugins/${id}`,
-    clients: ['cli', 'desktop'],
+    version,
+    source: `${REPO_URL}/tree/main/plugins/${id}`,
+    description,
+    shortDescription: codexShortDesc,
+    longDescription: description,
+    cliDescription: description,
+    homepage: `${REPO_URL}/tree/main/plugins/${id}`,
+    iconUrl: `${RAW_BASE_URL}/plugins/${id}/assets/logo.svg`,
+    keywords: [category, id],
+    clients: ['cli', 'desktop', 'web'],
     platforms: ['macos', 'windows', 'linux'],
   });
   writeJson(kimiMarketPath, kimiMarket);

@@ -4,7 +4,8 @@
   "description": "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/hephaestus",
   "repository": "https://github.com/Angel-SSJ/organon",
@@ -26,23 +27,30 @@
     "multi-agent"
   ],
   "skills": "./skills/",
-  "hooks": {},
-  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Hephaestus",
     "shortDescription": "Sixteen-skill SDLC suite",
     "longDescription": "Stack-agnostic sixteen-skill SDLC suite covering requirements discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, test matrices, disciplined execution, TDD, systematic debugging, code review, verification, pull requests, audits, and skill authoring.",
     "developerName": "Angel Ramirez",
-    "category": "development",
+    "category": "Developer Tools",
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://github.com/Angel-SSJ/organon/tree/main/plugins/hephaestus",
+    "supportURL": "https://github.com/Angel-SSJ/organon/issues",
+    "privacyPolicyURL": "https://github.com/Angel-SSJ/organon/blob/main/PRIVACY.md",
     "defaultPrompt": [
       "Start a new feature with Hephaestus",
       "Map this repository's architecture and conventions",
       "Audit this codebase"
     ],
     "brandColor": "#8E7BBF",
+    "brandColorDark": "#A592D6",
     "composerIcon": "./assets/composer-icon.svg",
-    "logo": "./assets/logo.svg"
+    "logo": "./assets/logo.svg",
+    "screenshots": []
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/using-hephaestus/SKILL.md"
+    }
   }
 }

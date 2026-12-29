@@ -1,16 +1,16 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kosmos",
-  "displayName": "Kosmos",
   "version": "0.1.0",
   "description": "Self-contained ten-skill personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, global file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer system integrity auditing.",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
+  "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/kosmos",
   "repository": "https://github.com/Angel-SSJ/organon",
   "license": "MIT",
-  "logo": "assets/logo.svg",
   "keywords": [
     "productivity",
     "kosmos",
@@ -27,7 +27,5 @@
     "system-integrity-audit",
     "google-drive",
     "knowledge-management"
-  ],
-  "skills": "./skills/",
-  "mcpServers": "./mcp.json"
+  ]
 }

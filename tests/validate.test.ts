@@ -220,7 +220,7 @@ describe('validateRepository', () => {
         '---\nname: demo-skill\ndescription: Use when testing.\n---\n',
         'utf8',
       );
-      // Portable plugin.json with forbidden "homepage" key and mcp.json missing $schema.
+      // Portable plugin.json with forbidden "displayName" key and mcp.json missing $schema.
       fs.writeFileSync(
         path.join(pluginDir, 'plugin.json'),
         JSON.stringify({
@@ -228,13 +228,17 @@ describe('validateRepository', () => {
           name: 'demo',
           version: '0.1.0',
           description: 'Demo portable manifest',
-          homepage: 'https://example.com',
+          displayName: 'Not Allowed In Agent Plugins 1.0',
         }),
         'utf8',
       );
       fs.writeFileSync(
         path.join(pluginDir, 'mcp.json'),
-        JSON.stringify({ mcpServers: {} }),
+        JSON.stringify({
+          mcpServers: {
+            remote: { type: 'http', url: 'https://example.com/mcp' },
+          },
+        }),
         'utf8',
       );
 
@@ -243,6 +247,7 @@ describe('validateRepository', () => {
         result.errors.some((e) => e.includes('plugin.json') && e.includes('additional properties')),
       );
       assert.ok(result.errors.some((e) => e.includes('mcp.json') && e.includes('$schema')));
+      assert.ok(result.errors.some((e) => e.includes('mcp.json') && e.includes('streamable-http')));
       assert.equal(
         result.errors.some((e) => e.includes('pyproject.toml')),
         false,

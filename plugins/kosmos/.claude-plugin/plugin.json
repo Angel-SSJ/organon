@@ -6,10 +6,14 @@
   "icon": "./assets/logo.svg",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/kosmos",
   "repository": "https://github.com/Angel-SSJ/organon",
+  "documentationUrl": "https://github.com/Angel-SSJ/organon/blob/main/plugins/kosmos/README.md",
+  "supportUrl": "https://github.com/Angel-SSJ/organon/issues",
+  "privacyPolicyUrl": "https://github.com/Angel-SSJ/organon/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "productivity",

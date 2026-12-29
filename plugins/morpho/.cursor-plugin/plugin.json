@@ -3,10 +3,10 @@
   "displayName": "Morpho",
   "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "version": "0.2.0",
-  "publisher": "Angel Ramirez",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "license": "MIT",
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
@@ -28,8 +28,9 @@
     "wcag",
     "apca",
     "accessibility",
-    "usability-heuristics"
+    "usability-heuristics",
+    "prototyping",
+    "motion"
   ],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills/"
 }

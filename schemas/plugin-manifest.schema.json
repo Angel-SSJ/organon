@@ -22,11 +22,17 @@
       "required": ["name", "version", "description"],
       "properties": {
         "name": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "displayName": { "type": "string", "minLength": 1 },
         "version": { "$ref": "#/definitions/semver" },
         "description": { "type": "string", "minLength": 1 },
+        "icon": { "type": "string", "minLength": 1 },
         "author": { "$ref": "#/definitions/authorObj" },
         "homepage": { "type": "string", "format": "uri" },
         "repository": { "type": "string", "format": "uri" },
+        "documentationUrl": { "type": "string", "format": "uri" },
+        "supportUrl": { "type": "string", "format": "uri" },
+        "privacyPolicyUrl": { "type": "string", "format": "uri" },
+        "termsOfServiceUrl": { "type": "string", "format": "uri" },
         "license": { "type": "string" },
         "keywords": { "type": "array", "items": { "type": "string" } },
         "skills": { "type": "string" },
@@ -45,7 +51,6 @@
         "displayName": { "type": "string" },
         "description": { "type": "string", "minLength": 1 },
         "version": { "$ref": "#/definitions/semver" },
-        "publisher": { "type": "string" },
         "author": {
           "oneOf": [{ "type": "string" }, { "$ref": "#/definitions/authorObj" }]
         },
@@ -55,13 +60,27 @@
         "logo": { "type": "string" },
         "keywords": { "type": "array", "items": { "type": "string" } },
         "category": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "variables": { "type": "object" },
         "minClientVersions": { "type": "object" },
-        "skills": { "type": "string" },
-        "hooks": { "type": "string" },
-        "rules": { "type": "string" },
-        "agents": { "type": "string" },
-        "commands": { "type": "string" },
-        "mcpServers": { "type": "string" }
+        "skills": {
+          "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }]
+        },
+        "hooks": {
+          "oneOf": [{ "type": "string" }, { "type": "object" }, { "type": "array" }]
+        },
+        "rules": {
+          "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }]
+        },
+        "agents": {
+          "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }]
+        },
+        "commands": {
+          "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }]
+        },
+        "mcpServers": {
+          "oneOf": [{ "type": "string" }, { "type": "object" }, { "type": "array" }]
+        }
       },
       "additionalProperties": false
     },
@@ -76,11 +95,63 @@
         "homepage": { "type": "string", "format": "uri" },
         "repository": { "type": "string", "format": "uri" },
         "license": { "type": "string" },
-        "keywords": { "type": "array", "items": { "type": "string" } },
+        "keywords": { "type": "array", "items": { "type": "string" }, "maxItems": 25 },
         "skills": { "type": "string" },
-        "hooks": { "oneOf": [{ "type": "object" }, { "type": "string" }] },
+        "hooks": { "oneOf": [{ "type": "object" }, { "type": "string" }, { "type": "array" }] },
         "mcpServers": { "oneOf": [{ "type": "object" }, { "type": "string" }] },
-        "interface": { "type": "object" }
+        "extensions": {
+          "type": "object",
+          "additionalProperties": { "type": "object" }
+        },
+        "interface": {
+          "type": "object",
+          "properties": {
+            "displayName": { "type": "string", "minLength": 1, "maxLength": 30 },
+            "shortDescription": { "type": "string", "minLength": 1, "maxLength": 30 },
+            "longDescription": { "type": "string", "maxLength": 4000 },
+            "developerName": { "type": "string", "minLength": 1, "maxLength": 80 },
+            "category": {
+              "enum": [
+                "Productivity",
+                "Creativity",
+                "Developer Tools",
+                "Business & Operations",
+                "Data & Analytics",
+                "Communication",
+                "Education & Research",
+                "Security",
+                "Finance",
+                "Healthcare",
+                "Travel",
+                "Entertainment",
+                "Other"
+              ]
+            },
+            "capabilities": { "type": "array", "maxItems": 20, "items": { "type": "string" } },
+            "websiteURL": { "type": "string", "format": "uri" },
+            "supportURL": { "type": "string", "format": "uri" },
+            "privacyPolicyURL": { "type": "string", "format": "uri" },
+            "termsOfServiceURL": { "type": "string", "format": "uri" },
+            "defaultPrompt": {
+              "oneOf": [
+                { "type": "string", "maxLength": 128 },
+                {
+                  "type": "array",
+                  "maxItems": 3,
+                  "items": { "type": "string", "maxLength": 128 }
+                }
+              ]
+            },
+            "brandColor": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+            "brandColorDark": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+            "composerIcon": { "type": "string", "pattern": "^\\./" },
+            "composerIconDark": { "type": "string", "pattern": "^\\./" },
+            "logo": { "type": "string", "pattern": "^\\./" },
+            "logoDark": { "type": "string", "pattern": "^\\./" },
+            "screenshots": { "type": "array", "items": { "type": "string" } }
+          },
+          "additionalProperties": true
+        }
       },
       "additionalProperties": true
     },
@@ -161,10 +232,16 @@
       "type": "object",
       "required": ["name", "version", "description"],
       "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+(\\.[A-Za-z0-9_-]+)*(@[A-Za-z0-9_-]+)?$"
+        },
         "name": {
           "type": "string",
           "pattern": "^[A-Za-z0-9_-]+(\\.[A-Za-z0-9_-]+)*(@[A-Za-z0-9_-]+)?$"
         },
+        "displayName": { "type": "string", "minLength": 1 },
+        "icon": { "type": "string", "minLength": 1 },
         "version": { "$ref": "#/definitions/semver" },
         "description": { "type": "string", "minLength": 1 },
         "keywords": { "type": "array", "items": { "type": "string" } },
@@ -173,6 +250,7 @@
         },
         "homepage": { "type": "string", "format": "uri" },
         "license": { "type": "string" },
+        "locales": { "type": "string" },
         "interface": { "type": "object" },
         "skills": {
           "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }]
@@ -183,8 +261,8 @@
         "commands": {
           "oneOf": [{ "type": "string" }, { "type": "array", "items": { "type": "string" } }]
         },
-        "mcpServers": { "oneOf": [{ "type": "object" }, { "type": "string" }] },
-        "hooks": { "oneOf": [{ "type": "object" }, { "type": "string" }] },
+        "mcpServers": { "type": "object" },
+        "hooks": { "type": "array" },
         "sessionStart": {
           "type": "object",
           "properties": {
@@ -209,21 +287,19 @@
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
         },
-        "displayName": { "type": "string", "minLength": 1 },
         "version": { "$ref": "#/definitions/semver" },
         "description": { "type": "string", "minLength": 1 },
         "author": {
           "oneOf": [{ "type": "string", "minLength": 1 }, { "$ref": "#/definitions/authorObj" }]
         },
+        "homepage": { "type": "string", "format": "uri" },
         "repository": { "type": "string", "format": "uri" },
         "license": { "type": "string", "minLength": 1 },
-        "logo": { "type": "string", "minLength": 1 },
         "keywords": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-        "skills": { "type": "string", "minLength": 1 },
-        "mcpServers": { "type": "string", "minLength": 1 },
-        "commands": { "type": "string", "minLength": 1 },
-        "agents": { "type": "string", "minLength": 1 },
-        "rules": { "type": "string", "minLength": 1 }
+        "extensions": {
+          "type": "object",
+          "additionalProperties": { "type": "object" }
+        }
       },
       "additionalProperties": false
     }

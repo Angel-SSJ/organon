@@ -1,16 +1,16 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "morpho",
-  "displayName": "Morpho",
   "version": "0.2.0",
   "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
+  "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
   "repository": "https://github.com/Angel-SSJ/organon",
   "license": "MIT",
-  "logo": "assets/logo.svg",
   "keywords": [
     "design",
     "design-system",
@@ -29,7 +29,5 @@
     "usability-heuristics",
     "prototyping",
     "motion"
-  ],
-  "skills": "./skills/",
-  "mcpServers": "./mcp.json"
+  ]
 }

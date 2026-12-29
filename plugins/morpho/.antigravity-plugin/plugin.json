@@ -6,13 +6,14 @@
   "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Create a complete W3C DTCG 2025.10 design system with WCAG 2.2 AA + APCA validation",
-    "Run a read-only usability, WCAG 2.2 + APCA accessibility, and dark-pattern audit without modifying source files",
-    "Frame Lean UX assumptions, testable hypotheses, user journey, and usability study plan for a new onboarding flow"
+    "Create a W3C DTCG 2025.10 design system",
+    "Run a read-only usability and accessibility audit",
+    "Frame Lean UX hypotheses and a user journey"
   ],
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
   "repository": "https://github.com/Angel-SSJ/organon",
@@ -33,7 +34,7 @@
     "apca",
     "accessibility",
     "usability-heuristics",
-    "components",
-    "prototyping"
+    "prototyping",
+    "motion"
   ]
 }

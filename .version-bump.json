@@ -13,6 +13,11 @@
       "file": ".claude-plugin/marketplace.json",
       "format": "json",
       "path": "metadata.version"
+    },
+    {
+      "file": ".cursor-plugin/marketplace.json",
+      "format": "json",
+      "path": "metadata.version"
     }
   ],
   "syncPluginManifests": false,

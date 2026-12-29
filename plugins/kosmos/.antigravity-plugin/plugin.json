@@ -6,13 +6,14 @@
   "description": "Self-contained ten-skill personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, global file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer system integrity auditing.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Clarify my Notion Inbox items using GTD, PARA, and CODE workflows",
-    "Initialize or reconcile my seven-database Notion Personal Workflow structure",
-    "Run a read-only integrity audit across my Notion databases and Google Drive folders"
+    "Clarify my Notion Inbox with GTD and PARA",
+    "Initialize my seven-database Notion workspace",
+    "Audit integrity across Notion and Google Drive"
   ],
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/kosmos",
   "repository": "https://github.com/Angel-SSJ/organon",

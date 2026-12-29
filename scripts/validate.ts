@@ -366,10 +366,24 @@ export function validateRepository(rootDir: string = process.cwd()): ValidationR
           const mcpJson = readJson(portableMcpPath);
           if (!isObjectRecord(mcpJson) || !isObjectRecord(mcpJson.mcpServers)) {
             errors.push(`${rel(rootDir, portableMcpPath)}: must contain an object "mcpServers"`);
-          } else if (mcpJson.$schema !== PORTABLE_MCP_SCHEMA_URL) {
-            errors.push(
-              `${rel(rootDir, portableMcpPath)}: "$schema" must be "${PORTABLE_MCP_SCHEMA_URL}"`,
-            );
+          } else {
+            if (mcpJson.$schema !== PORTABLE_MCP_SCHEMA_URL) {
+              errors.push(
+                `${rel(rootDir, portableMcpPath)}: "$schema" must be "${PORTABLE_MCP_SCHEMA_URL}"`,
+              );
+            }
+            const validTransports = new Set(['stdio', 'streamable-http', 'sse']);
+            for (const [serverName, serverDef] of Object.entries(mcpJson.mcpServers)) {
+              if (
+                isObjectRecord(serverDef) &&
+                typeof serverDef.type === 'string' &&
+                !validTransports.has(serverDef.type)
+              ) {
+                errors.push(
+                  `${rel(rootDir, portableMcpPath)}: mcpServers.${serverName}.type "${serverDef.type}" must be one of stdio, streamable-http, sse`,
+                );
+              }
+            }
           }
         } catch (err) {
           errors.push(`${rel(rootDir, portableMcpPath)}: invalid JSON (${(err as Error).message})`);

@@ -128,6 +128,24 @@ function discoverPluginTargets(rootDir: string, pluginId: string): VersionTarget
     }
   }
 
+  const kimiMarketplacePath = path.join(rootDir, '.kimi-plugin', 'marketplace.json');
+  if (fs.existsSync(kimiMarketplacePath)) {
+    const marketplace = JSON.parse(fs.readFileSync(kimiMarketplacePath, 'utf8')) as {
+      plugins?: Array<{ id?: string; version?: string }>;
+    };
+    if (Array.isArray(marketplace.plugins)) {
+      marketplace.plugins.forEach((plugin, index) => {
+        if (plugin.id === pluginId && typeof plugin.version === 'string') {
+          targets.push({
+            file: '.kimi-plugin/marketplace.json',
+            format: 'json',
+            path: `plugins.${index}.version`,
+          });
+        }
+      });
+    }
+  }
+
   return targets;
 }
 

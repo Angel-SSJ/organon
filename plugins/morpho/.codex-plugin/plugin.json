@@ -4,7 +4,8 @@
   "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "author": {
     "name": "Angel Ramirez",
-    "email": "angelramirez.c247@gmail.com"
+    "email": "angelramirez.c247@gmail.com",
+    "url": "https://github.com/Angel-SSJ"
   },
   "homepage": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
   "repository": "https://github.com/Angel-SSJ/organon",
@@ -24,26 +25,35 @@
     "wcag",
     "apca",
     "accessibility",
-    "usability-heuristics"
+    "usability-heuristics",
+    "prototyping",
+    "motion"
   ],
   "skills": "./skills/",
-  "hooks": {},
-  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Morpho",
     "shortDescription": "Design systems and UI/UX",
     "longDescription": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, OKLCH harmonies, visual/typography craft, microinteractions, motion engineering, platform-gated HTML prototypes, holistic usability/WCAG 2.2 + APCA/dark-pattern auditing, and UI stress testing.",
     "developerName": "Angel Ramirez",
-    "category": "design",
+    "category": "Creativity",
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
+    "supportURL": "https://github.com/Angel-SSJ/organon/issues",
+    "privacyPolicyURL": "https://github.com/Angel-SSJ/organon/blob/main/PRIVACY.md",
     "defaultPrompt": [
       "Create a complete W3C DTCG 2025.10 design system with WCAG 2.2 AA + APCA validation",
       "Run a read-only usability, WCAG 2.2 + APCA accessibility, and dark-pattern audit without modifying source files",
       "Frame Lean UX assumptions, testable hypotheses, user journey, and usability study plan for a new onboarding flow"
     ],
     "brandColor": "#8E7BBF",
+    "brandColorDark": "#A592D6",
     "composerIcon": "./assets/composer-icon.svg",
-    "logo": "./assets/logo.svg"
+    "logo": "./assets/logo.svg",
+    "screenshots": []
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/using-morpho/SKILL.md"
+    }
   }
 }
