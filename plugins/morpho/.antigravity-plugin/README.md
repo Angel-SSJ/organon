@@ -1,24 +1,19 @@
 # Morpho (`morpho`)
 
-Fifteen-command UI/UX, UX copy, design system, HTML prototype, motion engineering, and boundary stress-testing suite (`v0.1.0`).
+Ten-skill technology-agnostic UI/UX, Lean discovery, microcopy, W3C DTCG 2025.10 design system, visual/typography craft, microinteraction, motion engineering, platform-gated prototyping, holistic auditing, and boundary stress-testing suite (`v0.2.0`).
 
-## Included Commands
+## Included Skills
 
-- `design-system`: Whole-system or selected-layer creation, cascade updates, read-only audits, and component-layer maintenance.
-- `prototype`: Explicit platform-gated (`web` | `android` | `ios`) HTML prototypes and component showcase matrices.
-- `design-engineering`: Stack-neutral UI/UX implementation, existing-app adoption, and standalone accessibility auditing.
-- `ux-design`: Integral UX framing, journeys, information architecture, flows, content/feedback states, usability study plans, interview guides, and evidence-based research synthesis.
-- `ux-copy`: Write or review interface microcopy, CTAs, error messages, empty states, confirmation dialogs, voice/tone alternatives, and localization notes.
-- `animation-vocabulary`: Read-only motion terminology lookup and next-command routing.
-- `using-morpho`: Read-only router recommending the best command or short sequence for a task.
-- `animate`: Implement one purposeful, interruptible, reduced-motion-safe motion interaction.
-- `choreograph`: Coordinate multi-element sequences with dependency graphs and immediate usability.
-- `apple-design`: Direct-manipulation gestures, springs, reduced transparency/motion, and platform-honest accessibility parity.
-- `review-animations`: Read-only motion review with evidence-based verdict and unchanged source.
-- `find-opportunities`: Read-only scan for high-leverage motion opportunities vs. tasks that stay instant.
-- `improve-animations`: Motion audit, actionable plan, authorized repair, baseline preservation, and per-finding retest.
-- `remove-animations`: Subtractive motion removal preserving semantic feedback, cleanup, focus, and shared token consumers.
-- `break-ui`: Worst-case realistic UI boundary stress testing, reproduction, fix, and ordinary-input regression retest.
+- `using-morpho`: Foundation kernel and read-only router recommending the right skill or short sequence.
+- `designing-experiences`: User journeys, information architecture, flows, Lean UX assumptions/hypotheses/experiments/Design Studio, study plans, and evidence-based research synthesis.
+- `writing-ux-copy`: Interface microcopy, CTAs, error/empty/loading states, action-labeled confirmations, Krug brevity, anti-slop `lint-copy`, and localization notes.
+- `building-design-systems`: Full or selected-layer W3C DTCG 2025.10 creation, OKLCH harmonies, cascade updates, DTCG audits, and 5-tab token-bound component showcases.
+- `crafting-interfaces`: Refactoring UI visual hierarchy, typography craft, dark-mode elevation, tables/data visualization, symmetric Web/iOS/Android idioms, existing-app adoption, and stack-neutral UI implementation.
+- `designing-interactions`: Saffer 4-part microinteractions (Trigger/Rules/Feedback/Loops & Modes), control state matrices, refused vs. unknown-outcome honesty, Norman affordances/signifiers/mappings/constraints, and tactile gestures with keyboard/pointer parity.
+- `engineering-motion`: Unified 6-mode motion engineering (`vocabulary`, `opportunities`, `implement` [single/choreograph/spring], `review`, `improve`, `remove`) under `D23` and `M01`–`M08`.
+- `prototyping-flows`: Explicit platform-gated (`web` | `android` | `ios`) interactive HTML flow prototypes backed by a complete declared design system.
+- `auditing-interfaces`: Standalone read-only auditing across Nielsen/Krug/Norman heuristics, WCAG 2.2 + APCA dual-gate accessibility, dark patterns/ethics, visual/typography craft, and cultural UX.
+- `stress-testing-interfaces`: Worst-case synthetic UI boundary stress testing, domain-rule preservation, targeted repairs, and ordinary-input regression retests.
 
 ## Static Package Validation
 

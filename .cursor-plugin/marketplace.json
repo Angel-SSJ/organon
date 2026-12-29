@@ -17,7 +17,7 @@
     {
       "name": "morpho",
       "source": "plugins/morpho",
-      "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+      "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
       "minClientVersions": {}
     },
     {

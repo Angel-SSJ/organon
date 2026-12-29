@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.0 (2026-12-29)
+
+### Changed
+
+- **Restructured from 15 skills to 10 Hephaestus-style domain skills** across four phases (`using-morpho`, `designing-experiences`, `writing-ux-copy`, `building-design-systems`, `crafting-interfaces`, `designing-interactions`, `engineering-motion`, `prototyping-flows`, `auditing-interfaces`, `stress-testing-interfaces`), consolidating seven fragmented motion skills into `engineering-motion` (6 explicit modes) and retiring vendor-named `apple-design` in favor of symmetric Web / iOS (Apple HIG) / Android (Material) idioms.
+- **Centralized shared kernel in `skills/using-morpho/`:** Consolidated all shared references (`> 2` skills), shared JSON schemas/assets, HTML viewer templates, and the single deterministic Python runtime (`scripts/morpho.py` + `morpho_runtime/`), reducing `skills/` from ~398 duplicated files to 64 canonical files with zero runtime duplication.
+- **Updated `scripts/validate-package.py`:** Validates the 10-skill inventory, enforces local-or-kernel (`../using-morpho/{references,assets,templates,scripts}/...`) link hygiene while blocking sibling cross-links, and updates all negative self-test cases.
+
+### Added
+
+- **New domain skills:** `designing-interactions` (Saffer 4-part microinteractions, 11-state control matrices, refused vs. unknown-outcome honesty, Norman affordances/signifiers/mappings/constraints, tactile gesture parity) and `auditing-interfaces` (standalone strictly read-only usability heuristics, WCAG 2.2 + APCA dual-gate accessibility, dark-pattern/ethical auditing, visual/typography craft, and cultural UX).
+- **Integrated craft & discovery references:** `cognitive-interaction-model.md`, `ethical-ux.md`, `typography-craft.md` (kernel); `lean-discovery.md` (`designing-experiences`); `data-visualization.md` (`crafting-interfaces`); `microinteractions.md` (`designing-interactions`); `usability-heuristics.md` (`auditing-interfaces`); `boundary-stress-matrix.md` (`stress-testing-interfaces`).
+- **Additive rules (`ruleRevision: "1.1.0"`):** `I01`–`I06` (interaction/microinteraction state and error-tolerance rules) and `E01`–`E03` (ethical UX Asymmetry, Deception, and honest defaults/disclosure rules) in `skills/using-morpho/assets/rules.json`.
+
 ## 0.1.0 (2026-12-28)
 
 ### Added
