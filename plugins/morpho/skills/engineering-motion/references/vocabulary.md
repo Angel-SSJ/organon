@@ -1,0 +1,21 @@
+# UI Animation Vocabulary Reference
+
+Canonical glossary for naming motion patterns, decomposing composite effects, verifying mechanics, and routing to the matching `engineering-motion` mode. Read alongside [motion-behavior.md](../../using-morpho/references/motion-behavior.md).
+
+## Pattern Glossary
+
+| Term | Description & Typical Properties | Duration / Frequency Guidance | Reduced-Motion (`M04`) & Interruptibility (`M02`) | `engineering-motion` Mode |
+| :--- | :--- | :--- | :--- | :--- |
+| **Origin-Anchored Reveal** (`transform-origin` scale-fade) | Surface expands smoothly from the trigger control's adjacent edge or corner using compositor `transform: scale(0.92..0.96 -> 1)` + `opacity`, setting `transform-origin` dynamically (`@starting-style` + `allow-discrete` from `display: none`). Never animate `width`/`height`/`top`/`left`. | High/medium-frequency triggers: ~`120ms–200ms` open, ~`80ms–150ms` close (`<= 500ms` hard cap `D23`). | Strip scale; keep instant switch (`0.01ms`) or subtle opacity fade (`M04`); reverse smoothly mid-flight (`M02`). | `implement` (single control) |
+| **Container Transform / Shared-Element Continuity** | Single entity morphs across views or hierarchy levels (card -> detail hero) while surrounding context yields cleanly (View Transitions / paired geometry). | Deliberate navigation: `250ms–450ms` decelerating enter (`<= 500ms` cap `D23`). | Replace travel/zoom with short in-place crossfade or instant swap (`0.01ms`), preserving scroll & focus. | `implement` (choreograph) |
+| **Layout Projection / FLIP Reorder** | Same-view siblings smoothly relocate within a shared container (*First–Last–Invert–Play* delta via `transform: translate3d(...)`) while preserving role and structure. | Responsive spatial tracking: `180ms–320ms` (`<= 500ms` cap `D23`). | Snap DOM/grid order (`0.01ms`) + use non-motion badge/highlight/status cues. | `implement` (choreograph) |
+| **Off-Canvas Slide + Scrim Dissolve + Sibling Nudge** | Composite transition coupling an entering drawer/sheet (`transform: translate`), dimming backdrop (`opacity`), and workspace offset (`transform`), coordinated synchronously without blocking child controls. | Asymmetric: `180ms–280ms` ease-out enter, `140ms–220ms` brisk exit (`<= 500ms` cap `D23`). | Suppress spatial `translate`; keep state, `hidden`/`inert`, and focus working instantaneously (`M03`, `M04`). | `implement` (choreograph or spring) |
+| **Spring / Direct-Manipulation Continuity** | Gesture-driven, velocity-preserving motion (drag-to-dismiss, rubber-banding, catchable interruptible detents) paired with explicit keyboard & single-pointer alternatives (`M06`). | Responsive to pointer velocity; non-gesture detents `<= 500ms`. | Reduce bounce/travel (`scale`/`translate` suppressed); snap detents, expose button controls (`M06`), add `prefers-reduced-transparency` fallback for translucent surfaces. | `implement` (spring) + `designing-interactions` |
+| **Micro-Feedback / State Cue** | Fast press compression, focus ring arrival, toggle thumb glide, or subtle validation cue confirming immediate input. | High-frequency input: `<= 150ms` or instant (`M01`). | Replace spatial shake/slide with non-motion color/border/text/icon cues (`D31`, `M04`). | `implement` (single control) |
+
+## Disambiguating Ambiguous Effects
+
+1. **Same view vs. cross-view identity?** Same container with unchanged structure -> **Layout / FLIP Reorder**. Expanding into a structurally richer detail view -> **Shared-Element / Container Transform**.
+2. **One isolated control vs. coupled layers?** Single trigger-to-popover/toggle -> **`implement` (single)**. Drawer + scrim + nudge or parent/child phased reveal -> **`implement` (choreograph)** (enforce `M05`: child controls interactive at `t = 0`, zero stagger blocking).
+3. **Velocity/drag physics + tactile sheet detents?** -> **`implement` (spring)** (requires `M06` keyboard/single-pointer fallback, reduced-transparency solid fallback if translucent, and honest `native` `unverified` reporting `M08`).
+4. **Action intent?** Name/decompose read-only (`vocabulary`), scan opportunities + `0ms` restraint read-only (`opportunities`), implement (`implement`), audit read-only (`review`), baseline + plan + scoped repair (`improve`), or subtract safely preserving `M03` & shared tokens (`remove`).
