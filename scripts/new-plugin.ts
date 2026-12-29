@@ -324,7 +324,7 @@ ${description}
   codexMarket.plugins.push({
     name: id,
     source: { source: 'local', path: `./plugins/${id}` },
-    policy: { installation: 'AVAILABLE', authentication: 'NONE' },
+    policy: { installation: 'AVAILABLE', authentication: 'ON_USE' },
     category,
   });
   writeJson(codexMarketPath, codexMarket);

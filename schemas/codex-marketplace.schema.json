@@ -34,7 +34,7 @@
             "type": "object",
             "properties": {
               "installation": { "enum": ["AVAILABLE", "INSTALLED_BY_DEFAULT"] },
-              "authentication": { "enum": ["ON_INSTALL", "NONE", "ON_USE"] }
+              "authentication": { "enum": ["ON_INSTALL", "ON_USE"] }
             },
             "additionalProperties": true
           },
