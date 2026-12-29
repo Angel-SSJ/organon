@@ -15,53 +15,49 @@
   <style>
   :root {
     --fig-ink: #141413;
-    --fig-ink-secondary: #141413;
-    --fig-ink-subtle: #8e7bbf;
     --fig-mass-primary: #141413;
-    --fig-mass-secondary: #e0e0e0;
+    --fig-mass-secondary: #ececec;
     --fig-cutout: #141413;
-    --fig-accent: #8e7bbf;
+    --fig-accent: #9a86cc;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --fig-ink: #e0e0e0;
-      --fig-ink-secondary: #e0e0e0;
-      --fig-ink-subtle: #8e7bbf;
+      --fig-ink: #3a3a38;
       --fig-mass-primary: #141413;
-      --fig-mass-secondary: #e0e0e0;
+      --fig-mass-secondary: #f0f0f0;
       --fig-cutout: #141413;
-      --fig-accent: #8e7bbf;
+      --fig-accent: #a592d6;
     }
   }
   </style>
   <g stroke-linecap="round" stroke-linejoin="round">
-    <!-- L1/L2: Self-contained dark squircle tile -->
+    <!-- L1/L2: Tight full-bleed squircle tile (12..228, 90% canvas fill) -->
     <g class="layer-tile">
       <path
         fill="var(--fig-mass-primary)"
         stroke="var(--fig-ink)"
-        stroke-width="2.8"
-        d="M84 36 C108 35 132 35 156 36 C189 37 203 51 204 84 C205 108 205 132 204 156 C203 189 189 203 156 204 C132 205 108 205 84 204 C51 203 37 189 36 156 C35 132 35 108 36 84 C37 51 51 37 84 36 Z"
+        stroke-width="4"
+        d="M72 12 C104 11 136 11 168 12 C210 14 226 30 228 72 C229 104 229 136 228 168 C226 210 210 226 168 228 C136 229 104 229 72 228 C30 226 14 210 12 168 C11 136 11 104 12 72 C14 30 30 14 72 12 Z"
       />
     </g>
-    <!-- L6/L3: Three aligned PARA squares (74..114, 126..166; w=40, gap=12) -->
+    <!-- L6/L3: Three aligned PARA squares (52..112, 128..188; w=60, gap=16) -->
     <g class="layer-para">
-      <rect x="74" y="74" width="40" height="40" rx="10" fill="var(--fig-accent)" />
-      <rect x="74" y="126" width="40" height="40" rx="10" fill="var(--fig-mass-secondary)" />
-      <rect x="126" y="126" width="40" height="40" rx="10" fill="var(--fig-mass-secondary)" />
+      <rect x="52" y="52" width="60" height="60" rx="14" fill="var(--fig-accent)" />
+      <rect x="52" y="128" width="60" height="60" rx="14" fill="var(--fig-mass-secondary)" />
+      <rect x="128" y="128" width="60" height="60" rx="14" fill="var(--fig-mass-secondary)" />
     </g>
     <!-- L4: Incoming Inbox wireframe square gently tilting into order -->
     <g class="layer-inbox">
       <rect
-        x="129"
-        y="77"
-        width="34"
-        height="34"
-        rx="8"
-        transform="rotate(16 146 94)"
+        x="133"
+        y="57"
+        width="50"
+        height="50"
+        rx="11"
+        transform="rotate(14 158 82)"
         fill="var(--fig-cutout)"
         stroke="var(--fig-mass-secondary)"
-        stroke-width="5"
+        stroke-width="8.5"
       />
     </g>
   </g>

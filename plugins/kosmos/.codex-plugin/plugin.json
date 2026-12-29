@@ -43,7 +43,7 @@
       "Run a read-only integrity audit across my Notion databases and Google Drive folders"
     ],
     "brandColor": "#8E7BBF",
-    "composerIcon": "./assets/logo.svg",
+    "composerIcon": "./assets/composer-icon.svg",
     "logo": "./assets/logo.svg"
   }
 }
