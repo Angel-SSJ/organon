@@ -36,6 +36,19 @@
       },
       "strict": true,
       "source": "./plugins/morpho"
+    },
+    {
+      "name": "hephaestus",
+      "displayName": "Hephaestus",
+      "description": "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.",
+      "version": "0.1.0",
+      "category": "development",
+      "author": {
+        "name": "Angel Ramirez",
+        "email": "angelramirez.c247@gmail.com"
+      },
+      "strict": true,
+      "source": "./plugins/hephaestus"
     }
   ]
 }

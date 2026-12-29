@@ -27,6 +27,18 @@
         "authentication": "NONE"
       },
       "category": "design"
+    },
+    {
+      "name": "hephaestus",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hephaestus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "development"
     }
   ]
 }

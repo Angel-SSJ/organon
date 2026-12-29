@@ -14,6 +14,13 @@
       "source": "./plugins/morpho",
       "clients": ["cli", "desktop"],
       "platforms": ["macos", "windows", "linux"]
+    },
+    {
+      "id": "hephaestus",
+      "displayName": "Hephaestus",
+      "source": "./plugins/hephaestus",
+      "clients": ["cli", "desktop"],
+      "platforms": ["macos", "windows", "linux"]
     }
   ]
 }

@@ -19,6 +19,12 @@
       "source": "plugins/morpho",
       "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
       "minClientVersions": {}
+    },
+    {
+      "name": "hephaestus",
+      "source": "plugins/hephaestus",
+      "description": "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.",
+      "minClientVersions": {}
     }
   ]
 }
