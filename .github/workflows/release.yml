@@ -60,15 +60,16 @@ jobs:
               python3 "$VALIDATOR"
               python3 "$VALIDATOR" --self-test
             fi
-            node -e '
+            node - "plugins/${PLUGIN_ID}/CHANGELOG.md" "$TAG_VERSION" "$TAG_NAME" <<'NODE'
               const fs = require("node:fs");
-              const changelogPath = process.argv[1];
-              const version = process.argv[2];
-              const tag = process.argv[3];
+              const changelogPath = process.argv[2];
+              const version = process.argv[3];
+              const tag = process.argv[4];
               let body = "Release " + tag;
               if (fs.existsSync(changelogPath)) {
                 const text = fs.readFileSync(changelogPath, "utf8");
-                const re = new RegExp("^## v?" + version.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&") + "\\b.*$", "m");
+                const escaped = version.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+                const re = new RegExp("^## v?" + escaped + "\\b.*$", "m");
                 const match = re.exec(text);
                 if (match) {
                   const rest = text.slice(match.index);
@@ -77,7 +78,7 @@ jobs:
                 }
               }
               fs.writeFileSync("release-body.md", body + "\n", "utf8");
-            ' "plugins/${PLUGIN_ID}/CHANGELOG.md" "$TAG_VERSION" "$TAG_NAME"
+          NODE
             {
               echo "title=${DISPLAY_NAME} v${TAG_VERSION}"
               echo "is_latest=false"
