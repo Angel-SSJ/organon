@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "morpho",
   "displayName": "Morpho",
-  "version": "0.1.0",
-  "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+  "version": "0.2.0",
+  "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Create a complete W3C DTCG 2025.10 design system with WCAG 2.2 AA + APCA validation",
-    "Run a read-only accessibility audit on the current interface without modifying source files",
-    "Map the user journey, information architecture, and usability study plan for a new onboarding flow"
+    "Run a read-only usability, WCAG 2.2 + APCA accessibility, and dark-pattern audit without modifying source files",
+    "Frame Lean UX assumptions, testable hypotheses, user journey, and usability study plan for a new onboarding flow"
   ],
   "author": {
     "name": "Angel Ramirez",
@@ -22,13 +22,17 @@
     "design-system",
     "morpho",
     "ux-design",
+    "lean-ux",
     "ux-copy",
+    "microinteractions",
+    "typography",
     "design-tokens",
     "dtcg",
     "oklch",
     "wcag",
     "apca",
     "accessibility",
+    "usability-heuristics",
     "components",
     "prototyping"
   ]

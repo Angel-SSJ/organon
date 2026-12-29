@@ -15,28 +15,25 @@ from typing import Any
 
 EXPECTED_NAME = "morpho"
 EXPECTED_DISPLAY_NAME = "Morpho"
-EXPECTED_VERSION = "0.1.0"
+EXPECTED_VERSION = "0.2.0"
 EXPECTED_SHORT_DESCRIPTION = "Design systems and UI/UX"
 EXPECTED_CATEGORY = "design"
+KERNEL_SKILL = "using-morpho"
+KERNEL_SHARED_SUBDIRS = {"references", "assets", "templates", "scripts"}
 PORTABLE_PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
 PORTABLE_MCP_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json"
 
 EXPECTED_SKILLS = sorted([
-    "animate",
-    "animation-vocabulary",
-    "apple-design",
-    "break-ui",
-    "choreograph",
-    "design-engineering",
-    "design-system",
-    "find-opportunities",
-    "improve-animations",
-    "prototype",
-    "remove-animations",
-    "review-animations",
+    "auditing-interfaces",
+    "building-design-systems",
+    "crafting-interfaces",
+    "designing-experiences",
+    "designing-interactions",
+    "engineering-motion",
+    "prototyping-flows",
+    "stress-testing-interfaces",
     "using-morpho",
-    "ux-copy",
-    "ux-design",
+    "writing-ux-copy",
 ])
 
 PROVIDER_MANIFESTS = [
@@ -129,6 +126,16 @@ def _scan_text_file(root: Path, path: Path, errors: list[str]) -> None:
         errors.append(f"Machine path leaked in {rel}")
     if SECRET_RE.search(content):
         errors.append(f"Potential secret detected in {rel}")
+
+
+def _is_allowed_link_target(target: Path, sroot: Path, kernel_root: Path) -> bool:
+    if target.is_relative_to(sroot):
+        return True
+    if target.is_relative_to(kernel_root):
+        rel = target.relative_to(kernel_root)
+        if len(rel.parts) >= 2 and rel.parts[0] in KERNEL_SHARED_SUBDIRS:
+            return True
+    return False
 
 
 def validate_package(root: Path) -> dict[str, Any]:
@@ -248,8 +255,10 @@ def validate_package(root: Path) -> dict[str, Any]:
     if found_skills != EXPECTED_SKILLS:
         errors.append(f"Skill set mismatch: found {found_skills}, expected {EXPECTED_SKILLS}")
 
+    kernel_root = (skills_dir / KERNEL_SKILL).resolve()
+
     for skill_name in found_skills:
-        sroot = skills_dir / skill_name
+        sroot = (skills_dir / skill_name).resolve()
         skill_md = sroot / "SKILL.md"
         if not skill_md.is_file():
             errors.append(f"{skill_name}: missing SKILL.md")
@@ -273,7 +282,7 @@ def validate_package(root: Path) -> dict[str, Any]:
                 if re.match(r"^[a-zA-Z]+:", link) or link.startswith("#"):
                     continue
                 target = (md_file.parent / link.split("#")[0]).resolve()
-                if not target.is_relative_to(sroot.resolve()):
+                if not _is_allowed_link_target(target, sroot, kernel_root):
                     errors.append(f"{skill_name}: non-local link '{link}' in {md_file.relative_to(sroot).as_posix()}")
                 elif not target.exists():
                     errors.append(f"{skill_name}: missing local link '{link}' in {md_file.relative_to(sroot).as_posix()}")
@@ -340,16 +349,16 @@ def run_self_tests(root: Path) -> dict[str, Any]:
         "skill set mismatch",
     )
     test_case(
-        "non_local_link",
-        lambda r: (r / "skills/design-system/SKILL.md").write_text(
-            (r / "skills/design-system/SKILL.md").read_text(encoding="utf-8") + "\n[bad](../ux-design/SKILL.md)\n",
+        "non_local_sibling_link",
+        lambda r: (r / "skills/building-design-systems/SKILL.md").write_text(
+            (r / "skills/building-design-systems/SKILL.md").read_text(encoding="utf-8") + "\n[bad](../designing-experiences/SKILL.md)\n",
             encoding="utf-8",
         ),
         "non-local link",
     )
     test_case(
         "stale_resource_hash",
-        lambda r: (r / "skills/animate/references/motion-behavior.md").write_text("# drifted\n", encoding="utf-8"),
+        lambda r: (r / "skills/using-morpho/references/motion-behavior.md").write_text("# drifted\n", encoding="utf-8"),
         "hash mismatch",
     )
     test_case(

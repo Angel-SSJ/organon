@@ -1,8 +1,8 @@
 {
   "name": "morpho",
   "displayName": "Morpho",
-  "version": "0.1.0",
-  "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+  "version": "0.2.0",
+  "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "icon": "./assets/logo.svg",
   "author": {
     "name": "Angel Ramirez",
@@ -16,13 +16,17 @@
     "design-system",
     "morpho",
     "ux-design",
+    "lean-ux",
     "ux-copy",
+    "microinteractions",
+    "typography",
     "design-tokens",
     "dtcg",
     "oklch",
     "wcag",
     "apca",
-    "accessibility"
+    "accessibility",
+    "usability-heuristics"
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"

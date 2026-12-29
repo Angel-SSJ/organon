@@ -1,7 +1,7 @@
 {
   "name": "morpho",
-  "version": "0.1.0",
-  "description": "Technology-agnostic UI/UX, UX copy, design system, HTML prototype, motion engineering, and interface stress-testing suite across fifteen specialized commands.",
+  "version": "0.2.0",
+  "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
   "author": {
     "name": "Angel Ramirez",
     "email": "angelramirez.c247@gmail.com"
@@ -14,13 +14,17 @@
     "design-system",
     "morpho",
     "ux-design",
+    "lean-ux",
     "ux-copy",
+    "microinteractions",
+    "typography",
     "design-tokens",
     "dtcg",
     "oklch",
     "wcag",
     "apca",
-    "accessibility"
+    "accessibility",
+    "usability-heuristics"
   ],
   "skills": "./skills/",
   "hooks": {},
@@ -28,15 +32,15 @@
   "interface": {
     "displayName": "Morpho",
     "shortDescription": "Design systems and UI/UX",
-    "longDescription": "Technology-agnostic UI/UX, UX copy, W3C DTCG 2025.10 design systems, OKLCH harmonies, WCAG 2.2 + APCA dual-gate auditing, platform-gated HTML prototypes, motion engineering, and interface stress-testing across fifteen specialized commands.",
+    "longDescription": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, OKLCH harmonies, visual/typography craft, microinteractions, motion engineering, platform-gated HTML prototypes, holistic usability/WCAG 2.2 + APCA/dark-pattern auditing, and UI stress testing.",
     "developerName": "Angel Ramirez",
     "category": "design",
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
     "defaultPrompt": [
       "Create a complete W3C DTCG 2025.10 design system with WCAG 2.2 AA + APCA validation",
-      "Run a read-only accessibility audit on the current interface without modifying source files",
-      "Map the user journey, information architecture, and usability study plan for a new onboarding flow"
+      "Run a read-only usability, WCAG 2.2 + APCA accessibility, and dark-pattern audit without modifying source files",
+      "Frame Lean UX assumptions, testable hypotheses, user journey, and usability study plan for a new onboarding flow"
     ],
     "brandColor": "#8E7BBF",
     "composerIcon": "./assets/logo.svg",

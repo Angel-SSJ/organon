@@ -1,6 +1,6 @@
 # Third-Party Notices and Attribution
 
-Morpho (`v0.1.0`) is licensed under the MIT License (see `LICENSE`). This notice records external specifications, reference datasets, and conceptual sources adapted in this plugin.
+Morpho (`v0.2.0`) is licensed under the MIT License (see `LICENSE`). This notice records external specifications, reference datasets, and conceptual sources adapted in this plugin.
 
 ## Specifications and Reference Data
 
