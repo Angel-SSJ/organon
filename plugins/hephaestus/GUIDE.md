@@ -6,7 +6,7 @@ Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, arc
 
 - **ID:** `hephaestus`
 - **Category:** `development`
-- **Version:** `0.1.0`
+- **Version:** `0.1.1`
 - **License:** `MIT`
 - **Providers:** Agent Plugins 1.0 (`plugin.json`, `mcp.json`), Antigravity, Claude (Code & Cowork), Codex, Cursor, Kimi Code, OpenCode
 

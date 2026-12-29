@@ -1,6 +1,6 @@
 # Hephaestus
 
-Stack-agnostic sixteen-skill SDLC suite (`v0.1.0`): discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.
+Stack-agnostic sixteen-skill SDLC suite (`v0.1.1`): discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.
 
 ## Prerequisites
 

@@ -20,7 +20,7 @@ from collections import Counter
 from pathlib import Path
 
 NAME = "hephaestus"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 DESCRIPTION = (
     "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, "
     "worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, "

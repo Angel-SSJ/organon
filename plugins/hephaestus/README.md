@@ -2,7 +2,7 @@
 
 # Hephaestus
 
-**Hephaestus** (`hephaestus`, v0.1.0) is a stack-agnostic sixteen-skill software development lifecycle (SDLC) plugin suite. It provides structured Patch, Feature, and Spike tracks spanning requirements discovery, living codebase context, architecture and ADR authoring, git worktree isolation, parallel-ready planning, traceable test matrices, disciplined implementation, TDD, systematic debugging, independent code review, evidence-based verification, pull request delivery, codebase auditing, and skill authoring.
+**Hephaestus** (`hephaestus`, v0.1.1) is a stack-agnostic sixteen-skill software development lifecycle (SDLC) plugin suite. It provides structured Patch, Feature, and Spike tracks spanning requirements discovery, living codebase context, architecture and ADR authoring, git worktree isolation, parallel-ready planning, traceable test matrices, disciplined implementation, TDD, systematic debugging, independent code review, evidence-based verification, pull request delivery, codebase auditing, and skill authoring.
 
 ## Table of Contents
 
