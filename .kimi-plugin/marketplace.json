@@ -1,4 +1,12 @@
 {
   "version": "2",
-  "plugins": []
+  "plugins": [
+    {
+      "id": "kosmos",
+      "displayName": "Kosmos",
+      "source": "./plugins/kosmos",
+      "clients": ["cli", "desktop"],
+      "platforms": ["macos", "windows", "linux"]
+    }
+  ]
 }

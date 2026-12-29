@@ -3,5 +3,18 @@
   "interface": {
     "displayName": "Organon"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "kosmos",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kosmos"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "productivity"
+    }
+  ]
 }
