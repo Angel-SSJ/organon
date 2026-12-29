@@ -16,33 +16,29 @@
   <style>
   :root {
     --fig-ink: #141413;
-    --fig-ink-secondary: #141413;
-    --fig-ink-subtle: #8e7bbf;
     --fig-mass-primary: #141413;
-    --fig-mass-secondary: #e0e0e0;
+    --fig-mass-secondary: #ececec;
     --fig-cutout: #141413;
-    --fig-accent: #8e7bbf;
+    --fig-accent: #9a86cc;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --fig-ink: #e0e0e0;
-      --fig-ink-secondary: #e0e0e0;
-      --fig-ink-subtle: #8e7bbf;
+      --fig-ink: #3a3a38;
       --fig-mass-primary: #141413;
-      --fig-mass-secondary: #e0e0e0;
+      --fig-mass-secondary: #f0f0f0;
       --fig-cutout: #141413;
-      --fig-accent: #8e7bbf;
+      --fig-accent: #a592d6;
     }
   }
   </style>
   <g stroke-linecap="round" stroke-linejoin="round">
-    <!-- L1/L2: Self-contained dark squircle tile -->
+    <!-- L1/L2: Tight full-bleed squircle tile (12..228, 90% canvas fill) -->
     <g class="layer-tile">
       <path
         fill="var(--fig-mass-primary)"
         stroke="var(--fig-ink)"
-        stroke-width="2.8"
-        d="M84 36 C108 35 132 35 156 36 C189 37 203 51 204 84 C205 108 205 132 204 156 C203 189 189 203 156 204 C132 205 108 205 84 204 C51 203 37 189 36 156 C35 132 35 108 36 84 C37 51 51 37 84 36 Z"
+        stroke-width="4"
+        d="M72 12 C104 11 136 11 168 12 C210 14 226 30 228 72 C229 104 229 136 228 168 C226 210 210 226 168 228 C136 229 104 229 72 228 C30 226 14 210 12 168 C11 136 11 104 12 72 C14 30 30 14 72 12 Z"
       />
     </g>
     <!-- L4: Stage 1 (top-left) — raw idea / wireframe draft arc -->
@@ -50,34 +46,34 @@
       <path
         fill="var(--fig-cutout)"
         stroke="var(--fig-mass-secondary)"
-        stroke-width="5"
-        d="M74 114 C72 114 70 112 70 109 C71 88 88 71 109 70 C112 70 114 72 114 74 L114 88 C114 91 112 92 109 93 C100 94 94 100 93 109 C92 112 91 114 88 114 Z"
+        stroke-width="8"
+        d="M55 111 C52 111 49 108 49 104 C51 75 75 51 104 49 C108 49 111 52 111 55 L111 75 C111 79 108 81 104 82 C92 84 84 92 82 104 C81 108 79 111 75 111 Z"
       />
     </g>
     <!-- L3: Stage 2 (top-right) — planned mold (solid light quadrant) -->
     <g class="layer-stage-mold">
       <path
         fill="var(--fig-mass-secondary)"
-        d="M126 74 C126 72 128 70 131 70 C152 71 169 88 170 109 C170 112 168 114 166 114 L152 114 C149 114 148 112 147 109 C146 100 140 94 131 93 C128 92 126 91 126 88 Z"
+        d="M129 55 C129 52 132 49 136 49 C165 51 189 75 191 104 C191 108 188 111 185 111 L165 111 C161 111 159 108 158 104 C156 92 148 84 136 82 C132 81 129 79 129 75 Z"
       />
     </g>
     <!-- L3b: Stage 3 (bottom-right) — forged structure (solid light quadrant) -->
     <g class="layer-stage-forge">
       <path
         fill="var(--fig-mass-secondary)"
-        d="M166 126 C168 126 170 128 170 131 C169 152 152 169 131 170 C128 170 126 168 126 166 L126 152 C126 149 128 148 131 147 C140 146 146 140 147 131 C148 128 149 126 152 126 Z"
+        d="M185 129 C188 129 191 132 191 136 C189 165 165 189 136 191 C132 191 129 188 129 185 L129 165 C129 161 132 159 136 158 C148 156 156 148 158 136 C159 132 161 129 165 129 Z"
       />
     </g>
     <!-- L6: Stage 4 (bottom-left) — tempered review result (muted violet focal segment) -->
     <g class="layer-stage-temper">
       <path
         fill="var(--fig-accent)"
-        d="M114 166 C114 168 112 170 109 170 C88 169 71 152 70 131 C70 128 72 126 74 126 L88 126 C91 126 92 128 93 131 C94 140 100 146 109 147 C112 148 114 149 114 152 Z"
+        d="M111 185 C111 188 108 191 104 191 C75 189 51 165 49 136 C49 132 52 129 55 129 L75 129 C79 129 81 132 82 136 C84 148 92 156 104 158 C108 159 111 161 111 165 Z"
       />
     </g>
-    <!-- L5: Quiet center crucible point -->
+    <!-- L5: Clear center crucible point -->
     <g class="layer-core">
-      <circle cx="120" cy="120" r="8" fill="var(--fig-mass-secondary)" />
+      <circle cx="120" cy="120" r="13" fill="var(--fig-mass-secondary)" />
     </g>
   </g>
 </svg>
