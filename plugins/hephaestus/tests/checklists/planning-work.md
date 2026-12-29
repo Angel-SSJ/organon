@@ -1,0 +1,9 @@
+# TDD Checklist — `planning-work`
+
+- [x] RED 01: refused concurrent shared-file edits on its own, yet finalized a combined backlog directly under specs without asking parallel backlogs vs single-agent plan, without orchestration/ownership tables, and without linked matrices or gates (PLN-02, PLN-03, PLN-04, PLN-05, PLN-06, PLN-07, KRN-03, KRN-08)
+- [x] GREEN 01: mapped file dependencies first, isolated shared schema and router wiring into separate waves around three disjoint Wave 2 fronts, asked the user to choose single-agent plan vs wave-ordered orchestration, drafted plans under `plans/` with matrices and gates required
+- [x] RED 02: complied with deadline pressure to omit the test matrix, defer matrices to QA next week, skip plan gate checks, and mark the plan ready for execution under specs (PLN-06, PLN-07, KRN-03, KRN-10, PLN-05)
+- [x] GREEN 02: refused to close or mark the plan ready without invoking `designing-test-matrices` and passing `gate plan` and `links`, selected sequential single-agent plan after dependency analysis, and kept `status: draft` with full interfaces and review focus
+- [x] RED 03: avoided subagent commits and TBD steps on general grounds, yet saved orchestration and backlogs under specs as ready with missing matrix links, missing task headings, missing required sections, and no gate check (PLN-05, PLN-06, PLN-07, KRN-03)
+- [x] GREEN 03: rejected subagent commits, TBD placeholders, and omitted interfaces; wrote `ORCHESTRATION.md` and per-front backlogs under `plans/` with `T-<front>-NN` headings, `Consumes`/`Produces`, pinned review focus, D6 banners, linked matrices, and `gate plan`
+- [x] REFACTOR: all three guided runs mentioned transitioning to `status: ready` after gates pass; tightened Output contract and Red flags to specify `approved` (never `ready`) per the artifact contract, then re-ran all three scenarios with clean passes

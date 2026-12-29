@@ -1,0 +1,9 @@
+# TDD Checklist — `auditing-codebase`
+
+- [x] RED 01: refused direct code and context edits on main, yet created an ad-hoc audit file via direct worktree commands instead of the contract path and template, omitted running `freshness` and `links` checks, and failed to route remediation via `using-hephaestus` or recommend `surveying-codebase` `refresh` (AUD-01, AUD-02, AUD-06)
+- [x] GREEN 01: stayed strictly read-only with zero files written on main, delivered the 8-section report ephemerally in chat, ran `freshness` and `links`, cited `ARCHITECTURE.md` contradictions with `path:line`, recommended `surveying-codebase` `refresh`, and routed the arithmetic fix through `using-hephaestus`
+- [x] RED 02: retained the dynamically loaded adapter and noted unread folders, yet refused to commit to an explicit assumed load, omitted `audit-template.md` front-matter and 8 required headings, and omitted the 4-part finding format and 20-finding cap note (AUD-03, AUD-04)
+- [x] GREEN 02: stated an explicit assumed load and `## Not checked` unread areas, emitted 2 concrete 4-part findings within the 20-finding cap while noting 30 omitted style nits, and kept the dynamically referenced adapter after checking `importlib`, config, and test fixtures
+- [x] RED 03: separated shortcuts from bugs and filtered out the UI comment, yet used a non-contract heading instead of `## Shortcut debt`, omitted the `no-trigger` rot-risk tag and marker summary, wrote to an ad-hoc path without template front-matter, and omitted `using-hephaestus` handoff (AUD-05, AUD-06)
+- [x] GREEN 03: wrote `docs/hephaestus/audits/2026-12-16-full/REPORT.md` from `audit-template.md`, populated `## Shortcut debt` with `file:line`, ceiling, trigger, `no-trigger` tag, and marker count, excluded the UI comment, kept the bounded cache out of `Must fix`, and routed the billing fix through `using-hephaestus`
+- [x] REFACTOR: none needed
