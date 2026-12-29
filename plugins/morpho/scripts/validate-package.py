@@ -15,7 +15,7 @@ from typing import Any
 
 EXPECTED_NAME = "morpho"
 EXPECTED_DISPLAY_NAME = "Morpho"
-EXPECTED_VERSION = "0.2.0"
+EXPECTED_VERSION = "0.2.1"
 EXPECTED_SHORT_DESCRIPTION = "Design systems and UI/UX"
 EXPECTED_CATEGORY = "design"
 EXPECTED_CODEX_CATEGORY = "Creativity"

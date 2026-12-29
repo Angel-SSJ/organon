@@ -2,7 +2,7 @@
 
 # Morpho
 
-**Morpho** (`morpho`, v0.2.0) is a technology-agnostic ten-skill plugin suite for Lean UX discovery, UX research and synthesis, microcopy, W3C DTCG 2025.10 design systems, perceptual OKLCH color harmonies, visual and typographic craft, microinteractions and cognitive interaction design, unified motion engineering, platform-gated HTML prototyping, holistic usability/WCAG 2.2 + APCA/dark-pattern auditing, and realistic interface boundary stress testing.
+**Morpho** (`morpho`, v0.2.1) is a technology-agnostic ten-skill plugin suite for Lean UX discovery, UX research and synthesis, microcopy, W3C DTCG 2025.10 design systems, perceptual OKLCH color harmonies, visual and typographic craft, microinteractions and cognitive interaction design, unified motion engineering, platform-gated HTML prototyping, holistic usability/WCAG 2.2 + APCA/dark-pattern auditing, and realistic interface boundary stress testing.
 
 ## Table of Contents
 

@@ -1,6 +1,6 @@
 # Morpho (`morpho`)
 
-Ten-skill technology-agnostic UI/UX, Lean discovery, microcopy, W3C DTCG 2025.10 design system, visual/typography craft, microinteraction, motion engineering, platform-gated prototyping, holistic auditing, and boundary stress-testing suite (`v0.2.0`).
+Ten-skill technology-agnostic UI/UX, Lean discovery, microcopy, W3C DTCG 2025.10 design system, visual/typography craft, microinteraction, motion engineering, platform-gated prototyping, holistic auditing, and boundary stress-testing suite (`v0.2.1`).
 
 ## Included Skills
 

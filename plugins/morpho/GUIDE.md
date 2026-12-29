@@ -1,12 +1,12 @@
 # Morpho Plugin (`morpho`)
 
-Technology-agnostic ten-skill plugin suite (`v0.2.0`) for Lean UX discovery, UX research synthesis, microcopy, W3C DTCG 2025.10 design systems, OKLCH palette/harmony math, Refactoring UI & typography craft, microinteractions & cognitive interaction design, unified motion engineering, platform-gated HTML prototyping, holistic read-only auditing (usability heuristics, WCAG 2.2 + APCA `0.0.98G-4g`, dark patterns, cultural UX), and realistic UI boundary stress testing.
+Technology-agnostic ten-skill plugin suite (`v0.2.1`) for Lean UX discovery, UX research synthesis, microcopy, W3C DTCG 2025.10 design systems, OKLCH palette/harmony math, Refactoring UI & typography craft, microinteractions & cognitive interaction design, unified motion engineering, platform-gated HTML prototyping, holistic read-only auditing (usability heuristics, WCAG 2.2 + APCA `0.0.98G-4g`, dark patterns, cultural UX), and realistic UI boundary stress testing.
 
 ## Metadata
 
 - **Name:** `morpho`
 - **Display Name:** `Morpho`
-- **Version:** `0.2.0`
+- **Version:** `0.2.1`
 - **Category:** `design`
 - **License:** `MIT`
 - **Providers:** Agent Plugins 1.0 (`plugin.json`, `mcp.json`), Antigravity, Claude, Codex, Cursor, Kimi Code

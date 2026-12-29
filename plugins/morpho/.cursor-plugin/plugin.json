@@ -2,7 +2,7 @@
   "name": "morpho",
   "displayName": "Morpho",
   "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "Angel Ramirez",
     "email": "angelramirez.c247@gmail.com",
