@@ -1,0 +1,11 @@
+{
+  "name": "organon",
+  "owner": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "metadata": {
+    "description": "Organon multi-provider AI plugin marketplace for Cursor."
+  },
+  "plugins": []
+}

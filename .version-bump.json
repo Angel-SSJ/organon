@@ -1,0 +1,34 @@
+{
+  "sourceOfTruth": {
+    "file": "package.json",
+    "path": "version"
+  },
+  "targets": [
+    {
+      "file": "package.json",
+      "format": "json",
+      "path": "version"
+    },
+    {
+      "file": ".claude-plugin/marketplace.json",
+      "format": "json",
+      "path": "metadata.version"
+    }
+  ],
+  "syncPluginManifests": false,
+  "pluginVersionSync": true,
+  "audit": {
+    "exclude": [
+      ".git",
+      "node_modules",
+      "dist",
+      "coverage",
+      "temp",
+      "pnpm-lock.yaml",
+      "RELEASE-NOTES.md",
+      "CHANGELOG.md",
+      ".version-bump.json",
+      "tests"
+    ]
+  }
+}

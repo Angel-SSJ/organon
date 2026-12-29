@@ -1,0 +1,23 @@
+exclude = [
+  "node_modules/**",
+  "dist/**",
+  "coverage/**",
+  "tmp/**",
+  "temp/**",
+  ".scratch/**",
+  "plugins/**/tests/**",
+  "plugins/**/fixtures/**",
+]
+
+[formatting]
+indent_string = "  "
+column_width = 100
+crlf = false
+reorder_keys = false
+align_entries = false
+trailing_newline = true
+
+[[rule]]
+include = ["plugins/**/*.toml", "entities/**/*.toml"]
+exclude = ["plugins/**/tests/**", "plugins/**/fixtures/**"]
+schema = { path = "./schemas/entity-entry.schema.json" }

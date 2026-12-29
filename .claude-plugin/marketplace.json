@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "organon",
+  "description": "Organon cognitive and technical AI plugin suite curated by Angel Ramirez.",
+  "owner": {
+    "name": "Angel Ramirez",
+    "email": "angelramirez.c247@gmail.com"
+  },
+  "metadata": {
+    "description": "Organon multi-provider AI plugin marketplace for Claude Code and Cowork.",
+    "version": "0.1.0"
+  },
+  "plugins": []
+}

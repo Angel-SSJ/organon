@@ -1,0 +1,21 @@
+# Plugin Catalog
+
+Discover and install Organon plugins across all 6 native AI providers and Agent Plugins 1.0 runtimes.
+
+## Marketplace Install Commands
+
+| Provider                   | How to Add / Install Plugins from Organon                                                                                                                                                       |
+| :------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Claude (Code & Cowork)** | `claude plugin marketplace add Angel-SSJ/organon`                                                                                                                                               |
+| **GPT / OpenAI Codex**     | `codex plugin marketplace add Angel-SSJ/organon`                                                                                                                                                |
+| **Cursor**                 | Add `https://github.com/Angel-SSJ/organon` in Cursor Settings -> Plugins                                                                                                                        |
+| **Google Antigravity**     | `agy plugin install https://github.com/Angel-SSJ/organon/tree/main/plugins/<id>` (or workspace discovery via `.agents/plugins.json`; see [docs/README.antigravity.md](./README.antigravity.md)) |
+| **Kimi Code**              | `/plugins marketplace https://raw.githubusercontent.com/Angel-SSJ/organon/main/.kimi-plugin/marketplace.json`                                                                                   |
+| **OpenCode**               | Add `"organon@git+https://github.com/Angel-SSJ/organon.git"` to `opencode.json` (`plugins` in V2, `plugin` in V1)                                                                               |
+| **Agent Plugins 1.0**      | Point any Agent Plugins 1.0 runtime at `plugins/<id>/` (`plugin.json` + `mcp.json`)                                                                                                             |
+
+## Available Plugins
+
+| ID           | Display Name | Category | Providers | Description |
+| :----------- | :----------- | :------- | :-------- | :---------- |
+| _(none yet)_ |              |          |           |             |

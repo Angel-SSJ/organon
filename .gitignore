@@ -1,0 +1,44 @@
+# Dependencies and package manager caches
+node_modules/
+.pnpm-store/
+coverage/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+
+# Environment and local overrides
+.env
+.env.*
+!.env.example
+*.local.*
+
+# Non-committed drafts, scratch workspaces, and local plugin outputs
+docs/drafts/
+docs/ui-design/
+docs/registry/
+docs/morpho/
+docs/hephaestus/
+.scratch/
+tmp/
+temp/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS metadata
+Thumbs.db
+desktop.ini
+.DS_Store
+ehthumbs.db
+
+# IDE / editor local state
+.idea/
+.vscode/
+*.swp
+*.swo
