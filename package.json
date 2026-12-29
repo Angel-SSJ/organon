@@ -10,6 +10,9 @@
   "private": true,
   "type": "module",
   "main": "./.opencode/plugins/marketplace.js",
+  "exports": {
+    ".": "./.opencode/plugins/marketplace.js"
+  },
   "packageManager": "pnpm@10.30.3",
   "engines": {
     "node": ">=24.0.0",
@@ -20,7 +23,7 @@
     "url": "https://github.com/Angel-SSJ/organon.git"
   },
   "scripts": {
-    "prepare": "lefthook install",
+    "prepare": "node scripts/prepare.mjs",
     "format": "biome format --write . && taplo fmt",
     "format:check": "biome format . && taplo fmt --check",
     "lint:biome": "biome check .",
@@ -34,6 +37,7 @@
     "version:audit": "node scripts/bump-version.ts --audit",
     "version:bump": "node scripts/bump-version.ts",
     "plugin:new": "node scripts/new-plugin.ts",
+    "package:codex": "node scripts/package-codex-zip.ts",
     "check": "pnpm run lint && pnpm run validate:data && pnpm run typecheck && pnpm run test && pnpm run version:check",
     "check:plugins": "node scripts/check-plugins.ts",
     "check:all": "pnpm run check && pnpm run check:plugins"
