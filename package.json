@@ -1,6 +1,6 @@
 {
   "name": "organon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Organon cognitive and technical AI plugin suite supporting GPT/Codex, Claude (Code & Cowork), Google Antigravity, Cursor, Kimi Code, OpenCode, and Agent Plugins 1.0.",
   "author": {
     "name": "Angel Ramirez",

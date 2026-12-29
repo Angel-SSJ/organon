@@ -4,7 +4,7 @@
     {
       "id": "kosmos",
       "displayName": "Kosmos",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "https://github.com/Angel-SSJ/organon/tree/main/plugins/kosmos",
       "description": "Self-contained ten-skill personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, global file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer system integrity auditing.",
       "shortDescription": "Personal productivity suite",
@@ -28,7 +28,7 @@
     {
       "id": "morpho",
       "displayName": "Morpho",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "source": "https://github.com/Angel-SSJ/organon/tree/main/plugins/morpho",
       "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
       "shortDescription": "Design systems and UI/UX",
@@ -53,7 +53,7 @@
     {
       "id": "hephaestus",
       "displayName": "Hephaestus",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "https://github.com/Angel-SSJ/organon/tree/main/plugins/hephaestus",
       "description": "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.",
       "shortDescription": "Sixteen-skill SDLC suite",

@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Organon multi-provider AI plugin marketplace for Cursor.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {

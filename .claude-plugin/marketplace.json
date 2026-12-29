@@ -8,14 +8,14 @@
   },
   "metadata": {
     "description": "Organon multi-provider AI plugin marketplace for Claude Code and Cowork.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "kosmos",
       "displayName": "Kosmos",
       "description": "Self-contained ten-skill personal productivity and knowledge management suite integrating GTD, PARA, CODE, Inbox/Intake processing, MoSCoW prioritization, task writing, global file/folder naming, Notion workflow, two-phase Notion initialization, and read-only cross-layer system integrity auditing.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "author": {
         "name": "Angel Ramirez",
@@ -28,7 +28,7 @@
       "name": "morpho",
       "displayName": "Morpho",
       "description": "Technology-agnostic ten-skill UI/UX suite covering Lean UX discovery, microcopy, W3C DTCG 2025.10 design systems, visual/typography craft, microinteractions, motion engineering, platform-gated prototyping, holistic usability/accessibility/ethics auditing, and UI stress testing.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "design",
       "author": {
         "name": "Angel Ramirez",
@@ -41,7 +41,7 @@
       "name": "hephaestus",
       "displayName": "Hephaestus",
       "description": "Stack-agnostic sixteen-skill SDLC suite: discovery, living codebase context, architecture design, worktree safety, parallel-ready planning, rigorous test matrices, disciplined execution, TDD, systematic debugging, code review, evidence-based verification, safe pull requests, audits, and skill authoring.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "development",
       "author": {
         "name": "Angel Ramirez",

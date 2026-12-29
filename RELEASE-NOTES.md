@@ -1,5 +1,15 @@
 # Release Notes
 
+## v0.1.1 (2026-12-29)
+
+### Highlights
+
+- **Multi-Provider Directory Readiness (`organon` v0.1.1):** Aligned all six native provider manifests, Agent Plugins 1.0 (`plugin.json` + `mcp.json`), JSON schemas, validator, scaffolder, and root privacy policy (`PRIVACY.md`) for official directory publishing across Claude, OpenAI Codex/ChatGPT, Google Antigravity, Cursor, Kimi Code, and OpenCode.
+- **Optical & Raster-Safe Icons:** Replaced `<style>` CSS variables in `assets/logo.svg` with inline static hex fills (`claude plugin validate --profile directory --strict` and Cursor CDN safe) and scaled dedicated optical `assets/composer-icon.svg` icons to `48x48` (`>= 48x48` OpenAI Codex minimum).
+- **OpenCode Dual V1 + V2 Support:** Rewrote `.opencode/plugins/marketplace.js` and `index.js` with zero runtime dependencies (V1 `config` hook + V2 `2.0.4+` `ctx.skill.transform`), guarded `prepare` for safe remote `git+https://...` installs, and added unit tests.
+- **OpenAI Codex Skills-Only Packager:** Added `pnpm run package:codex` (`scripts/package-codex-zip.ts`) generating verified skills-only ZIP archives (`dist/codex/*.zip`) ready for `platform.openai.com/plugins`.
+- **Plugin Patch Releases:** Shipped `kosmos/v0.1.1`, `morpho/v0.2.1` (following the 10-skill kernel restructuring in `morpho/v0.2.0`), and `hephaestus/v0.1.1`.
+
 ## v0.1.0 (2026-12-28)
 
 ### Highlights
