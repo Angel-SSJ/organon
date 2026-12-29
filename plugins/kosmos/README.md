@@ -2,7 +2,7 @@
 
 # Kosmos
 
-**Kosmos** (`kosmos`, v0.1.0) is a self-contained ten-skill personal productivity and knowledge management plugin for AI coding and knowledge assistants. It unifies **GTD**, **PARA**, **CODE**, **Inbox/Intake processing**, **MoSCoW prioritization**, **structured task writing**, **global file and folder naming**, **Notion live-schema workflows**, **two-phase Notion workspace initialization**, and **read-only cross-layer integrity auditing** across Notion and Google Drive.
+**Kosmos** (`kosmos`, v0.1.1) is a self-contained ten-skill personal productivity and knowledge management plugin for AI coding and knowledge assistants. It unifies **GTD**, **PARA**, **CODE**, **Inbox/Intake processing**, **MoSCoW prioritization**, **structured task writing**, **global file and folder naming**, **Notion live-schema workflows**, **two-phase Notion workspace initialization**, and **read-only cross-layer integrity auditing** across Notion and Google Drive.
 
 ## Table of Contents
 

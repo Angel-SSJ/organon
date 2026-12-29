@@ -1,6 +1,6 @@
 # Provenance and Sources
 
-This file records optional design provenance for the `kosmos` v0.1.0 package. **None of these external sources are required at runtime**; all operational rules, schemas, vocabularies, and contracts are bundled locally inside each autonomous skill directory. No copies of private documents, credentials, or user records are included in this package.
+This file records optional design provenance for the `kosmos` v0.1.1 package. **None of these external sources are required at runtime**; all operational rules, schemas, vocabularies, and contracts are bundled locally inside each autonomous skill directory. No copies of private documents, credentials, or user records are included in this package.
 
 ## Structural Observations (Read-Only, 2026-11-24)
 

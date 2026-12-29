@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 (2026-12-29)
+
+### Fixed
+
+- **Icons & cross-provider rasterization:** Tightened `assets/logo.svg` framing with inline static hex fills (removing `<style>` CSS variables so `claude plugin validate --profile directory --strict` and Cursor's CDN rasterizer pass cleanly) and added a `48x48` optical `assets/composer-icon.svg` for OpenAI Codex (`>= 48x48`).
+- **Claude Directory readiness:** Added `author.url`, `documentationUrl`, `supportUrl`, and `privacyPolicyUrl` in `.claude-plugin/plugin.json` (clearing `ICON_INVALID` and `PRIVACY_URL_MISSING`).
+- **OpenAI Codex, Cursor, Antigravity, Kimi & Agent Plugins 1.0:** Updated Codex category to canonical `"Productivity"` and removed unused `"hooks": {}`; added `author.url` and tightened `suggestedPrompts` in Antigravity; converted Kimi `mcpServers` to an inline JSON object with `icon` and `interface.iconUrl`; removed disallowed root fields from `plugin.json` and updated `mcp.json` transport to `"streamable-http"`.
+
 ## 0.1.0 (2026-12-28)
 
 ### Added

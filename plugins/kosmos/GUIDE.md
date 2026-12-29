@@ -6,7 +6,7 @@ Self-contained ten-skill personal productivity and knowledge management suite in
 
 - **ID:** `kosmos`
 - **Category:** `productivity`
-- **Version:** `0.1.0`
+- **Version:** `0.1.1`
 - **License:** `MIT`
 - **Providers:** Agent Plugins 1.0 (`plugin.json`, `mcp.json`), Antigravity, Claude (Code & Cowork), Codex, Cursor, Kimi Code, OpenCode
 

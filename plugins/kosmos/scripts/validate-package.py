@@ -50,7 +50,7 @@ NOTION_SKILLS = [
     "system-integrity-audit",
 ]
 
-EXPECTED_VERSION = "0.1.0"
+EXPECTED_VERSION = "0.1.1"
 EXPECTED_NAME = "kosmos"
 EXPECTED_NOTION_MCP = "https://mcp.notion.com/mcp"
 
