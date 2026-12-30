@@ -99,6 +99,7 @@
     {
       "includes": [
         "**/SKILL.md",
+        ".agents/skills/**/*.md",
         "plugins/*/skills/**/*.md",
         "plugins/*/agents/**/*.md",
         "plugins/*/rules/**/*.md"
